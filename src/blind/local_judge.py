@@ -23,7 +23,7 @@ def ask(prompt: str, blind: bool) -> list[dict]:
         "messages": [{"role": "user", "content": prompt + '\nReply with JSON: {"answers": [...]}'}],
         "format": schema,
         "stream": False,
-        "options": {"temperature": 0, "seed": 617, "num_ctx": 32768},
+        "options": {"temperature": 0, "seed": 617, "num_ctx": 16384},
     }
     request = urllib.request.Request(
         "http://localhost:11434/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"}
@@ -33,16 +33,21 @@ def ask(prompt: str, blind: bool) -> list[dict]:
 
 
 def main() -> None:
+    """One small file per prompt, so that an interrupted run continues where it stopped."""
+    parts = sec.ROOT / "sealed" / "local_parts"
+    parts.mkdir(exist_ok=True)
     answers: dict[str, list] = {}
     for condition in ("blind", "named", "name_only"):
         folder = sec.ROOT / ("results" if condition == "blind" else "sealed") / "prompts"
         answers[condition] = []
         for path in sorted(folder.glob(f"{condition}_*.txt"), key=lambda p: int(p.stem.split("_")[-1])):
-            prompt = path.read_text(encoding="utf-8")
-            batch = ask(prompt, condition == "blind")
-            print(condition, path.stem, len(batch), flush=True)
-            answers[condition] += batch
-    target = sec.ROOT / "sealed" / "judgments_gpt-oss-20b.json"
+            part = parts / f"{path.stem}.json"
+            if not part.exists():
+                batch = ask(path.read_text(encoding="utf-8"), condition == "blind")
+                part.write_text(json.dumps(batch), encoding="utf-8")
+                print(path.stem, len(batch), flush=True)
+            answers[condition] += json.loads(part.read_text(encoding="utf-8"))
+    target = sec.ROOT / "results" / "judgments_gpt-oss-20b.json"
     target.write_text(json.dumps(answers, indent=1), encoding="utf-8")
 
 

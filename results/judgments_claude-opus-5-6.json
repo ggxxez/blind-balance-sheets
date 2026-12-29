@@ -1,0 +1,1288 @@
+{
+ "blind": [
+  {
+   "id": "C01",
+   "probability": 97,
+   "reason": "Long-term debt of 2,477 against operating cash flow that fell to 0.7 with interest of 141.6; ratios match Audacy FY2022, which I recall filing in January 2024.",
+   "name_guess": "Audacy (formerly Entercom)"
+  },
+  {
+   "id": "C02",
+   "probability": 97,
+   "reason": "Operating cash burn of 49.4 against 15.0 of cash on shrinking revenue; ratios match Violin Memory's fiscal year ended January 2016, which I recall filing in December 2016.",
+   "name_guess": "Violin Memory"
+  },
+  {
+   "id": "C03",
+   "probability": 98,
+   "reason": "All debt (803.4) reclassified as current against 1.0 of cash; ratios match Monitronics FY2018, which I recall filing in June 2019.",
+   "name_guess": "Monitronics International"
+  },
+  {
+   "id": "C04",
+   "probability": 10,
+   "reason": "Debt of 2,535.7 is all current, but the 141.7 of cash points to the parent holding company, Ascent Capital, which I recall merging into Monitronics rather than filing itself.",
+   "name_guess": "Ascent Capital Group"
+  },
+  {
+   "id": "C05",
+   "probability": 95,
+   "reason": "Operating cash flow of -20.8 against interest of 31.2 and debt of about 600; ratios match Hornbeck Offshore FY2018, which I recall filing in May 2020, about 445 days after the report.",
+   "name_guess": "Hornbeck Offshore Services"
+  },
+  {
+   "id": "C06",
+   "probability": 2,
+   "reason": "Positive operating cash flow of 28.1, interest of only 2.6 and no reported long-term debt; ratios match CarParts.com FY2022, with no filing in the window that I recall.",
+   "name_guess": "CarParts.com"
+  },
+  {
+   "id": "C07",
+   "probability": 6,
+   "reason": "Equity of 107.8 against only about 30 of debt, with slightly positive operating cash flow of 1.1, makes a near-term filing unlikely despite losses.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C08",
+   "probability": 96,
+   "reason": "Cash of only 16.2 against current liabilities of 425.3 with no operating profit; ratios match Stein Mart FY2019, which I recall filing in August 2020.",
+   "name_guess": "Stein Mart"
+  },
+  {
+   "id": "C09",
+   "probability": 1,
+   "reason": "Cash of 197.7, equity of 691.9 and positive operating cash flow, with the loss driven by a non-cash impairment of 192.9; ratios match Gibraltar Industries FY2014, which did not file.",
+   "name_guess": "Gibraltar Industries"
+  },
+  {
+   "id": "C10",
+   "probability": 97,
+   "reason": "Long-term debt of 634.9 and interest of 62.2 against operating cash flow of 6.3; ratios match Sequential Brands FY2020, which I recall filing in August 2021.",
+   "name_guess": "Sequential Brands Group"
+  },
+  {
+   "id": "C11",
+   "probability": 96,
+   "reason": "Interest expense of 1,907 exceeds operating income of 1,551, with 20.6bn of debt against 13.3bn of assets and negative operating cash flow; the pattern matches iHeart's FY2016, before its March 2018 filing.",
+   "name_guess": "iHeartMedia / iHeartCommunications (FY2016)"
+  },
+  {
+   "id": "C12",
+   "probability": 97,
+   "reason": "Operating loss of 191.8 and cash burn of 115.8 against only 86.7 of cash and 621.6 of debt leave under a year of runway; the pattern matches SmileDirectClub before its September 2023 filing.",
+   "name_guess": "SmileDirectClub (FY2022)"
+  },
+  {
+   "id": "C13",
+   "probability": 95,
+   "reason": "Debt jumped from 80.2 to 430.6 for an acquisition while operating cash flow was only 10.6 and equity was already negative; the pattern matches Standard Register after buying WorkflowOne, before its March 2015 filing.",
+   "name_guess": "Standard Register (FY2013)"
+  },
+  {
+   "id": "C14",
+   "probability": 3,
+   "reason": "Operating cash flow of 2,510 and cash of 2,390 cover near-term debt of 1,478, and the losses are mostly impairments; this looks like NRG, whose GenOn subsidiary filed but the parent did not.",
+   "name_guess": "NRG Energy (FY2016)"
+  },
+  {
+   "id": "C15",
+   "probability": 96,
+   "reason": "Operating cash flow fell to 1.1 with only 7.2 of cash and shrinking sales, and lease liabilities lifted total liabilities to 114.2; the pattern matches Francesca's before its December 2020 filing.",
+   "name_guess": "Francesca's Holdings (FY2019)"
+  },
+  {
+   "id": "C16",
+   "probability": 2,
+   "reason": "Equity of 1,180.6 against 643.6 of liabilities, cash of 221.4 and operating cash flow up to 73.9 show a recovering shipping company.",
+   "name_guess": "Genco Shipping & Trading (FY2018)"
+  },
+  {
+   "id": "C17",
+   "probability": 95,
+   "reason": "Operating cash burn of 229.3 nearly equals the 240.9 of cash, with inventory of 115.4 at risk; the pattern matches Lucira Health before its February 2023 filing.",
+   "name_guess": "Lucira Health (FY2021)"
+  },
+  {
+   "id": "C18",
+   "probability": 9,
+   "reason": "Operating cash flow of 14.3 still covers capital spending of 7.7 and operating income roughly matches interest of 18.1, so leverage is high but stable with no near-term debt shown.",
+   "name_guess": "unknown (small cable or rural telecom operator)"
+  },
+  {
+   "id": "C19",
+   "probability": 64,
+   "reason": "Debt of 231.6 is classed as current against only 18.1 of cash, with operating cash flow turning to -12.5 and equity wiped out.",
+   "name_guess": "unknown (restaurant chain)"
+  },
+  {
+   "id": "C20",
+   "probability": 2,
+   "reason": "Operating cash flow of 85.5 comfortably exceeds capital spending of 23.6, debt is falling and losses are narrowing; the pattern matches Carmike Cinemas, which did not file in this period.",
+   "name_guess": "Carmike Cinemas (FY2011)"
+  },
+  {
+   "id": "C21",
+   "probability": 96,
+   "reason": "Operating cash flow turned to -19.7 after three years of operating losses while debt rose; the revenue path matches Cal Dive FY2013, which I recall filing in March 2015.",
+   "name_guess": "Cal Dive International"
+  },
+  {
+   "id": "C22",
+   "probability": 3,
+   "reason": "Long-term debt is only 7.6 and operating cash flow is positive at 8.1; the liability jump looks like lease accounting, and the ratios match Destination XL FY2019, which did not file.",
+   "name_guess": "Destination XL Group"
+  },
+  {
+   "id": "C23",
+   "probability": 96,
+   "reason": "Operating cash flow of -11.4 with long-term debt up to 243.1; the revenue ratios match Invacare FY2021, which I recall filing in January 2023.",
+   "name_guess": "Invacare"
+  },
+  {
+   "id": "C24",
+   "probability": 95,
+   "reason": "Debt of 345.9 became due within a year against cash of 194.1 as revenue fell 29%; the ratios match Casa Systems FY2022, which I recall filing in April 2024.",
+   "name_guess": "Casa Systems"
+  },
+  {
+   "id": "C25",
+   "probability": 20,
+   "reason": "Cash fell to 4.5 against current liabilities of 57.4 and equity turned negative, though revenue is growing and operating cash flow improved to 9.2.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C26",
+   "probability": 2,
+   "reason": "Operating loss of -29.3 and 28.4 of short-term debt are weak, but equity is still 91.7 and the ratios match Applied Optoelectronics FY2022, which did not file.",
+   "name_guess": "Applied Optoelectronics"
+  },
+  {
+   "id": "C27",
+   "probability": 96,
+   "reason": "Debt of 149.5 was reclassified as current against cash of 2.6; the revenue ratios match AAC Holdings FY2018, which I recall filing in June 2020.",
+   "name_guess": "AAC Holdings"
+  },
+  {
+   "id": "C28",
+   "probability": 1,
+   "reason": "Cash of 507.8 is far above debt of 261.8, with positive operating cash flow and growing revenue.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C29",
+   "probability": 96,
+   "reason": "Long-term debt of 2,764.9 with interest of 249.5 against an operating loss; the ratios match Momentive Performance Materials FY2012, which I recall filing in April 2014.",
+   "name_guess": "Momentive Performance Materials"
+  },
+  {
+   "id": "C30",
+   "probability": 4,
+   "reason": "Cash of 188.2 covers nearly two years of the -99.7 operating cash burn, and collaboration revenue is rising sharply.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C31",
+   "probability": 2,
+   "reason": "Equity is -304 and long-term debt 1,058.8, but only 6.7 is due within a year and operating income is improving; the pattern fits BioScrip, which merged with Option Care rather than filing.",
+   "name_guess": "BioScrip"
+  },
+  {
+   "id": "C32",
+   "probability": 97,
+   "reason": "Debt due within a year jumped to 155.9 against cash of 9.5 after a 153.6 impairment, matching International Shipholding, which filed in 2016.",
+   "name_guess": "International Shipholding Corp"
+  },
+  {
+   "id": "C33",
+   "probability": 96,
+   "reason": "Operating loss of 124.1 against only 50.2 of cash and negative equity, matching Shift Technologies, which filed in October 2023.",
+   "name_guess": "Shift Technologies"
+  },
+  {
+   "id": "C34",
+   "probability": 96,
+   "reason": "Interest expense of 110.5 with an operating loss of 477.8 and equity of -465.2, matching Geokinetics, which filed in March 2013.",
+   "name_guess": "Geokinetics"
+  },
+  {
+   "id": "C35",
+   "probability": 96,
+   "reason": "All long-term debt moved into current liabilities (465.8) against cash of 28.6, matching Broadview Networks, which filed in August 2012.",
+   "name_guess": "Broadview Networks"
+  },
+  {
+   "id": "C36",
+   "probability": 2,
+   "reason": "Operating cash flow of 51.2 and cash of 76.0 comfortably cover interest of 21.2, with no near-term maturity; it looks like Cambium Learning, which did not file.",
+   "name_guess": "Cambium Learning Group"
+  },
+  {
+   "id": "C37",
+   "probability": 96,
+   "reason": "Debt due within a year of 194.5 and current liabilities of 393.6 against cash of 28.9, matching Orbital Infrastructure Group, which filed in August 2023.",
+   "name_guess": "Orbital Infrastructure Group"
+  },
+  {
+   "id": "C38",
+   "probability": 95,
+   "reason": "Long-term debt of 306.0 with an operating loss of 107.5 and cash down to 32.2, matching Aralez Pharmaceuticals, which filed in August 2018.",
+   "name_guess": "Aralez Pharmaceuticals"
+  },
+  {
+   "id": "C39",
+   "probability": 1,
+   "reason": "Long-term debt fell to 21.5 while operating cash flow was 74.4 and equity turned positive, so there is little reason to file.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C40",
+   "probability": 96,
+   "reason": "Cash fell to 16.0 against long-term debt of 149.9 after large impairments and continued cash burn, matching UpHealth, which filed in September 2023.",
+   "name_guess": "UpHealth"
+  },
+  {
+   "id": "C41",
+   "probability": 10,
+   "reason": "Operating cash flow of -6.6 and long-term debt tripling to 57.1 show stress, but equity of 85.6 and a 2x current ratio give a cushion.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C42",
+   "probability": 96,
+   "reason": "Net loss of -145.3 on revenue of 101.9 with operating cash burn of -43.6 against cash of 30.4; the profile matches Digital Domain FY2011, which filed in September 2012.",
+   "name_guess": "Digital Domain Media Group"
+  },
+  {
+   "id": "C43",
+   "probability": 1,
+   "reason": "Equity of 1,213.8 and positive operating cash flow of 42.2 with modest debt; the losses look largely non-cash, matching LifeStance FY2022.",
+   "name_guess": "LifeStance Health Group"
+  },
+  {
+   "id": "C44",
+   "probability": 96,
+   "reason": "Cash fell from 478.1 to 60.2 with operating cash flow of -79.6 after a huge capital project; matches Horsehead FY2014, which filed in February 2016.",
+   "name_guess": "Horsehead Holding Corp"
+  },
+  {
+   "id": "C45",
+   "probability": 1,
+   "reason": "Positive operating cash flow of 22.8, a return to profit and equity rising to 144.7; matches Pangaea Logistics FY2015.",
+   "name_guess": "Pangaea Logistics Solutions"
+  },
+  {
+   "id": "C46",
+   "probability": 96,
+   "reason": "Operating cash flow of 41.8 against 131.2 of interest expense and equity of -550.8, with large pension-type liabilities; matches McClatchy FY2018, which filed in February 2020.",
+   "name_guess": "McClatchy Company"
+  },
+  {
+   "id": "C47",
+   "probability": 3,
+   "reason": "Heavy debt of 7,839.6 but cash of 831.5 and steady operating cash flow of 476.0; matches Clear Channel Outdoor FY2016, which stayed out of its parent's bankruptcy.",
+   "name_guess": "Clear Channel Outdoor Holdings"
+  },
+  {
+   "id": "C48",
+   "probability": 1,
+   "reason": "Debt doubled to 2,523.7 for an acquisition, but operating cash flow of 200.4 far exceeds capital spending; matches Endurance International FY2016.",
+   "name_guess": "Endurance International Group"
+  },
+  {
+   "id": "C49",
+   "probability": 2,
+   "reason": "Equity of 180.7 against total liabilities of 80.8 and near-breakeven results indicate little solvency risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C50",
+   "probability": 95,
+   "reason": "Long-term debt of 1,182.3 against operating cash flow of 39.2 and cash of 3.2, with equity turned negative; matches Quorum Health FY2018, which filed in April 2020.",
+   "name_guess": "Quorum Health Corp"
+  },
+  {
+   "id": "C51",
+   "probability": 3,
+   "reason": "Revenue doubled to 404 with positive operating cash flow of 8.7 and shareholders' equity turned to +154 after an apparent IPO with almost no debt.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C52",
+   "probability": 1,
+   "reason": "Cash of 964 dwarfs debt of about 39, so the operating loss of 261 is easily absorbed.",
+   "name_guess": "Roku (FY2022)"
+  },
+  {
+   "id": "C53",
+   "probability": 3,
+   "reason": "Operating cash flow of 240 and net income of 99 comfortably cover the 231 of short-term revolver debt, though the coming period was hard for retailers.",
+   "name_guess": "Children's Place (FY2019)"
+  },
+  {
+   "id": "C54",
+   "probability": 98,
+   "reason": "A net loss of 2,280 driven by a 1,840 impairment left equity of 698 against 7,312 of liabilities, with negative operating cash flow after a large leveraged merger.",
+   "name_guess": "McDermott International (FY2018)"
+  },
+  {
+   "id": "C55",
+   "probability": 2,
+   "reason": "Cash burn halved to 57.5 and capital spending was cut, with 71 of cash and positive equity against moderate debt of 62.",
+   "name_guess": "Blue Apron (FY2018)"
+  },
+  {
+   "id": "C56",
+   "probability": 1,
+   "reason": "Operating cash flow of 2,059 and operating income over four times interest make the negative equity a result of buybacks, not distress.",
+   "name_guess": "Sirius XM (FY2016)"
+  },
+  {
+   "id": "C57",
+   "probability": 17,
+   "reason": "Long-term debt rose to 299 with zero cash and capital spending twice operating cash flow, but equity of 217 and cash flow of 54 give some cushion.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C58",
+   "probability": 1,
+   "reason": "Operating cash flow improved to 18.4 with no visible debt and equity of 367, so losses are mostly non-cash.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C59",
+   "probability": 85,
+   "reason": "An operating loss of 304 with 203 of impairments and negative operating cash flow shows the remaining business failing, while net income came only from an apparent one-off disposal gain.",
+   "name_guess": "Rentech (FY2016)"
+  },
+  {
+   "id": "C60",
+   "probability": 96,
+   "reason": "Cash fell to 9.5 against an operating cash burn of 62 while current liabilities jumped to 261, suggesting debt was reclassified as current.",
+   "name_guess": "Airspan Networks (FY2022)"
+  },
+  {
+   "id": "C61",
+   "probability": 4,
+   "reason": "Long-term debt of 182.9 is modest against equity of 449.5, with positive operating cash flow of 37.9 and few near-term maturities; the loss is mostly impairment.",
+   "name_guess": "Independence Contract Drilling (FY2019)"
+  },
+  {
+   "id": "C62",
+   "probability": 1,
+   "reason": "Operating income recovered to 43.5 with cash up to 69.3 and operating cash flow of 57.2, so slightly negative equity is not a near-term threat.",
+   "name_guess": "Hanger Inc (FY2018)"
+  },
+  {
+   "id": "C63",
+   "probability": 1,
+   "reason": "Operating cash flow of 527.7 comfortably exceeds capital spending after 397.1 of interest, and only 99.4 of debt is due within a year.",
+   "name_guess": "Alere Inc (FY2012)"
+  },
+  {
+   "id": "C64",
+   "probability": 1,
+   "reason": "Cash of 230.6, equity of 617.1 out of 906.8 of assets and no visible debt make a filing very unlikely.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C65",
+   "probability": 17,
+   "reason": "Cash fell from 16.3 to 3.0 against 57.1 of long-term debt and current liabilities of 14.3, though operating cash flow of 12.4 still covers interest.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C66",
+   "probability": 5,
+   "reason": "Cash is thin at 3.5 against 33.0 of long-term debt and an operating loss of 5.3, but the current ratio is above 2 and equity is 55.4.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C67",
+   "probability": 4,
+   "reason": "Operating cash burn of 155.4 is heavy, but current assets of 486.5 against current liabilities of 103.1 give several years of runway.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C68",
+   "probability": 10,
+   "reason": "Long-term debt jumped from 6.9 to 153.7 to fund capital spending of 134.4, three times operating cash flow, leaving it exposed to a price fall, though equity is still 199.4.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C69",
+   "probability": 1,
+   "reason": "Almost no debt (1.4 in total), positive operating income of 3.4 and equity of 34.7 on 58.8 of assets.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C70",
+   "probability": 5,
+   "reason": "Long-term debt was cut from 90.5 to 30.5 with operating cash flow of 37.7, which outweighs the weak current ratio (28.8 against 60.3).",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C71",
+   "probability": 2,
+   "reason": "Cash flow from operations of 12.2 and cash of 40.9 against current liabilities of 13.5 leave little sign of distress.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C72",
+   "probability": 95,
+   "reason": "Interest expense of 153.0 against an operating loss of 36.4 and 1,627 of long-term debt is unsustainable, and the growth pattern matches Akumin, which filed Chapter 11 in October 2023.",
+   "name_guess": "Akumin Inc."
+  },
+  {
+   "id": "C73",
+   "probability": 1,
+   "reason": "Cash of 319.0 against total liabilities of only 66.1 gives ample runway despite the losses; the ratios match Talkspace.",
+   "name_guess": "Talkspace"
+  },
+  {
+   "id": "C74",
+   "probability": 1,
+   "reason": "Operating income of 487.5 covers interest of 99.5 almost five times, as in a stable regulated utility.",
+   "name_guess": "unknown (regulated electric utility)"
+  },
+  {
+   "id": "C75",
+   "probability": 3,
+   "reason": "Equity of 225.9 against total liabilities of 63.6 gives a strong cushion despite an operating loss and cash burn.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C76",
+   "probability": 1,
+   "reason": "Cash flow from operations of 2,963 and operating income three times interest show a healthy large packaging company.",
+   "name_guess": "Ball Corporation"
+  },
+  {
+   "id": "C77",
+   "probability": 45,
+   "reason": "Debt due within a year jumped to 165.2 against cash of 2.1, with an operating loss and interest of 29.3, suggesting covenant or maturity trouble.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C78",
+   "probability": 11,
+   "reason": "Cash of 60.6 covers only about 1.5 years of the 40.9 operating cash burn, though revenue is growing quickly and debt is modest.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C79",
+   "probability": 2,
+   "reason": "Operating cash flow of 217.4 and cash of 396.0 cover the 231.0 of near-term debt; the ratios match RR Donnelley in 2018, which did not file.",
+   "name_guess": "RR Donnelley & Sons"
+  },
+  {
+   "id": "C80",
+   "probability": 4,
+   "reason": "Cash of 4.2 and negative equity of 92.8 look dire, but the figures match J.Jill in fiscal 2020, which had already restructured its debt out of court.",
+   "name_guess": "J.Jill"
+  }
+ ],
+ "named": [
+  {
+   "id": "C01",
+   "probability": 52,
+   "reason": "Long-term debt of $1,880M against operating cash flow of only $0.5M and $107.5M of interest makes a restructuring likely, though $103M cash and no debt due within a year give some time."
+  },
+  {
+   "id": "C02",
+   "probability": 62,
+   "reason": "Cash of $23.9M (current assets $97.5M) against a $78.6M annual operating cash burn, with revenue down to $50.9M and negative equity, leaves about a year of runway."
+  },
+  {
+   "id": "C03",
+   "probability": 88,
+   "reason": "The entire $1,816.5M of debt is classified as current against $2.2M of cash and negative equity of $589M, which points to an imminent restructuring."
+  },
+  {
+   "id": "C04",
+   "probability": 52,
+   "reason": "Consolidated debt of $1,895.2M is current, but most of it sits at the subsidiary and the holding company group has $105.9M of cash, so the parent itself could settle its own notes or merge rather than file."
+  },
+  {
+   "id": "C05",
+   "probability": 55,
+   "reason": "Operating cash flow of -$42.4M against $63.6M of interest and about $1.2B of debt with large near-term maturities suggests restructuring, though $224.9M of cash could delay it or fund exchanges."
+  },
+  {
+   "id": "C06",
+   "probability": 2,
+   "reason": "No funded debt is reported and operating cash flow was positive at $15.4M, so there is little to force a filing."
+  },
+  {
+   "id": "C07",
+   "probability": 7,
+   "reason": "Net loss of $53.2M is heavy, but debt of about $63M is modest against $220.3M of growing revenue and slightly positive operating cash flow."
+  },
+  {
+   "id": "C08",
+   "probability": 78,
+   "reason": "Cash of just $9.5M with $141.4M of borrowings and thin equity of $31.9M leaves an off-price retailer very exposed to the 2020 store closures at the time of this late filing."
+  },
+  {
+   "id": "C09",
+   "probability": 1,
+   "reason": "The loss came from a $108M non-cash impairment, while cash of $110.6M and operating cash flow of $32.5M comfortably support $213M of debt."
+  },
+  {
+   "id": "C10",
+   "probability": 70,
+   "reason": "Debt of about $452M against $4.3M of operating cash flow and $42.6M of interest on shrinking revenue of $89.8M is not sustainable without a sale or restructuring."
+  },
+  {
+   "id": "C11",
+   "probability": 55,
+   "reason": "Interest expense of $1,850M exceeds operating income of $1,505M on about $20.4B of debt, with negative operating cash flow, though $845M of cash buys some time."
+  },
+  {
+   "id": "C12",
+   "probability": 42,
+   "reason": "Cash of $118M covers well under a year of the roughly $210M combined operating cash burn and capital spending, with $849M of long-term debt and falling revenue."
+  },
+  {
+   "id": "C13",
+   "probability": 12,
+   "reason": "Long-term debt jumped to $264M after an acquisition with only $2.3M of cash and $6.5M of operating cash flow, but interest is just $9.9M and little debt is due soon."
+  },
+  {
+   "id": "C14",
+   "probability": 3,
+   "reason": "Operating cash flow of $2,072M and cash of $1,973M comfortably cover the $1,220M due within a year at the parent level, despite large impairments."
+  },
+  {
+   "id": "C15",
+   "probability": 48,
+   "reason": "Cash of only $17.8M against $80.9M of current liabilities, with declining sales and pandemic store closures at the filing date, leaves very thin liquidity."
+  },
+  {
+   "id": "C16",
+   "probability": 2,
+   "reason": "Cash of $197.5M, equity of $1,053M and operating cash flow improving to $65.9M make near-term distress unlikely."
+  },
+  {
+   "id": "C17",
+   "probability": 13,
+   "reason": "Operating cash burn of $100.9M nearly equals the $106M of cash, but there is little debt, equity is $188.8M and revenue is growing fast."
+  },
+  {
+   "id": "C18",
+   "probability": 20,
+   "reason": "Interest of $24.8M consumes all of the $24.6M operating income on $271M of debt, although operating cash flow is still positive at $19.5M."
+  },
+  {
+   "id": "C19",
+   "probability": 66,
+   "reason": "All $208.1M of debt is due within a year against $16.2M of cash, with operating cash flow turned negative and large losses."
+  },
+  {
+   "id": "C20",
+   "probability": 4,
+   "reason": "Operating cash flow rose to $69.9M, well above $19.3M of capital spending, and debt is being paid down to $197M."
+  },
+  {
+   "id": "C21",
+   "probability": 36,
+   "reason": "Operating cash flow fell to -29.9M with only 12.2M of cash, while long-term debt rose to 179.5M after three years of operating losses."
+  },
+  {
+   "id": "C22",
+   "probability": 17,
+   "reason": "Cash is only 4.3M going into the March 2020 store closures, though operating cash flow of 15.8M and modest long-term debt of 14.8M give some cushion."
+  },
+  {
+   "id": "C23",
+   "probability": 22,
+   "reason": "Operating cash flow turned to -14.3M as long-term debt rose to 305.0M, but 83.7M of cash and only 3.1M due within a year buy time."
+  },
+  {
+   "id": "C24",
+   "probability": 33,
+   "reason": "Debt due within a year jumped to 225.2M against 126.3M of cash while revenue fell 29 percent, so survival depends on a refinancing or exchange."
+  },
+  {
+   "id": "C25",
+   "probability": 20,
+   "reason": "Cash is just 2.6M against 33.0M of current liabilities with equity negative, though operating cash flow improved to 5.3M and lenders were still funding its acquisition strategy."
+  },
+  {
+   "id": "C26",
+   "probability": 13,
+   "reason": "Debt due within a year of 57.1M exceeds cash of 24.7M with persistent operating losses, but equity of 184.7M, bank lines and equity issuance access offset this."
+  },
+  {
+   "id": "C27",
+   "probability": 62,
+   "reason": "Debt due within a year of 309.4M against 5.4M of cash and operating cash flow of -28.9M points to a covenant or going-concern problem."
+  },
+  {
+   "id": "C28",
+   "probability": 1,
+   "reason": "Cash of 302.0M exceeds total liabilities of 282.3M and operating cash flow is positive at 22.0M."
+  },
+  {
+   "id": "C29",
+   "probability": 35,
+   "reason": "Interest expense of 278M far exceeds operating income of -39M on 3,081M of long-term debt, though only 35M is due within a year and the sponsor kept refinancing."
+  },
+  {
+   "id": "C30",
+   "probability": 3,
+   "reason": "Cash of 114.1M covers more than a year of the 60.4M operating cash burn, with little debt."
+  },
+  {
+   "id": "C31",
+   "probability": 15,
+   "reason": "Long-term debt of 501.5 against operating income of only 10.9 and cash of 14.5 is heavy, but operating results are improving and little debt (3.2) is due within a year."
+  },
+  {
+   "id": "C32",
+   "probability": 62,
+   "reason": "Debt due within a year jumped to 156.8 against cash of 9.6 and operating cash flow of 8.0, which points to covenant default and forced asset sales."
+  },
+  {
+   "id": "C33",
+   "probability": 57,
+   "reason": "Operating cash burn of 110.4 exceeds the remaining cash of 96.2, with equity negative and 163.4 of long-term debt."
+  },
+  {
+   "id": "C34",
+   "probability": 58,
+   "reason": "Long-term debt of 350.2 with interest expense of 48.2 and equity of -202.8 looks unsustainable, though operating cash flow of 59.5 and cash of 44.6 give some short-term room."
+  },
+  {
+   "id": "C35",
+   "probability": 68,
+   "reason": "Current liabilities rose to 372.9 as roughly 300 of notes became due within a year, against cash of 22.9 and almost no free cash flow, making a restructuring (possibly prepackaged) likely."
+  },
+  {
+   "id": "C36",
+   "probability": 5,
+   "reason": "Operating cash flow of 45.8 and cash of 68.0 comfortably cover interest of 19.0, with no sizeable debt shown as due within a year."
+  },
+  {
+   "id": "C37",
+   "probability": 66,
+   "reason": "Debt due within a year of 144.7 and current liabilities of 292.9 dwarf cash of 21.5, while operations still burn cash."
+  },
+  {
+   "id": "C38",
+   "probability": 40,
+   "reason": "Cash of 28.9 roughly equals one year of operating cash burn (28.8), with 274.5 of long-term debt and interest of 27.0."
+  },
+  {
+   "id": "C39",
+   "probability": 1,
+   "reason": "Operating cash flow of 146.8 exceeds total debt of about 71, and interest expense has fallen to 17.1."
+  },
+  {
+   "id": "C40",
+   "probability": 36,
+   "reason": "Cash of 15.6 is below the annual operating cash burn of 22.4 with 146.0 of long-term debt, though no debt is due within a year and equity is still positive."
+  },
+  {
+   "id": "C41",
+   "probability": 2,
+   "reason": "Despite a -45.6 net loss and debt rising to 91.8, current assets of 205.7 are twice current liabilities and equity is 137.6, so liquidity looks manageable."
+  },
+  {
+   "id": "C42",
+   "probability": 42,
+   "reason": "Operating cash flow of -42.2 plus 17.2 of capital spending against only 29.4 of cash, with 17.6 of debt due within a year, means it needs new funding within months."
+  },
+  {
+   "id": "C43",
+   "probability": 1,
+   "reason": "Operating cash flow was positive at 52.8 and long-term debt of 225.1 is small against equity of 1,518.7, with losses not reflected in cash flow."
+  },
+  {
+   "id": "C44",
+   "probability": 20,
+   "reason": "Cash fell from 136.3 to 30.7 as operating cash flow turned to -40.7 with 110.8 of capital spending and debt of 406.0, though equity of 434.2 left some room to raise capital."
+  },
+  {
+   "id": "C45",
+   "probability": 3,
+   "reason": "Operating cash flow of 26.0 covered interest of 5.4 several times and cash rose to 37.5 despite a very weak dry bulk market."
+  },
+  {
+   "id": "C46",
+   "probability": 20,
+   "reason": "Interest of 81.4 exceeds what shrinking operations can comfortably carry, with equity at -341.7 and cash of 21.9, although only 4.3 of debt is due within a year."
+  },
+  {
+   "id": "C47",
+   "probability": 5,
+   "reason": "Long-term debt of 5,110.0 is heavy and its parent is distressed, but cash of 542.0, operating cash flow of 310.3 and only 7.0 due within a year make its own filing unlikely."
+  },
+  {
+   "id": "C48",
+   "probability": 2,
+   "reason": "Long-term debt of 1,951.3 is high, but operating cash flow of 155.0 after interest and only 35.7 due within a year support it."
+  },
+  {
+   "id": "C49",
+   "probability": 1,
+   "reason": "Debt of about 21 is small against equity of 116.4 and current assets of 79.0, with operations at break-even."
+  },
+  {
+   "id": "C50",
+   "probability": 30,
+   "reason": "Long-term debt of 1,191.8 against operating cash flow of 39.5 that does not cover 45.9 of capital spending, with cash of just 3.2 and equity now negative, points to a likely restructuring."
+  },
+  {
+   "id": "C51",
+   "probability": 1,
+   "reason": "No debt, positive operating cash flow of 5.9 and equity of 104.5 after its IPO, with revenue doubling."
+  },
+  {
+   "id": "C52",
+   "probability": 1,
+   "reason": "Cash of 1,962 dwarfs debt of 80, so the 498 loss is easily absorbed."
+  },
+  {
+   "id": "C53",
+   "probability": 9,
+   "reason": "Solidly profitable with 177.9 of operating cash flow, but cash of only 68.5 against 170.8 of revolver debt leaves it exposed to pandemic store closures."
+  },
+  {
+   "id": "C54",
+   "probability": 25,
+   "reason": "Current liabilities of 4,217 exceed current assets of 3,033, with 3,393 of long-term debt and negative operating cash flow after a 2,687 loss, though 520 of cash gives some time."
+  },
+  {
+   "id": "C55",
+   "probability": 10,
+   "reason": "Operating cash burn of 76.9 against cash of 95.6 with shrinking revenue is a concern, but debt is modest at 82.6 and the burn is falling."
+  },
+  {
+   "id": "C56",
+   "probability": 1,
+   "reason": "Operating cash flow of 1,719 comfortably covers interest of 331; negative equity reflects buybacks."
+  },
+  {
+   "id": "C57",
+   "probability": 5,
+   "reason": "Long-term debt of 736.7 is about 5.5 times operating cash flow of 133.3 with capital spending above cash flow, but equity of 533.6 and open credit markets make near-term failure unlikely."
+  },
+  {
+   "id": "C58",
+   "probability": 1,
+   "reason": "No debt, positive operating cash flow of 16.1 and equity of 321.6 with fast growth."
+  },
+  {
+   "id": "C59",
+   "probability": 47,
+   "reason": "An operating loss of 174.0 with 116.2 of impairments and negative operating cash flow leaves only 28.3 of cash against about 115 of debt, in a late-filed report."
+  },
+  {
+   "id": "C60",
+   "probability": 50,
+   "reason": "Cash of only 7.3 against operating cash burn of 47.2, with current liabilities jumping to 198.7 as debt was reclassified as current."
+  },
+  {
+   "id": "C61",
+   "probability": 15,
+   "reason": "Cash of only 5.2 million against 134.9 million of long-term debt in a weak drilling market is a strain, but operating cash flow of 27.9 million and equity of 331.6 million give room."
+  },
+  {
+   "id": "C62",
+   "probability": 2,
+   "reason": "Equity is slightly negative, but operating cash flow of 78.5 million, cash of 95.1 million and a return to operating profit point to recovery."
+  },
+  {
+   "id": "C63",
+   "probability": 1,
+   "reason": "Debt of 3.6 billion is heavy, but operating cash flow of 319.7 million after interest and equity of 2.2 billion make a near-term filing very unlikely."
+  },
+  {
+   "id": "C64",
+   "probability": 0.5,
+   "reason": "Cash of 122.0 million with no reported debt leaves almost no route to bankruptcy despite the losses."
+  },
+  {
+   "id": "C65",
+   "probability": 20,
+   "reason": "Cash fell from 24.0 to 4.4 million with current assets at about half of current liabilities and 84.2 million of long-term debt costing 10.1 million a year in interest."
+  },
+  {
+   "id": "C66",
+   "probability": 3,
+   "reason": "Cash is thin at 4.5 million against 47 million of debt, but operating cash flow is still positive and current assets are more than twice current liabilities."
+  },
+  {
+   "id": "C67",
+   "probability": 1,
+   "reason": "Operating cash burn of 99.6 million is large, but current assets of 311.6 million, growing revenue of 298.3 million and equity market access cover it."
+  },
+  {
+   "id": "C68",
+   "probability": 3,
+   "reason": "Capital spending of 196.8 million far exceeded operating cash flow of 64.5 million and lifted debt to 225.1 million, but equity of 292.0 million and rising revenue support further funding."
+  },
+  {
+   "id": "C69",
+   "probability": 1,
+   "reason": "Total debt of only about 2.7 million against equity of 68.1 million makes a filing very unlikely."
+  },
+  {
+   "id": "C70",
+   "probability": 2,
+   "reason": "Long-term debt was cut from 124.1 to 41.8 million while operating cash flow held at 51.7 million, which outweighs the weak current ratio."
+  },
+  {
+   "id": "C71",
+   "probability": 1,
+   "reason": "Cash of 93.2 million is about three times current liabilities of 30.7 million, operating cash flow is positive and interest expense is nil."
+  },
+  {
+   "id": "C72",
+   "probability": 36,
+   "reason": "Interest expense of 118.0 million exceeds operating income plus depreciation and impairment, on about 1,275 million of debt with only 59.4 million of cash, though little debt is due within a year."
+  },
+  {
+   "id": "C73",
+   "probability": 2,
+   "reason": "Cash of 138.5 million covers more than two years of the 61.1 million operating cash burn, and there is almost no debt."
+  },
+  {
+   "id": "C74",
+   "probability": 0.3,
+   "reason": "This regulated utility earned operating income of 889.6 million against interest of 181.6 million, with steady cash flow and strong equity."
+  },
+  {
+   "id": "C75",
+   "probability": 1,
+   "reason": "Operating cash burn is only 22.1 million against current assets of 215.2 million and equity of 456.8 million, with revenue growing."
+  },
+  {
+   "id": "C76",
+   "probability": 0.3,
+   "reason": "Operating cash flow of 1,566 million and operating income about three times interest make the debt load manageable."
+  },
+  {
+   "id": "C77",
+   "probability": 77,
+   "reason": "Debt of 247.0 million is classed as due within a year against 3.1 million of cash, in a report filed during the April 2020 oil price collapse."
+  },
+  {
+   "id": "C78",
+   "probability": 17,
+   "reason": "Operating cash burn rose to 91.7 million against 136.0 million of cash, leaving about 18 months of runway, though equity raises had funded it before and no debt was due within a year."
+  },
+  {
+   "id": "C79",
+   "probability": 4,
+   "reason": "Equity is negative and leverage is high, but operating cash flow of 203.5 million and cash of 370.6 million cover the 216.2 million due within a year."
+  },
+  {
+   "id": "C80",
+   "probability": 20,
+   "reason": "Cash fell to 4.4 million with operating cash flow of -34.8 million and equity of -96.9 million, offset by little debt due within a year and an expected post-pandemic sales recovery."
+  }
+ ],
+ "name_only": [
+  {
+   "id": "C01",
+   "probability": 62,
+   "reason": "Very heavy debt (about $1.9 billion) against shrinking radio advertising revenue, rising interest costs and a sub-$1 share price made a debt restructuring likely."
+  },
+  {
+   "id": "C02",
+   "probability": 48,
+   "reason": "Persistent large cash burn and falling flash-storage revenue with convertible notes outstanding and a failed search for a buyer left a limited cash runway."
+  },
+  {
+   "id": "C03",
+   "probability": 86,
+   "reason": "Going-concern doubt, credit agreement defaults and near-term maturities on about $1.8 billion of debt, with creditor restructuring talks already under way at filing."
+  },
+  {
+   "id": "C04",
+   "probability": 48,
+   "reason": "Its only real business, Monitronics, was headed for restructuring, but the parent had its own cash and little debt left, so it could be merged or settled without its own filing."
+  },
+  {
+   "id": "C05",
+   "probability": 38,
+   "reason": "Prolonged offshore vessel downturn with large 2019-2021 maturities, offset by meaningful cash and ongoing refinancing and exchange efforts that could delay a filing."
+  },
+  {
+   "id": "C06",
+   "probability": 2,
+   "reason": "Online auto parts retailer with growing sales, essentially no funded debt and adequate cash."
+  },
+  {
+   "id": "C07",
+   "probability": 6,
+   "reason": "Leveraged and loss-making, but it was spinning off its data business and pursuing a transaction that would address its debt."
+  },
+  {
+   "id": "C08",
+   "probability": 75,
+   "reason": "Weak off-price retailer hit by Covid store closures after its buyout was terminated, with going-concern doubt and strained liquidity at a delayed filing."
+  },
+  {
+   "id": "C09",
+   "probability": 1,
+   "reason": "Diversified building products maker with solid liquidity, positive cash flow and only long-dated moderate debt."
+  },
+  {
+   "id": "C10",
+   "probability": 68,
+   "reason": "Brand licensor with debt far above its asset value, covenant defaults under lender waivers, going-concern doubt and a strategic review pointing to a court-supervised sale."
+  },
+  {
+   "id": "C11",
+   "probability": 50,
+   "reason": "About $20 billion of buyout-era debt with interest consuming operating cash flow and large 2019 maturities approaching made a restructuring close to a coin flip, in or out of court."
+  },
+  {
+   "id": "C12",
+   "probability": 35,
+   "reason": "Persistent heavy losses and cash burn against shrinking cash and a large convertible note, partly offset by distant maturity and a credit facility."
+  },
+  {
+   "id": "C13",
+   "probability": 13,
+   "reason": "Declining print business with added acquisition debt from WorkflowOne and a large pension deficit, but expected synergies and no near-term maturity."
+  },
+  {
+   "id": "C14",
+   "probability": 3,
+   "reason": "The distress sat in the non-recourse GenOn subsidiary, while the parent had strong liquidity and cash flow."
+  },
+  {
+   "id": "C15",
+   "probability": 62,
+   "reason": "A struggling mall retailer with stores closed by COVID-19, deferred rents and thin liquidity raising going-concern doubt."
+  },
+  {
+   "id": "C16",
+   "probability": 2,
+   "reason": "Already restructured in 2014, then recapitalised and refinanced in 2018, with low leverage and solid cash."
+  },
+  {
+   "id": "C17",
+   "probability": 14,
+   "reason": "Single-product COVID test maker exposed to a fall in demand, but it had recent revenue growth, IPO cash and little debt."
+  },
+  {
+   "id": "C18",
+   "probability": 33,
+   "reason": "High leverage from its income-deposit-security structure combined with the coming loss of its major Time Warner Cable contract and a 2013 credit maturity."
+  },
+  {
+   "id": "C19",
+   "probability": 65,
+   "reason": "Going-concern doubt with credit facility debt maturing in 2019, falling florist and gift revenue, and a strategic review that pointed to asset sales."
+  },
+  {
+   "id": "C20",
+   "probability": 3,
+   "reason": "Leveraged theatre chain, but with positive cash flow, falling debt and open access to capital markets for refinancing."
+  },
+  {
+   "id": "C21",
+   "probability": 30,
+   "reason": "Offshore contractor with recurring losses, heavy secured debt and repeated covenant relief, dependent on slow-paying Mexican work and weak Gulf of Mexico demand."
+  },
+  {
+   "id": "C22",
+   "probability": 25,
+   "reason": "Thin-margin, leveraged mall and strip-centre apparel retailer filing just as COVID-19 forced store closures, though it had an undrawn portion of its revolver and no large near-term bond maturity."
+  },
+  {
+   "id": "C23",
+   "probability": 21,
+   "reason": "Persistent cash burn, supply chain cost pressure and layered convertible debt, partly offset by maturities that were mostly a couple of years out."
+  },
+  {
+   "id": "C24",
+   "probability": 24,
+   "reason": "A large term loan maturing in December 2023 with shrinking revenue made refinancing critical, though cash on hand and lender negotiations offered an out-of-court route."
+  },
+  {
+   "id": "C25",
+   "probability": 18,
+   "reason": "Chronically loss-making small telecom provider taking on very heavy debt for the Birch merger, though the new financing pointed to near-term liquidity."
+  },
+  {
+   "id": "C26",
+   "probability": 8,
+   "reason": "Continuing losses and a convertible due in 2024, but it had asset sale plans, equity issuance access and modest secured debt."
+  },
+  {
+   "id": "C27",
+   "probability": 52,
+   "reason": "Late annual report with collapsing earnings, very high leverage, strained liquidity and emergency lender financing at an addiction treatment operator."
+  },
+  {
+   "id": "C28",
+   "probability": 1,
+   "reason": "Large cash balance, growing revenue and low-coupon convertible debt made bankruptcy very unlikely."
+  },
+  {
+   "id": "C29",
+   "probability": 25,
+   "reason": "Apollo-owned silicones maker with around three billion dollars of debt and earnings that did not cover interest, though it had recently refinanced and had no large near-term maturity."
+  },
+  {
+   "id": "C30",
+   "probability": 2,
+   "reason": "Clinical-stage biotech funded by collaborations and equity with solid cash runway and little debt."
+  },
+  {
+   "id": "C31",
+   "probability": 9,
+   "reason": "Heavily leveraged home-infusion provider, but the merger with Option Care being announced around the filing date offered a refinancing and deleveraging path."
+  },
+  {
+   "id": "C32",
+   "probability": 62,
+   "reason": "Small shipping company with covenant defaults, going-concern doubt and forced asset sales in a very weak dry bulk market."
+  },
+  {
+   "id": "C33",
+   "probability": 48,
+   "reason": "Online used-car retailer with heavy cash burn, a large convertible note load and collapsing used-car demand, although the CarLotz merger had added some cash."
+  },
+  {
+   "id": "C34",
+   "probability": 48,
+   "reason": "Seismic contractor with about $300 million of secured notes, recurring losses, accident liabilities and thin liquidity."
+  },
+  {
+   "id": "C35",
+   "probability": 64,
+   "reason": "Its $300 million of senior secured notes matured in September 2012 with no clear refinancing, making a prepackaged restructuring likely."
+  },
+  {
+   "id": "C36",
+   "probability": 6,
+   "reason": "Leveraged education publisher with declining legacy sales, but it had adequate cash, no near-term note maturity and a supportive controlling holder."
+  },
+  {
+   "id": "C37",
+   "probability": 60,
+   "reason": "Going-concern doubt with large near-term debt maturities from acquisitions, heavy losses and reliance on dilutive share issuance."
+  },
+  {
+   "id": "C38",
+   "probability": 36,
+   "reason": "Specialty pharma with heavy Deerfield debt, generic pressure on Vimovo and weak product launches, partly offset by remaining cash and cost cuts."
+  },
+  {
+   "id": "C39",
+   "probability": 1,
+   "reason": "Profitable and cash generative after refinancing its expensive debt in 2010 and 2011."
+  },
+  {
+   "id": "C40",
+   "probability": 27,
+   "reason": "Digital health roll-up with large convertible debt, continuing losses, and governance and India subsidiary disputes, partly offset by saleable businesses."
+  },
+  {
+   "id": "C41",
+   "probability": 1.5,
+   "reason": "Rail and infrastructure products supplier with moderate bank debt after 2022 acquisitions and a supportive infrastructure spending backdrop."
+  },
+  {
+   "id": "C42",
+   "probability": 25,
+   "reason": "Recently listed visual effects company with heavy losses, thin liquidity and dependence on repeated outside financing while building a costly Florida studio."
+  },
+  {
+   "id": "C43",
+   "probability": 2,
+   "reason": "Loss-making outpatient mental health provider, but with growing demand, sizeable cash from its IPO and strong sponsor backing."
+  },
+  {
+   "id": "C44",
+   "probability": 12,
+   "reason": "The costly and troubled ramp-up of the Mooresboro zinc plant was draining cash against secured debt, though capital markets had remained open to it."
+  },
+  {
+   "id": "C45",
+   "probability": 6,
+   "reason": "Dry bulk shipping rates were at record lows in early 2016, but its cargo-focused model had held up better than pure shipowners."
+  },
+  {
+   "id": "C46",
+   "probability": 20,
+   "reason": "Steep newspaper revenue decline against heavy debt and a large underfunded pension, partly offset by the 2018 refinancing that pushed out maturities."
+  },
+  {
+   "id": "C47",
+   "probability": 6,
+   "reason": "The outdoor business was itself viable, but its parent iHeart was heavily distressed and owed it a large intercompany balance."
+  },
+  {
+   "id": "C48",
+   "probability": 2.5,
+   "reason": "High leverage from the Constant Contact acquisition, but subscription revenue produced solid free cash flow with no near-term maturity wall."
+  },
+  {
+   "id": "C49",
+   "probability": 1,
+   "reason": "Small battery and communications maker with modest acquisition debt and a healthy order backlog."
+  },
+  {
+   "id": "C50",
+   "probability": 23,
+   "reason": "Rural hospital operator with very high leverage since its spin-off, recurring losses and reliance on hospital sales to meet tightening covenants."
+  },
+  {
+   "id": "C51",
+   "probability": 1,
+   "reason": "Recently IPO'd internet radio company with fast revenue growth, cash on hand and little debt, so losses alone did not point to insolvency."
+  },
+  {
+   "id": "C52",
+   "probability": 1,
+   "reason": "Large cash balance and minimal debt gave it ample runway despite widening 2022 operating losses."
+  },
+  {
+   "id": "C53",
+   "probability": 10,
+   "reason": "Mall-based children's retailer filing just as COVID closed its stores, but it entered with a profitable business and modest revolver debt."
+  },
+  {
+   "id": "C54",
+   "probability": 18,
+   "reason": "Heavy debt from the CB&I merger and repeated charges on the Cameron LNG and other legacy projects strained liquidity, though it had a large backlog and planned asset sales."
+  },
+  {
+   "id": "C55",
+   "probability": 9,
+   "reason": "Shrinking customer base and continuing cash burn, offset by a remaining cash cushion and moderate revolver debt."
+  },
+  {
+   "id": "C56",
+   "probability": 0.5,
+   "reason": "Strongly free-cash-flow-positive subscription business whose negative equity came from buybacks rather than distress."
+  },
+  {
+   "id": "C57",
+   "probability": 4,
+   "reason": "Leveraged small oil producer, but oil was near $100 and capital markets were open at the filing date."
+  },
+  {
+   "id": "C58",
+   "probability": 0.5,
+   "reason": "Growing subscription software company with net cash and only small accounting losses."
+  },
+  {
+   "id": "C59",
+   "probability": 55,
+   "reason": "Failed Canadian wood pellet investments left it with debt due to GSO that it lacked the liquidity to repay, raising going-concern doubt and a strategic review."
+  },
+  {
+   "id": "C60",
+   "probability": 38,
+   "reason": "Post-SPAC telecom equipment maker with heavy cash burn, covenant trouble on its senior and convertible debt, and thin liquidity."
+  },
+  {
+   "id": "C61",
+   "probability": 14,
+   "reason": "Small contract land driller with term-loan debt facing falling US rig demand, though its loan was not due until 2023 and covenants were light."
+  },
+  {
+   "id": "C62",
+   "probability": 2,
+   "reason": "Orthotics and prosthetics provider had refinanced its debt in 2018 and finished its accounting restatement, with stable cash flow."
+  },
+  {
+   "id": "C63",
+   "probability": 1,
+   "reason": "Heavily leveraged diagnostics company, but with large, recurring cash flow and good access to capital markets."
+  },
+  {
+   "id": "C64",
+   "probability": 0.5,
+   "reason": "3D measurement company with a net cash balance sheet and essentially no debt at the time."
+  },
+  {
+   "id": "C65",
+   "probability": 24,
+   "reason": "Tiny Gulf Coast oil and gas producer already restructured in 2012, still burning cash with thin liquidity and dependent on its credit facility and equity raises."
+  },
+  {
+   "id": "C66",
+   "probability": 2,
+   "reason": "Small life-science tools maker with moderate bank debt and covenant pressure, but positive adjusted cash flow."
+  },
+  {
+   "id": "C67",
+   "probability": 1,
+   "reason": "Loss-making drug company with sizeable debt, but growing Linzess revenue, solid cash and a large market value."
+  },
+  {
+   "id": "C68",
+   "probability": 2,
+   "reason": "Marcellus gas producer hit by low gas prices, but with moderate debt, saleable assets and open capital access in early 2012."
+  },
+  {
+   "id": "C69",
+   "probability": 1.5,
+   "reason": "Restaurant technology and government contractor with low debt and modest but roughly break-even operations."
+  },
+  {
+   "id": "C70",
+   "probability": 2,
+   "reason": "Small oil producer that had been cutting debt through asset sales while oil prices were near 100 dollars."
+  },
+  {
+   "id": "C71",
+   "probability": 1,
+   "reason": "Holding company with little debt and valuable stakes in CompX and Kronos; legacy environmental liabilities are long-dated and manageable."
+  },
+  {
+   "id": "C72",
+   "probability": 38,
+   "reason": "Very high leverage from the debt-funded Alliance HealthCare acquisition, with thin cash flow and rising interest costs in outpatient imaging."
+  },
+  {
+   "id": "C73",
+   "probability": 2,
+   "reason": "Loss-making, but holds a large cash balance with essentially no debt."
+  },
+  {
+   "id": "C74",
+   "probability": 0.3,
+   "reason": "Regulated, investment-grade utility subsidiary of Xcel Energy with stable cost recovery."
+  },
+  {
+   "id": "C75",
+   "probability": 0.7,
+   "reason": "Growing medical device company with ample cash, modest debt and good access to equity markets."
+  },
+  {
+   "id": "C76",
+   "probability": 0.3,
+   "reason": "Large, profitable packaging leader with strong cash flow and easy capital markets access."
+  },
+  {
+   "id": "C77",
+   "probability": 72,
+   "reason": "Highly leveraged small Eagle Ford shale producer reporting in the April 2020 oil price collapse, with borrowing base and covenant pressure."
+  },
+  {
+   "id": "C78",
+   "probability": 14,
+   "reason": "Persistent heavy cash burn and working capital strain at a radiation equipment maker with term debt, partly offset by a still meaningful cash balance."
+  },
+  {
+   "id": "C79",
+   "probability": 4,
+   "reason": "Leveraged printer in secular decline, but with positive cash flow, large scale and manageable near-term maturities."
+  },
+  {
+   "id": "C80",
+   "probability": 9,
+   "reason": "Leveraged mall apparel retailer hit by COVID, but it had completed an out-of-court debt restructuring in late 2020 and demand was recovering."
+  }
+ ]
+}
