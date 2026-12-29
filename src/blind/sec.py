@@ -3,6 +3,7 @@
 import gzip
 import hashlib
 import json
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -12,17 +13,19 @@ ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "data" / "cache"
 AGENT = "blind-balance-sheets/0.1 (educational research script)"
 _last = 0.0
+_turn = threading.Lock()
 
 
-def get(url: str) -> dict | None:
-    """Return parsed JSON, or None when the SEC has no such document."""
+def get(url: str, fresh: bool = False) -> dict | None:
+    """Return parsed JSON, or None when the SEC has no such document. `fresh` skips the cache."""
     global _last
     path = CACHE / (hashlib.sha256(url.encode()).hexdigest()[:24] + ".json.gz")
-    if path.exists():
+    if path.exists() and not fresh:
         return json.loads(gzip.decompress(path.read_bytes()))
     for attempt in range(5):
-        time.sleep(max(0.0, 0.14 - (time.monotonic() - _last)))
-        _last = time.monotonic()
+        with _turn:
+            time.sleep(max(0.0, 0.14 - (time.monotonic() - _last)))
+            _last = time.monotonic()
         request = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept-Encoding": "gzip"})
         try:
             with urllib.request.urlopen(request, timeout=60) as response:
@@ -46,18 +49,20 @@ def get(url: str) -> dict | None:
     return json.loads(body)
 
 
-def facts(cik: int) -> dict | None:
-    return get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")
+def facts(cik: int, fresh: bool = False) -> dict | None:
+    return get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json", fresh)
 
 
-def filings(cik: int) -> tuple[dict, list[dict]] | None:
-    """Company header and every filing, oldest first."""
-    head = get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
+def filings(cik: int, fresh: bool = False, since: str = "") -> tuple[dict, list[dict]] | None:
+    """Company header and every filing, oldest first. Older blocks that end before `since` are skipped."""
+    head = get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json", fresh)
     if head is None:
         return None
     blocks = [head["filings"]["recent"]]
     for extra in head["filings"]["files"]:
-        block = get("https://data.sec.gov/submissions/" + extra["name"])
+        if extra["filingTo"] < since:
+            continue
+        block = get("https://data.sec.gov/submissions/" + extra["name"], fresh)
         if block:
             blocks.append(block)
     rows = []

@@ -1,15 +1,18 @@
 """Second judge: an open model run locally through Ollama, repeatable by anyone."""
 
 import json
+import re
 import sys
+import urllib.error
 import urllib.request
 
 from . import sec
 
 MODEL = "gpt-oss:20b"
+CONTEXT = 32768 if sys.argv[1:] == ["3"] else 16384
 
 
-def ask(prompt: str, blind: bool) -> list[dict]:
+def ask(prompt: str, blind: bool, seed: int = 617) -> list[dict]:
     fields = {"id": {"type": "string"}, "probability": {"type": "number"}, "reason": {"type": "string"}}
     if blind:
         fields["name_guess"] = {"type": "string"}
@@ -24,7 +27,7 @@ def ask(prompt: str, blind: bool) -> list[dict]:
         "messages": [{"role": "user", "content": prompt + '\nReply with JSON: {"answers": [...]}'}],
         "format": schema,
         "stream": False,
-        "options": {"temperature": 0, "seed": 617, "num_ctx": 16384},
+        "options": {"temperature": 0, "seed": seed, "num_ctx": CONTEXT},
     }
     request = urllib.request.Request(
         "http://localhost:11434/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"}
@@ -50,6 +53,37 @@ def round_two() -> None:
     target.write_text(json.dumps(answers, indent=1), encoding="utf-8")
 
 
+def forward() -> None:
+    folder = sec.ROOT / "sealed" / "forward"
+    parts = folder / "local_parts"
+    parts.mkdir(exist_ok=True)
+    answers: list[dict] = []
+    seeds = {}
+    for path in sorted((folder / "prompts").glob("set_*.txt")):
+        part = parts / f"{path.stem}.json"
+        if not part.exists():
+            prompt = path.read_text(encoding="utf-8")
+            codes = sorted(re.findall(r"^### (K\d+)", prompt, re.MULTILINE))
+            for seed in (617, 617, 618, 619):
+                try:
+                    batch = ask(prompt, "name_guess" in prompt, seed)
+                except (urllib.error.URLError, json.JSONDecodeError, TimeoutError):
+                    batch = []
+                if sorted(r["id"] for r in batch) == codes and all(
+                    0 <= r["probability"] <= 100 for r in batch
+                ):
+                    break
+            else:
+                sys.exit(f"{path.stem}: no complete answer")
+            part.write_text(json.dumps({"seed": seed, "answers": batch}), encoding="utf-8")
+            print(path.stem, len(batch), seed, flush=True)
+        done = json.loads(part.read_text(encoding="utf-8"))
+        seeds[path.stem] = done["seed"]
+        answers += done["answers"]
+    (folder / "local_seeds.json").write_text(json.dumps(seeds), encoding="utf-8")
+    (folder / "answers_gpt-oss-20b.json").write_text(json.dumps(answers), encoding="utf-8")
+
+
 def main() -> None:
     """One small file per prompt, so that an interrupted run continues where it stopped."""
     parts = sec.ROOT / "sealed" / "local_parts"
@@ -70,4 +104,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    round_two() if sys.argv[1:] == ["2"] else main()
+    {"2": round_two, "3": forward}.get(sys.argv[1] if sys.argv[1:] else "", main)()
