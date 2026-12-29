@@ -129,31 +129,31 @@
   "mean_probability": {
    "blurred": {
     "failed": 30.8,
-    "survived": 7.7
+    "survived": 7.74
    },
    "own": {
-    "failed": 43.7,
-    "survived": 3.8
+    "failed": 43.66,
+    "survived": 3.81
    },
    "swapped": {
-    "failed": 20.0,
-    "survived": 15.7
+    "failed": 20.03,
+    "survived": 15.71
    },
    "no_instruction": {
-    "failed": 96.5,
-    "survived": 1.7
+    "failed": 96.49,
+    "survived": 1.74
    },
    "round1_blind": {
-    "failed": 84.1,
-    "survived": 3.1
+    "failed": 84.06,
+    "survived": 3.11
    },
    "round1_named": {
-    "failed": 44.7,
-    "survived": 4.5
+    "failed": 44.69,
+    "survived": 4.54
    },
    "round1_name_only": {
-    "failed": 41.1,
-    "survived": 4.0
+    "failed": 41.14,
+    "survived": 4.04
    }
   }
  }

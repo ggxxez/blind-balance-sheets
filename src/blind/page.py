@@ -6,12 +6,18 @@ import math
 from . import sec
 from .round2 import CONDITIONS, load_cases, load_round2, partners
 
-NAMES = {"C80": "J.Jill", "C10": "Sequential Brands"}
+NOT_CHAPTER_11 = {"C38": "filed in Canada"}
 
 
 def whole(value: float) -> int:
     """Round halves up, as the page's own script does."""
     return math.floor(value + 0.5)
+
+
+def outcome(case: dict, dropped: set[str]) -> str:
+    if case["id"] in dropped:
+        return NOT_CHAPTER_11.get(case["id"], "affiliate filed")
+    return "filed" if case["failed"] else "did not file"
 
 
 def main() -> None:
@@ -40,6 +46,7 @@ def main() -> None:
         point("Claude: names hidden, blurred", main_judge, "blurred"),
         point("Altman Z'': blurred", main_judge, "altman_blurred", "formula"),
         point("Altman Z'': exact figures", main_judge, "altman", "formula"),
+        point("Liabilities / assets: blurred", main_judge, "leverage_blurred", "formula"),
     ]
     local = report.get("gpt-oss-20b")
     if local:
@@ -50,10 +57,13 @@ def main() -> None:
         "pairs": report["pairs_used"],
         "facts": [
             [f"{len(exact)} of 80", "companies named correctly from scaled figures with exact ratios"],
-            [f"{len(blurred_hits)} of 80", "still named after a 15% random error on every figure"],
+            [
+                f"{len(blurred_hits)} of 80",
+                "still named after blurring every figure by about 15% and telling it to ignore later knowledge",
+            ],
             [
                 f"{whole(four['name_effect'])} points",
-                "average shift in bankruptcy probability from changing only the name",
+                "average shift in bankruptcy probability from swapping the name, figures unchanged",
             ],
             [
                 f"{whole(mean['no_instruction']['failed'])}% to {whole(mean['round1_named']['failed'])}%",
@@ -62,14 +72,19 @@ def main() -> None:
         ],
         "auc": auc,
         "blur_text": (
-            f"Next, I put a random error of about 15% on every figure. The model still named {len(blurred_hits)} of 80. Its score "
+            f"Next, I put a random error of about 15% on every figure and told the model to use nothing that became known later, "
+            f"which the first prompt had not said. It still named {len(blurred_hits)} of 80. Its score "
             f"fell to {main_judge['auc']['blurred']['auc']:.2f}, against {main_judge['auc']['altman_blurred']['auc']:.2f} for the formula. "
             f"My limit was 8 names, fixed in advance, so I do not count that as a win. Without the companies it named, the lead is "
             f"{three['difference_there']:.2f} and its interval includes zero ({three['interval_there'][0]:.2f} to {three['interval_there'][1]:.2f})."
         ),
         "example": [
-            {"name": NAMES[who], "p": answers[c]["C80"]["probability"], "reason": answers[c]["C80"]["reason"]}
-            for c, who in (("own", "C80"), ("swapped", "C10"))
+            {"name": label, "p": answers[c]["C80"]["probability"], "reason": answers[c]["C80"]["reason"]}
+            for c, label in (
+                ("own", "Labelled J.Jill"),
+                ("blurred", "No name"),
+                ("swapped", "Labelled Sequential Brands, which went bankrupt"),
+            )
         ],
         "swap": [
             {
@@ -97,14 +112,14 @@ def main() -> None:
             },
         ],
         "sentence_note": (
-            f"Average probability with names and exact figures shown. AUC is {main_judge['auc']['no_instruction']['auc']:.3f} without the sentence "
-            f"and {main_judge['auc']['round1_named']['auc']:.3f} with it. The two runs grouped the companies into sessions differently."
+            f"Average probability with names and exact figures shown. AUC is {main_judge['auc']['no_instruction']['auc']:.3f} without the instruction "
+            f"and {main_judge['auc']['round1_named']['auc']:.3f} with it. The two runs also put the companies into different groups of ten, so a small part of the gap may come from that."
         ),
         "companies": [
             {
                 "name": c["name"],
                 "year": c["period"][:7],
-                "outcome": "failed" if c["failed"] else "survived",
+                "outcome": outcome(c, dropped),
                 "dropped": c["id"] in dropped,
                 "named": c["id"] in exact,
                 "blurnamed": c["id"] in blurred_hits,

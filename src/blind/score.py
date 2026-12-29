@@ -108,7 +108,7 @@ def main() -> None:
             if condition == "blind":
                 hits = [i for i, c in zip(ids, cases) if words(rows[i]["name_guess"]) & words(c["name"])]
                 named = [
-                    i for i in ids if rows[i]["name_guess"].strip().lower() not in ("unknown", "", "n/a")
+                    i for i in ids if not rows[i]["name_guess"].strip().lower().startswith(("unknown", "n/a"))
                 ]
                 guesses[name] = {"offered": len(named), "right": hits}
     draws = bootstrap(scores, failed, pair)

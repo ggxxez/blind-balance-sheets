@@ -204,7 +204,7 @@ def judge_report(judge: str, cases: list[dict], keep: np.ndarray, formulas: dict
             "stronger": "name" if pull[0] > 0 else "figures" if pull[1] < 0 else "undecided",
         },
         "mean_probability": {
-            n: {"failed": round(float(s[failed].mean()), 1), "survived": round(float(s[~failed].mean()), 1)}
+            n: {"failed": round(float(s[failed].mean()), 2), "survived": round(float(s[~failed].mean()), 2)}
             for n, s in p.items()
             if n not in formulas
         },

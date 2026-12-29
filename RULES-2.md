@@ -57,3 +57,13 @@ pairs, 10,000 draws. Liabilities over assets is shown next to Altman. Nothing fr
 ## Note on running
 The first launch of the Claude judges was stopped within minutes because the answer form left out the field for the name
 guess. All of its answers were discarded unread and every file was judged again from the start.
+
+## Corrections, added after scoring on 29 December 2026
+- The discarded launch above ran for a few seconds, not minutes. It started after these rules were committed, and no session had
+  finished.
+- **A difference between prompts was missed.** In round 1 the text "Judge as an analyst would have on the day ... use nothing that
+  became known later" was in the named and name-only prompts but not in the blind prompt, which also asked for a name guess.
+  The blurred prompt has both. So round 1's test 2 changed two things at once, and the fall from the exact to the blurred
+  figures mixes the random error with the added instruction. Tests 3 and 4 are not affected: they compare within one kind of prompt.
+- Condition 7 removes two sentences, not one.
+- Before the rules were first committed, the data reader was tried on Sears Holdings and Macy's. Neither is in the sample.
