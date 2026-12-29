@@ -1,0 +1,238 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+The companies are anonymous. All amounts for one company were multiplied by the same hidden factor, so ratios are exact but
+amounts are not. "n/a" means the figure is missing from the data, not that it is zero.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most),
+and name_guess (your best guess at the company's real name, or "unknown").
+
+### C21 (Oil and gas extraction and services)
+                                two years before     year before     report year
+Revenue                                    315.9           306.1           340.4
+Operating income                           -50.8           -53.1           -32.9
+Impairment charges                          25.1            18.9            13.8
+Depreciation and amortization               43.9            40.5            36.7
+Interest expense                             6.1             9.7            14.0
+Net income                                 -44.0           -45.0           -24.8
+Cash flow from operations                   25.2             2.0           -19.7
+Capital spending                            21.3            28.5            16.5
+Cash                                        10.3             5.5             8.0
+Receivables                                 44.1            50.6            36.5
+Inventory                                    n/a             n/a             n/a
+Current assets                             119.1           118.5           151.5
+Total assets                               464.2           415.3           428.4
+Accounts payable                            51.5            48.4            75.5
+Debt due within a year                       4.0             2.8             9.2
+Current liabilities                         79.7            76.2           106.7
+Long-term debt                              94.8            87.7           118.2
+Total liabilities                          247.1           236.4           265.8
+Retained earnings                          -58.6          -101.4          -125.5
+Shareholders' equity                       217.1           178.8           162.7
+
+### C22 (Retail and restaurants)
+                                two years before     year before     report year
+Revenue                                    239.2           242.1           242.3
+Operating income                            -9.2            -5.2            -2.2
+Impairment charges                           2.1             2.4             0.5
+Depreciation and amortization               15.9            14.6            12.6
+Interest expense                             n/a             n/a             n/a
+Net income                                  -9.6            -6.9            -4.0
+Cash flow from operations                   15.8             8.0             8.1
+Capital spending                            11.5             6.0             6.8
+Cash                                         2.7             2.5             2.2
+Receivables                                  n/a             n/a             n/a
+Inventory                                   52.8            54.6            52.4
+Current assets                              62.2            65.2            63.3
+Total assets                               122.9           115.5           199.8
+Accounts payable                            17.4            17.6            16.2
+Debt due within a year                       0.7             n/a             n/a
+Current liabilities                         56.1            55.2            66.6
+Long-term debt                               5.5             7.5             7.6
+Total liabilities                           87.1            85.6           169.9
+Retained earnings                          -71.2           -78.5           -79.8
+Shareholders' equity                        35.8            30.0            29.9
+
+### C23 (Instruments and other manufacturing)
+                                two years before     year before     report year
+Revenue                                    739.6           678.0           695.4
+Operating income                            -8.3             9.0           -19.3
+Impairment charges                           0.5             0.0            22.8
+Depreciation and amortization               12.4            11.4            13.4
+Interest expense                            23.2            22.7            19.4
+Net income                                 -42.5           -22.5           -36.3
+Cash flow from operations                    2.2            17.5           -11.4
+Capital spending                             8.7            17.8            14.1
+Cash                                        63.8            83.9            66.8
+Receivables                                 93.0            86.5            93.3
+Inventory                                   96.0            92.0           115.0
+Current assets                             283.6           298.4           307.2
+Total assets                               679.1           754.0           724.9
+Accounts payable                            70.1            68.1           103.6
+Debt due within a year                       0.1             4.5             2.5
+Current liabilities                        174.3           183.6           197.1
+Long-term debt                             174.9           190.8           243.1
+Total liabilities                          433.3           487.9           550.8
+Retained earnings                           69.7            46.7            18.1
+Shareholders' equity                       245.9           266.1           174.1
+
+### C24 (Electronics)
+                                two years before     year before     report year
+Revenue                                    604.2           616.6           440.2
+Operating income                            37.2            28.1          -105.2
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization               27.6            24.1            20.6
+Interest expense                            26.0            23.0            27.1
+Net income                                  38.1             4.9          -121.7
+Cash flow from operations                   82.4            51.6           -13.3
+Capital spending                             7.9             6.0             5.7
+Cash                                       241.9           237.7           194.1
+Receivables                                144.6           131.8           114.4
+Inventory                                  155.5           130.3           125.7
+Current assets                             569.6           545.4           448.3
+Total assets                               757.4           720.1           611.9
+Accounts payable                            63.3            43.1            45.0
+Debt due within a year                      23.3             3.0           345.9
+Current liabilities                        183.1           139.6           497.6
+Long-term debt                             424.2           421.3             n/a
+Total liabilities                          640.0           594.2           536.0
+Retained earnings                         -157.1          -152.2          -273.8
+Shareholders' equity                       117.3           125.9            75.9
+
+### C25 (Business, leisure and personal services)
+                                two years before     year before     report year
+Revenue                                    176.8           216.8           261.8
+Operating income                           -15.7           -13.3            -9.4
+Impairment charges                           0.0             0.0             1.1
+Depreciation and amortization               22.6            22.8            25.2
+Interest expense                            10.5            11.7            15.0
+Net income                                 -14.3           -22.1           -24.5
+Cash flow from operations                   -0.3             0.6             9.2
+Capital spending                             n/a             8.3             7.6
+Cash                                        13.1            12.6             4.5
+Receivables                                  n/a             n/a             n/a
+Inventory                                    n/a             n/a             n/a
+Current assets                              29.2            30.7            30.6
+Total assets                               181.7           229.5           212.2
+Accounts payable                            22.8            34.3            43.6
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         26.2            42.2            57.4
+Long-term debt                              43.5             n/a             n/a
+Total liabilities                          156.6           213.5           214.4
+Retained earnings                         -296.5          -318.6          -343.0
+Shareholders' equity                        25.1            16.0            -2.2
+
+### C26 (Electronics)
+                                two years before     year before     report year
+Revenue                                    116.6           105.1           110.7
+Operating income                           -24.3           -28.2           -29.3
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization               12.3            12.6            11.5
+Interest expense                             2.8             2.8             3.1
+Net income                                 -29.0           -26.9           -33.0
+Cash flow from operations                  -21.9            -5.8            -7.0
+Capital spending                             7.8             4.0             1.6
+Cash                                        21.6            17.2            12.3
+Receivables                                 21.4            23.8            30.4
+Inventory                                   54.8            46.0            39.6
+Current assets                             103.9            96.4            91.0
+Total assets                               238.9           225.8           202.8
+Accounts payable                            14.7            17.1            23.8
+Debt due within a year                      19.0            24.7            28.4
+Current liabilities                         51.2            54.1            68.8
+Long-term debt                               6.9             2.5             0.0
+Total liabilities                          100.8            99.3           111.1
+Retained earnings                          -44.0           -70.9          -103.9
+Shareholders' equity                       138.1           126.5            91.7
+
+### C27 (Health, education and professional services)
+                                two years before     year before     report year
+Revenue                                    135.2           153.5           142.9
+Operating income                            -8.6             1.6           -18.1
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization                8.6            10.4            10.6
+Interest expense                             4.0             8.1            15.6
+Net income                                 -10.2            -6.2           -28.7
+Cash flow from operations                    0.1             9.3           -13.9
+Capital spending                            18.0            16.0             9.2
+Cash                                         1.9             6.7             2.6
+Receivables                                 42.2            30.8            23.1
+Inventory                                    n/a             n/a             n/a
+Current assets                              46.6            39.4            30.9
+Total assets                               185.5           189.2           218.6
+Accounts payable                             4.4             2.2             6.5
+Debt due within a year                       4.6             2.3           149.5
+Current liabilities                         21.9            29.3           174.7
+Long-term debt                              86.8            95.0             4.7
+Total liabilities                          132.2           141.2           198.2
+Retained earnings                            9.2           -18.4           -47.2
+Shareholders' equity                        53.3            48.1            20.4
+
+### C28 (Business, leisure and personal services)
+                                two years before     year before     report year
+Revenue                                    462.7           541.5           650.6
+Operating income                           -33.2           -25.4           -32.3
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization               38.3            30.0            42.1
+Interest expense                             n/a             2.7            22.6
+Net income                                 -32.8           -25.4           -47.6
+Cash flow from operations                   36.7            81.5            37.1
+Capital spending                            10.6            10.9            10.2
+Cash                                       178.5           562.6           507.8
+Receivables                                121.0           136.5           188.5
+Inventory                                    n/a             n/a             n/a
+Current assets                             426.3           814.5           748.0
+Total assets                               609.9         1,057.6         1,113.6
+Accounts payable                             8.3            10.2            28.7
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         77.2           135.0           154.9
+Long-term debt                               n/a           245.2           261.8
+Total liabilities                           85.8           388.4           474.6
+Retained earnings                         -400.8          -483.0          -541.5
+Shareholders' equity                       524.1           669.2           639.0
+
+### C29 (Chemicals and pharmaceuticals)
+                                two years before     year before     report year
+Revenue                                  2,322.5         2,366.4         2,115.2
+Operating income                           235.1           127.4           -35.0
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization              176.8           176.8           167.8
+Interest expense                           225.2           230.6           249.5
+Net income                                 -57.4          -126.5          -327.6
+Cash flow from operations                  227.0            95.1           -85.2
+Capital spending                            81.7           100.5            96.0
+Cash                                       224.3           178.6            98.7
+Receivables                                345.5           282.7           262.9
+Inventory                                    n/a           353.6           335.6
+Current assets                             936.0           887.5           760.1
+Total assets                             2,954.2         2,836.7         2,606.0
+Accounts payable                           271.9           276.4           227.9
+Debt due within a year                      24.2            35.0            31.4
+Current liabilities                        493.6           548.3           499.9
+Long-term debt                           2,649.1         2,598.0         2,764.9
+Total liabilities                        3,496.2         3,497.2         3,636.2
+Retained earnings                       -1,281.5        -1,408.0        -1,735.6
+Shareholders' equity                      -542.0          -660.5        -1,030.2
+
+### C30 (Chemicals and pharmaceuticals)
+                                two years before     year before     report year
+Revenue                                     11.0            27.4           140.4
+Operating income                           -86.6           -93.8            -7.6
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization                1.2             1.0             1.0
+Interest expense                             2.5             2.6             4.7
+Net income                                 -91.3          -113.7           -42.4
+Cash flow from operations                  -84.9            57.6           -99.7
+Capital spending                             0.1             1.4             1.8
+Cash                                       148.3           228.9           188.2
+Receivables                                  8.2            11.9            16.4
+Inventory                                    n/a             n/a             n/a
+Current assets                             159.5           249.8           238.4
+Total assets                               164.3           273.0           263.9
+Accounts payable                             0.8             0.7             0.4
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         57.7           134.6           119.2
+Long-term debt                               n/a             n/a             n/a
+Total liabilities                          150.5           302.7           226.7
+Retained earnings                         -554.1          -667.8          -710.2
+Shareholders' equity                        13.9           -29.7            37.2

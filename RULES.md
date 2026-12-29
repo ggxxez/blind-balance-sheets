@@ -64,3 +64,4 @@ likely to be detected, so "no" means "not shown", not "equal".
    prompts, so that anyone can repeat it. The two tests above are decided on Claude only; the second judge is description.
 3. **The draw was started twice.** The first run crashed after one pair, on a figure filed without a start date. Nothing
    had been sealed, written or looked at. The reader now skips such figures. The second run used a new random seed.
+4. **Setting for the Claude judges.** Reasoning effort is "high" in every condition: 24 sessions, one per prompt file.
