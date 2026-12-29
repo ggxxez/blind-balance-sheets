@@ -230,7 +230,7 @@ def score() -> None:
             print(f"{judge} has not judged yet")
             continue
         report[judge] = judge_report(judge, cases, keep, formulas)
-    (results / "round2_scores.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
+    (results / "round2_scores.json").write_text(json.dumps(report, indent=1), encoding="utf-8", newline="\n")
     print(json.dumps(report, indent=1))
 
 

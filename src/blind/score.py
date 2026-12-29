@@ -138,7 +138,7 @@ def main() -> None:
         },
         "name_guesses": guesses,
     }
-    (results / "scores.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
+    (results / "scores.json").write_text(json.dumps(report, indent=1), encoding="utf-8", newline="\n")
     if not key_path.exists():
         key_path.write_text(text, encoding="utf-8", newline="")
     print(json.dumps(report, indent=1))
