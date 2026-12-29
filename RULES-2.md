@@ -53,3 +53,7 @@ pairs, 10,000 draws. Liabilities over assets is shown next to Altman. Nothing fr
 - Swapped tables can look odd for the company named. Pairs share an industry group, not a business.
 - For a few companies the only long-term debt tag includes the part due within a year, so that part appears twice.
 - Round 1 matched balance sheet dates within 46 days, which can cross a quarter end.
+
+## Note on running
+The first launch of the Claude judges was stopped within minutes because the answer form left out the field for the name
+guess. All of its answers were discarded unread and every file was judged again from the start.
