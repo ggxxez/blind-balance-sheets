@@ -62,3 +62,5 @@ likely to be detected, so "no" means "not shown", not "equal".
    Companies are judged ten at a time.
 2. **A second judge.** gpt-oss:20b, an open model run locally at temperature 0 with a fixed seed, judges the same
    prompts, so that anyone can repeat it. The two tests above are decided on Claude only; the second judge is description.
+3. **The draw was started twice.** The first run crashed after one pair, on a figure filed without a start date. Nothing
+   had been sealed, written or looked at. The reader now skips such figures. The second run used a new random seed.

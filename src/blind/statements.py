@@ -104,6 +104,8 @@ def _value(gaap: dict, tag: str, end: date, filed: str, flow: bool) -> float | N
             continue
         if abs((_day(unit["end"]) - end).days) > 8:
             continue
+        if flow and "start" not in unit:
+            continue
         if flow and not 340 <= (_day(unit["end"]) - _day(unit["start"])).days <= 385:
             continue
         if best is None or unit["filed"] >= best["filed"]:

@@ -69,3 +69,8 @@ def test_debt_due_adds_borrowings_without_double_counting():
     assert extract(gaap, "2015-12-31", "2016-03-01")[2]["debt_due_within_a_year"] == 15
     gaap["DebtCurrent"] = tag(16)
     assert extract(gaap, "2015-12-31", "2016-03-01")[2]["debt_due_within_a_year"] == 16
+
+
+def test_flow_filed_without_a_start_date_is_skipped():
+    gaap = {"NetIncomeLoss": {"units": {"USD": [unit("2015-12-31", 5, "2016-03-01")]}}}
+    assert extract(gaap, "2015-12-31", "2016-03-01")[2]["net_income"] is None
