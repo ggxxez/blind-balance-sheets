@@ -55,3 +55,10 @@ likely to be detected, so "no" means "not shown", not "equal".
 - Companies that were bought or went private within three years are missing from the survivors.
 - Going-concern warnings, debt covenants and news are not shown. A real analyst would read them.
 - The model may recognise a company from its figures even without a name. The name guesses only partly measure that.
+
+## Amendments made after the draw started and before any judgment
+1. **How the judges run.** Each Claude session reads one prompt file and may use no other tool. The session logs are
+   checked for this, and a session that used anything else is thrown away and repeated. The model is Claude Opus 5.6.
+   Companies are judged ten at a time.
+2. **A second judge.** gpt-oss:20b, an open model run locally at temperature 0 with a fixed seed, judges the same
+   prompts, so that anyone can repeat it. The two tests above are decided on Claude only; the second judge is description.
