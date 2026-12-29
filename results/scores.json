@@ -1,0 +1,187 @@
+{
+ "companies": 80,
+ "fingerprint_checked": "6693d15059bb251b36e816a724f6e35b1b6200a7b557b900e76a30de4e378a9f",
+ "scores": {
+  "altman": {
+   "auc": 0.7756,
+   "interval": [
+    0.6594,
+    0.8706
+   ]
+  },
+  "leverage": {
+   "auc": 0.785,
+   "interval": [
+    0.6831,
+    0.8744
+   ]
+  },
+  "claude-opus-5-6/blind": {
+   "auc": 0.9809,
+   "interval": [
+    0.9569,
+    0.9988
+   ],
+   "brier": 0.0777,
+   "right_at_50": 72,
+   "failed_above_50": 32,
+   "survivors_above_50": 0
+  },
+  "claude-opus-5-6/named": {
+   "auc": 0.9772,
+   "interval": [
+    0.9506,
+    0.9962
+   ],
+   "brier": 0.1904,
+   "right_at_50": 56,
+   "failed_above_50": 16,
+   "survivors_above_50": 0
+  },
+  "claude-opus-5-6/name_only": {
+   "auc": 0.9775,
+   "interval": [
+    0.9487,
+    0.9981
+   ],
+   "brier": 0.2099,
+   "right_at_50": 52,
+   "failed_above_50": 12,
+   "survivors_above_50": 0
+  },
+  "gpt-oss-20b/blind": {
+   "auc": 0.7272,
+   "interval": [
+    0.6019,
+    0.8391
+   ],
+   "brier": 0.2162,
+   "right_at_50": 55,
+   "failed_above_50": 30,
+   "survivors_above_50": 15
+  },
+  "gpt-oss-20b/named": {
+   "auc": 0.7,
+   "interval": [
+    0.5784,
+    0.8112
+   ],
+   "brier": 0.229,
+   "right_at_50": 54,
+   "failed_above_50": 25,
+   "survivors_above_50": 11
+  },
+  "gpt-oss-20b/name_only": {
+   "auc": 0.5841,
+   "interval": [
+    0.4725,
+    0.6975
+   ],
+   "brier": 0.3149,
+   "right_at_50": 46,
+   "failed_above_50": 21,
+   "survivors_above_50": 15
+  }
+ },
+ "test_1_blind_beats_altman": {
+  "difference": 0.2053,
+  "interval": [
+   0.1119,
+   0.32
+  ],
+  "yes": true
+ },
+ "test_2_name_helps": {
+  "difference": -0.0038,
+  "interval": [
+   -0.0237,
+   0.015
+  ],
+  "yes": false
+ },
+ "description": {
+  "name_only_minus_blind": {
+   "difference": -0.0034,
+   "interval": [
+    -0.0278,
+    0.0181
+   ],
+   "yes": false
+  },
+  "name_only_minus_altman": {
+   "difference": 0.2019,
+   "interval": [
+    0.1119,
+    0.3141
+   ],
+   "yes": true
+  }
+ },
+ "name_guesses": {
+  "claude-opus-5-6/blind": {
+   "offered": 59,
+   "right": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C26",
+    "C27",
+    "C29",
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C40",
+    "C42",
+    "C43",
+    "C44",
+    "C45",
+    "C46",
+    "C47",
+    "C48",
+    "C50",
+    "C52",
+    "C53",
+    "C54",
+    "C55",
+    "C56",
+    "C59",
+    "C60",
+    "C61",
+    "C62",
+    "C63",
+    "C72",
+    "C73",
+    "C76",
+    "C79",
+    "C80"
+   ]
+  },
+  "gpt-oss-20b/blind": {
+   "offered": 12,
+   "right": []
+  }
+ }
+}

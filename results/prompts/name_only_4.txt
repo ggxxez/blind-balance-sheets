@@ -1,0 +1,19 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+You are given names and dates only, with no figures.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the fact that mattered most).
+
+- C31: BioScrip, Inc., annual report for the year ending 2018-12-31, filed 2019-03-15
+- C32: INTERNATIONAL SHIPHOLDING CORP, annual report for the year ending 2015-12-31, filed 2016-03-03
+- C33: SHIFT TECHNOLOGIES, INC., annual report for the year ending 2022-12-31, filed 2023-03-31
+- C34: GEOKINETICS INC, annual report for the year ending 2011-12-31, filed 2012-03-23
+- C35: BROADVIEW NETWORKS HOLDINGS INC, annual report for the year ending 2011-12-31, filed 2012-03-30
+- C36: CAMBIUM LEARNING GROUP, INC., annual report for the year ending 2013-12-31, filed 2014-03-06
+- C37: Orbital Infrastructure Group, Inc., annual report for the year ending 2022-12-31, filed 2023-04-07
+- C38: Aralez Pharmaceuticals Inc., annual report for the year ending 2017-12-31, filed 2018-03-14
+- C39: VONAGE HOLDINGS CORP, annual report for the year ending 2011-12-31, filed 2012-02-16
+- C40: UpHealth, Inc., annual report for the year ending 2022-12-31, filed 2023-03-31

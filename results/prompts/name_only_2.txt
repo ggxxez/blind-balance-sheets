@@ -1,0 +1,19 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+You are given names and dates only, with no figures.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the fact that mattered most).
+
+- C11: iHeartMedia, Inc., annual report for the year ending 2016-12-31, filed 2017-02-23
+- C12: SmileDirectClub, Inc., annual report for the year ending 2022-12-31, filed 2023-02-28
+- C13: STANDARD REGISTER CO, annual report for the year ending 2013-12-29, filed 2014-03-03
+- C14: NRG ENERGY, INC., annual report for the year ending 2016-12-31, filed 2017-02-28
+- C15: Francesca's Holdings CORP, annual report for the year ending 2020-02-01, filed 2020-05-01
+- C16: GENCO SHIPPING & TRADING LTD, annual report for the year ending 2018-12-31, filed 2019-03-05
+- C17: Lucira Health, Inc., annual report for the year ending 2021-12-31, filed 2022-03-31
+- C18: OTELCO INC., annual report for the year ending 2011-12-31, filed 2012-03-05
+- C19: FTD Companies, Inc., annual report for the year ending 2018-12-31, filed 2019-03-18
+- C20: CARMIKE CINEMAS INC, annual report for the year ending 2011-12-31, filed 2012-03-12

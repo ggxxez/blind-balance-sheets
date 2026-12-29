@@ -1,0 +1,19 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+You are given names and dates only, with no figures.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the fact that mattered most).
+
+- C71: NL INDUSTRIES INC, annual report for the year ending 2016-12-31, filed 2017-03-10
+- C72: AKUMIN INC., annual report for the year ending 2022-12-31, filed 2023-03-16
+- C73: Talkspace, Inc., annual report for the year ending 2022-12-31, filed 2023-03-10
+- C74: PUBLIC SERVICE CO OF COLORADO, annual report for the year ending 2016-12-31, filed 2017-02-24
+- C75: AtriCure, Inc., annual report for the year ending 2022-12-31, filed 2023-02-22
+- C76: BALL Corp, annual report for the year ending 2018-12-31, filed 2019-02-22
+- C77: Lonestar Resources US Inc., annual report for the year ending 2019-12-31, filed 2020-04-13
+- C78: ViewRay, Inc., annual report for the year ending 2022-12-31, filed 2023-02-28
+- C79: RR Donnelley & Sons Co, annual report for the year ending 2018-12-31, filed 2019-02-27
+- C80: J.Jill, Inc., annual report for the year ending 2021-01-30, filed 2021-04-12

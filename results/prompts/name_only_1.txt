@@ -1,0 +1,19 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+You are given names and dates only, with no figures.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the fact that mattered most).
+
+- C01: AUDACY, INC., annual report for the year ending 2022-12-31, filed 2023-03-16
+- C02: Violin Memory Inc, annual report for the year ending 2016-01-31, filed 2016-04-06
+- C03: MONITRONICS INTERNATIONAL INC, annual report for the year ending 2018-12-31, filed 2019-04-01
+- C04: Ascent Capital Group, Inc., annual report for the year ending 2018-12-31, filed 2019-04-01
+- C05: HORNBECK OFFSHORE SERVICES INC /LA, annual report for the year ending 2018-12-31, filed 2019-02-28
+- C06: CarParts.com, Inc., annual report for the year ending 2022-12-31, filed 2023-03-08
+- C07: Cogint, Inc., annual report for the year ending 2017-12-31, filed 2018-03-14
+- C08: STEIN MART INC, annual report for the year ending 2020-02-01, filed 2020-06-15
+- C09: GIBRALTAR INDUSTRIES, INC., annual report for the year ending 2014-12-31, filed 2015-02-24
+- C10: Sequential Brands Group, Inc., annual report for the year ending 2020-12-31, filed 2021-04-15

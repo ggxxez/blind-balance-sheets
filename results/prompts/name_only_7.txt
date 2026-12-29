@@ -1,0 +1,19 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+You are given names and dates only, with no figures.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the fact that mattered most).
+
+- C61: Independence Contract Drilling, Inc., annual report for the year ending 2019-12-31, filed 2020-03-02
+- C62: HANGER, INC., annual report for the year ending 2018-12-31, filed 2019-03-14
+- C63: ALERE INC., annual report for the year ending 2012-12-31, filed 2013-03-01
+- C64: FARO TECHNOLOGIES INC, annual report for the year ending 2021-12-31, filed 2022-02-16
+- C65: DUNE ENERGY INC, annual report for the year ending 2013-12-31, filed 2014-03-07
+- C66: HARVARD BIOSCIENCE INC, annual report for the year ending 2022-12-31, filed 2023-03-09
+- C67: IRONWOOD PHARMACEUTICALS INC, annual report for the year ending 2017-12-31, filed 2018-02-22
+- C68: REX ENERGY CORP, annual report for the year ending 2011-12-31, filed 2012-03-15
+- C69: PAR TECHNOLOGY CORP, annual report for the year ending 2015-12-31, filed 2016-03-30
+- C70: ABRAXAS PETROLEUM CORP, annual report for the year ending 2013-12-31, filed 2014-03-17

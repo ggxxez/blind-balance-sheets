@@ -1,0 +1,247 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most). "n/a" means missing from the data, not zero.
+
+### C51: Pandora Media, Inc. (Communications and broadcasting), annual report filed 2012-03-19
+US dollars, millions. Year ending:
+                                      2010-01-31      2011-01-31      2012-01-31
+Revenue                                     55.2           137.8           274.3
+Operating income                           -15.5            -0.3           -11.0
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization                1.1             1.6             4.5
+Interest expense                             0.9             0.6             0.6
+Net income                                 -16.8            -1.8           -16.1
+Cash flow from operations                  -27.5             3.2             5.9
+Capital spending                             1.9             8.2            11.6
+Cash                                        16.2            43.0            44.1
+Receivables                                  n/a            42.2            66.7
+Inventory                                    n/a             n/a             n/a
+Current assets                               n/a            88.8           160.1
+Total assets                                 n/a            99.2           178.0
+Accounts payable                             n/a             2.0             2.1
+Debt due within a year                       n/a             6.8             n/a
+Current liabilities                          n/a            52.1            70.9
+Long-term debt                               n/a             0.8             n/a
+Total liabilities                            n/a           182.2            73.5
+Retained earnings                            n/a           -85.3          -101.4
+Shareholders' equity                       -87.8           -83.0           104.5
+
+### C52: ROKU, INC (Communications and broadcasting), annual report filed 2023-02-16
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                  1,778.4         2,764.6         3,126.5
+Operating income                           -20.3           235.1          -530.9
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization               21.7            25.4            31.0
+Interest expense                             n/a             n/a             n/a
+Net income                                 -17.5           242.4          -498.0
+Cash flow from operations                  148.2           228.1            11.8
+Capital spending                            82.4            40.0           161.7
+Cash                                     1,092.8         2,146.0         1,962.0
+Receivables                                523.9           752.4           760.8
+Inventory                                   53.9            50.3           106.7
+Current assets                           1,697.6         3,054.5         2,964.9
+Total assets                             2,270.5         4,082.1         4,412.6
+Accounts payable                           112.3           124.9           164.8
+Debt due within a year                       4.9             9.9            80.0
+Current liabilities                        520.3           729.6         1,083.3
+Long-term debt                              89.9            80.0             0.0
+Total liabilities                          942.5         1,315.5         1,766.0
+Retained earnings                         -332.4           -90.0          -588.0
+Shareholders' equity                     1,328.0         2,766.6         2,646.6
+
+### C53: Childrens Place, Inc. (Retail and restaurants), annual report filed 2020-03-19
+US dollars, millions. Year ending:
+                                      2018-02-01      2019-02-01      2020-02-01
+Revenue                                  1,870.3         1,938.1         1,870.7
+Operating income                           161.5           111.3            96.4
+Impairment charges                           5.2             6.1             6.0
+Depreciation and amortization               68.2            68.9            74.8
+Interest expense                             2.2             3.5             8.2
+Net income                                  84.7           101.0            73.3
+Cash flow from operations                  214.4           139.9           177.9
+Capital spending                            58.7            71.1            57.5
+Cash                                       244.5            69.1            68.5
+Receivables                                 26.1            35.1            32.8
+Inventory                                  324.4           303.5           327.2
+Current assets                             656.5           435.4           449.9
+Total assets                               940.2           727.0         1,181.4
+Accounts payable                           210.3           194.8           213.1
+Debt due within a year                      21.5            48.9           170.8
+Current liabilities                        360.5           331.4           595.0
+Long-term debt                               n/a             n/a             n/a
+Total liabilities                          466.5           412.6           946.2
+Retained earnings                          226.3           180.8           108.2
+Shareholders' equity                       473.7           314.4           235.2
+
+### C54: MCDERMOTT INTERNATIONAL INC (Metals and metal products), annual report filed 2019-02-25
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                  2,636.0         2,985.0         6,705.0
+Operating income                           138.0           307.0        -2,256.0
+Impairment charges                          32.0             n/a         2,168.0
+Depreciation and amortization              103.0           101.0           279.0
+Interest expense                             n/a             n/a             n/a
+Net income                                  34.0           179.0        -2,687.0
+Cash flow from operations                  178.0           136.0           -71.0
+Capital spending                           228.0           119.0            86.0
+Cash                                       595.9           390.0           520.0
+Receivables                                334.4           328.0           932.0
+Inventory                                    n/a             n/a           101.0
+Current assets                           1,332.4         1,435.0         3,033.0
+Total assets                             3,222.2         3,223.0         9,440.0
+Accounts payable                           173.2           279.0           595.0
+Debt due within a year                      48.1            24.0            31.0
+Current liabilities                        709.3           707.0         4,217.0
+Long-term debt                             704.4           512.0         3,393.0
+Total liabilities                        1,627.2         1,434.0         8,617.0
+Retained earnings                         -226.8           -48.0        -2,719.0
+Shareholders' equity                     1,595.0         1,789.0           823.0
+
+### C55: Blue Apron Holdings, Inc. (Retail and restaurants), annual report filed 2019-02-25
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                    795.4           881.2           667.6
+Operating income                           -54.8          -188.8          -114.4
+Impairment charges                           0.0             9.5             0.0
+Depreciation and amortization                8.2            26.8            34.5
+Interest expense                             n/a             n/a             n/a
+Net income                                 -54.9          -210.1          -122.1
+Cash flow from operations                  -23.5          -152.4           -76.9
+Capital spending                            62.8           124.2            15.0
+Cash                                        81.5           228.5            95.6
+Receivables                                  0.5             1.9             0.5
+Inventory                                   42.9            41.9            33.6
+Current assets                             138.1           282.7           142.0
+Total assets                               273.4           517.7           354.9
+Accounts payable                            49.5            30.4            22.6
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                        114.7            90.7            67.5
+Long-term debt                              44.5           124.7            82.6
+Total liabilities                          406.8           293.9           235.6
+Retained earnings                         -138.6          -348.7          -471.2
+Shareholders' equity                      -133.4           223.8           119.3
+
+### C56: SIRIUS XM HOLDINGS INC. (Communications and broadcasting), annual report filed 2017-02-02
+US dollars, millions. Year ending:
+                                      2014-12-31      2015-12-31      2016-12-31
+Revenue                                  4,181.1         4,570.1         5,017.2
+Operating income                         1,119.7         1,178.7         1,432.1
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization              266.4           272.2           269.0
+Interest expense                           269.0           299.1           331.2
+Net income                                 493.2           509.7           745.9
+Cash flow from operations                1,253.2         1,244.1         1,719.2
+Capital spending                           121.6           134.9           205.8
+Cash                                       147.7           111.8           213.9
+Receivables                                 93.8            92.6            97.1
+Inventory                                   19.4            22.3            20.4
+Current assets                           1,549.7           561.9           642.6
+Total assets                             8,369.1         8,046.7         8,003.6
+Accounts payable                           587.8             n/a             n/a
+Debt due within a year                       7.5             4.8             5.5
+Current liabilities                      2,313.8         2,496.5         2,668.6
+Long-term debt                           4,487.4         5,443.6         5,842.8
+Total liabilities                        7,059.2         8,213.2         8,795.6
+Retained earnings                       -5,440.9        -4,931.2        -3,891.4
+Shareholders' equity                     1,309.8          -166.5          -792.0
+
+### C57: Resolute Energy Corp (Oil and gas extraction and services), annual report filed 2014-03-10
+US dollars, millions. Year ending:
+                                      2011-12-31      2012-12-31      2013-12-31
+Revenue                                    226.9           258.3           349.8
+Operating income                            57.4            40.2          -133.9
+Impairment charges                           n/a             n/a           188.0
+Depreciation and amortization                n/a             n/a             n/a
+Interest expense                             3.8            15.5             n/a
+Net income                                  30.5            18.0          -113.8
+Cash flow from operations                  101.1            76.8           133.3
+Capital spending                           169.2           212.2           261.8
+Cash                                         1.1             0.9             0.0
+Receivables                                 61.9            78.4            94.4
+Inventory                                    n/a             n/a             n/a
+Current assets                              81.8           100.3           105.2
+Total assets                               947.6         1,364.1         1,468.8
+Accounts payable                            87.4            24.3            32.6
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                        125.4           137.2           133.6
+Long-term debt                             170.0           563.9           736.7
+Total liabilities                          431.7           831.9           935.3
+Retained earnings                           -2.4            15.5           -98.3
+Shareholders' equity                       515.8           532.2           533.6
+
+### C58: BLACKLINE, INC. (Business, leisure and personal services), annual report filed 2019-02-28
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                    128.0           177.0           227.8
+Operating income                           -23.2           -30.4           -29.8
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization               17.4            20.0            22.3
+Interest expense                             5.9             0.0             0.0
+Net income                                 -26.3           -33.1           -27.8
+Cash flow from operations                   -4.8             6.4            16.1
+Capital spending                             1.7             4.0             6.3
+Cash                                        22.1            31.1            46.2
+Receivables                                 42.3            61.9            74.9
+Inventory                                    n/a             n/a             n/a
+Current assets                             163.8           188.5           221.5
+Total assets                               420.4           460.8           493.9
+Accounts payable                             7.2             7.3             3.4
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                        108.5           134.3           159.2
+Long-term debt                               n/a             n/a             n/a
+Total liabilities                          111.4           143.5           172.3
+Retained earnings                          -87.3          -102.8          -130.6
+Shareholders' equity                       309.1           317.3           321.6
+
+### C59: RENTECH, INC. (Chemicals and pharmaceuticals), annual report filed 2017-04-07
+US dollars, millions. Year ending:
+                                      2014-12-31      2015-12-31      2016-12-31
+Revenue                                    130.9           156.5           150.7
+Operating income                           -36.0           -50.7          -174.0
+Impairment charges                          27.2            11.3           116.2
+Depreciation and amortization                2.9             5.2             3.2
+Interest expense                            22.3             n/a             n/a
+Net income                                 -35.9          -153.0           172.9
+Cash flow from operations                   24.9            68.8           -10.4
+Capital spending                           102.8            43.5            19.9
+Cash                                        19.7            33.1            28.3
+Receivables                                 27.1             9.5            12.5
+Inventory                                   25.5            23.8            28.1
+Current assets                             138.1           137.1            77.2
+Total assets                               816.6           650.3           312.7
+Accounts payable                            23.9            12.3            12.4
+Debt due within a year                      17.8            18.7            11.2
+Current liabilities                        136.8           113.4            48.8
+Long-term debt                             114.8           157.3           103.7
+Total liabilities                          692.8           730.7           162.6
+Retained earnings                         -417.3          -532.0          -362.7
+Shareholders' equity                       123.8           -80.4           150.1
+
+### C60: Airspan Networks Holdings Inc. (Electronics), annual report filed 2023-03-16
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                    173.0           177.3           167.3
+Operating income                           -15.8           -61.3           -68.0
+Impairment charges                           n/a             0.0             0.0
+Depreciation and amortization                4.6             4.3             4.6
+Interest expense                             n/a             n/a             n/a
+Net income                                 -25.6           -70.5           -85.4
+Cash flow from operations                  -20.4           -66.7           -47.2
+Capital spending                             2.2             6.0             3.1
+Cash                                        18.2            62.9             7.3
+Receivables                                 70.6            58.0            46.6
+Inventory                                   12.0            17.2            18.6
+Current assets                             109.9           157.2            89.7
+Total assets                               147.7           195.5           125.1
+Accounts payable                            36.8            29.7            26.2
+Debt due within a year                       0.3             0.3             0.3
+Current liabilities                         77.3            73.6           198.7
+Long-term debt                               2.1             0.4             n/a
+Total liabilities                          168.1           211.8           205.9
+Retained earnings                         -695.3          -765.9          -851.2
+Shareholders' equity                       -20.4           -16.3           -80.8

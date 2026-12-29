@@ -1,0 +1,247 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most). "n/a" means missing from the data, not zero.
+
+### C31: BioScrip, Inc. (Health, education and professional services), annual report filed 2019-03-15
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                    935.6           817.2           708.9
+Operating income                           -11.0             2.3            10.9
+Impairment charges                           0.0             0.0             n/a
+Depreciation and amortization               22.0            27.7            23.6
+Interest expense                             n/a             n/a             n/a
+Net income                                 -42.8           -64.2           -51.7
+Cash flow from operations                  -42.5            -0.8           -20.1
+Capital spending                             n/a             n/a             n/a
+Cash                                         9.6            39.5            14.5
+Receivables                                109.1            85.5           114.9
+Inventory                                   36.2            38.0            26.7
+Current assets                             173.3           186.6           174.7
+Total assets                               605.0           603.1           583.9
+Accounts payable                            64.4            66.0            67.0
+Debt due within a year                      18.5             1.7             3.2
+Current liabilities                        130.1           105.1           107.3
+Long-term debt                             433.4           478.9           501.5
+Total liabilities                          638.6           687.8           727.9
+Retained earnings                         -645.3          -709.5          -761.2
+Shareholders' equity                       -33.6           -84.8          -144.0
+
+### C32: INTERNATIONAL SHIPHOLDING CORP (Transport), annual report filed 2016-03-03
+US dollars, millions. Year ending:
+                                      2013-12-31      2014-12-31      2015-12-31
+Revenue                                    310.1           294.8           259.5
+Operating income                             9.7           -36.5          -160.1
+Impairment charges                           0.0            38.2           154.5
+Depreciation and amortization               24.9            26.2            21.4
+Interest expense                             9.5             9.7            13.3
+Net income                                  18.5           -54.7          -179.7
+Cash flow from operations                   23.8            23.7             8.0
+Capital spending                            32.5            68.2            16.5
+Cash                                        20.0            21.1             9.6
+Receivables                                 30.4            31.3            25.8
+Inventory                                    n/a             n/a             n/a
+Current assets                              86.8            85.5           106.8
+Total assets                               656.7           615.3           346.3
+Accounts payable                            51.2            52.7            60.5
+Debt due within a year                      19.2            23.4           156.8
+Current liabilities                         70.4            76.1           217.3
+Long-term debt                             179.0           216.7             n/a
+Total liabilities                          320.2           347.7           260.0
+Retained earnings                          226.5           159.1           -27.1
+Shareholders' equity                       336.5           267.6            86.3
+
+### C33: SHIFT TECHNOLOGIES, INC. (Retail and restaurants), annual report filed 2023-03-31
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                    195.7           636.9           670.8
+Operating income                           -76.3          -176.9          -237.5
+Impairment charges                           0.0             0.0            17.3
+Depreciation and amortization                4.5             6.3            11.8
+Interest expense                             n/a             n/a             n/a
+Net income                                 -59.1          -166.3          -172.0
+Cash flow from operations                  -85.9          -211.0          -110.4
+Capital spending                             1.0             7.5             4.7
+Cash                                       233.9           182.6            96.2
+Receivables                                  8.4            20.1             4.6
+Inventory                                   49.1           122.7            40.9
+Current assets                             296.9           332.8           178.4
+Total assets                               312.1           365.7           248.0
+Accounts payable                            10.7            15.2            12.1
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         46.8           142.4            95.4
+Long-term debt                               n/a           144.3           163.4
+Total liabilities                           74.9           290.5           307.8
+Retained earnings                         -274.4          -440.7          -612.8
+Shareholders' equity                       237.2            75.3           -59.8
+
+### C34: GEOKINETICS INC (Oil and gas extraction and services), annual report filed 2012-03-23
+US dollars, millions. Year ending:
+                                      2009-12-31      2010-12-31      2011-12-31
+Revenue                                    511.0           558.1           763.7
+Operating income                            26.3           -92.1          -208.3
+Impairment charges                           n/a             n/a           134.8
+Depreciation and amortization                n/a             n/a             n/a
+Interest expense                             6.2            39.6            48.2
+Net income                                 -12.3          -138.7          -222.1
+Cash flow from operations                   53.3            31.5            59.5
+Capital spending                            35.8            47.7            18.6
+Cash                                        10.2            42.9            44.6
+Receivables                                  n/a           165.3           160.7
+Inventory                                    n/a             n/a             n/a
+Current assets                               n/a           252.7           238.4
+Total assets                                 n/a           725.2           514.2
+Accounts payable                             n/a            65.4            79.3
+Debt due within a year                       n/a             1.6             4.5
+Current liabilities                          n/a           208.3           215.3
+Long-term debt                               n/a           319.3           350.2
+Total liabilities                            n/a           703.4           717.0
+Retained earnings                            n/a          -209.4          -431.4
+Shareholders' equity                       145.3            21.8          -202.8
+
+### C35: BROADVIEW NETWORKS HOLDINGS INC (Communications and broadcasting), annual report filed 2012-03-30
+US dollars, millions. Year ending:
+                                      2009-12-31      2010-12-31      2011-12-31
+Revenue                                    456.5           407.7           378.2
+Operating income                            26.4            20.8            27.5
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization               49.9            44.1            39.7
+Interest expense                            39.2            38.4            38.3
+Net income                                 -13.9           -18.8           -11.9
+Cash flow from operations                   37.9            30.4            27.8
+Capital spending                            33.7            29.9            30.1
+Cash                                        22.0            25.2            22.9
+Receivables                                  n/a            35.9            33.1
+Inventory                                    n/a             n/a             n/a
+Current assets                               n/a            88.3            81.9
+Total assets                                 n/a           294.8           276.7
+Accounts payable                             n/a            12.4             8.1
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                          n/a            61.9           372.9
+Long-term debt                               n/a           319.1             0.0
+Total liabilities                            n/a           392.7           386.4
+Retained earnings                            n/a          -238.6          -250.4
+Shareholders' equity                         n/a           -97.8          -109.7
+
+### C36: CAMBIUM LEARNING GROUP, INC. (Printing and publishing), annual report filed 2014-03-06
+US dollars, millions. Year ending:
+                                      2011-12-31      2012-12-31      2013-12-31
+Revenue                                    172.3           148.6           150.5
+Operating income                           -31.8          -116.0             4.0
+Impairment charges                          37.6            66.9             2.2
+Depreciation and amortization               35.0            30.9            22.4
+Interest expense                            19.2            19.1            19.0
+Net income                                 -49.4          -133.8           -14.3
+Cash flow from operations                   43.6            10.3            45.8
+Capital spending                            14.1            18.1            16.1
+Cash                                        63.2            51.9            68.0
+Receivables                                 13.5            17.8            15.8
+Inventory                                   21.6            16.6             9.2
+Current assets                             109.9           109.2           101.2
+Total assets                               369.7           230.5           216.2
+Accounts payable                             3.0             3.0             1.3
+Debt due within a year                       0.0             n/a             n/a
+Current liabilities                         64.0            78.4            81.1
+Long-term debt                             174.2           174.3           174.5
+Total liabilities                          279.6           276.5           279.4
+Retained earnings                         -184.7          -318.4          -332.7
+Shareholders' equity                        90.1           -46.0           -63.2
+
+### C37: Orbital Infrastructure Group, Inc. (Wholesale), annual report filed 2023-04-07
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                     21.5            82.9           322.2
+Operating income                           -22.0           -52.8          -187.6
+Impairment charges                           n/a             n/a            96.0
+Depreciation and amortization                5.2            12.9            33.8
+Interest expense                             1.3             8.3            37.8
+Net income                                 -27.4           -61.3          -276.2
+Cash flow from operations                  -15.0           -45.7           -19.6
+Capital spending                             1.7             7.8             4.5
+Cash                                         3.0            26.9            21.5
+Receivables                                  5.7            48.8            52.7
+Inventory                                    0.0             1.3             1.7
+Current assets                              24.8           101.7           102.4
+Total assets                                66.0           412.3           271.6
+Accounts payable                             9.0            10.1            41.3
+Debt due within a year                      11.7            72.8           144.7
+Current liabilities                         37.1           135.0           292.9
+Long-term debt                              16.5           229.4           245.2
+Total liabilities                           48.9           316.1           416.3
+Retained earnings                         -149.7          -210.9          -487.1
+Shareholders' equity                        17.1            96.3          -144.7
+
+### C38: Aralez Pharmaceuticals Inc. (Chemicals and pharmaceuticals), annual report filed 2018-03-14
+US dollars, millions. Year ending:
+                                      2015-12-31      2016-12-31      2017-12-31
+Revenue                                     21.4            54.3           105.9
+Operating income                           -37.5          -102.6           -96.5
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization                0.0            13.0            35.8
+Interest expense                             n/a             6.1            27.0
+Net income                                 -37.8          -103.0          -125.2
+Cash flow from operations                  -16.8           -83.7           -28.8
+Capital spending                             0.2             4.2             1.8
+Cash                                        24.8            64.9            28.9
+Receivables                                  6.0            20.4            13.5
+Inventory                                    n/a             4.5             6.6
+Current assets                              32.0            92.3            52.7
+Total assets                                32.3           517.4           453.5
+Accounts payable                             4.6             8.8            23.6
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         16.5            57.3            67.9
+Long-term debt                               n/a           274.4           274.5
+Total liabilities                           17.5           397.9           438.3
+Retained earnings                         -134.7          -237.7          -362.9
+Shareholders' equity                        14.8           119.5            15.2
+
+### C39: VONAGE HOLDINGS CORP (Communications and broadcasting), annual report filed 2012-02-16
+US dollars, millions. Year ending:
+                                      2009-12-31      2010-12-31      2011-12-31
+Revenue                                    889.1           885.0           870.3
+Operating income                            57.2            95.1           116.3
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization               53.4            53.1            37.1
+Interest expense                            54.2            48.5            17.1
+Net income                                 -42.6           -83.7           409.0
+Cash flow from operations                   38.4           194.2           146.8
+Capital spending                            23.7            17.7            12.6
+Cash                                        32.2            78.9            58.9
+Receivables                                  n/a            15.2            17.9
+Inventory                                    n/a             6.1             6.7
+Current assets                               n/a           124.0           124.8
+Total assets                                 n/a           260.4           566.2
+Accounts payable                             n/a            37.1            66.2
+Debt due within a year                       n/a            20.0            28.3
+Current liabilities                          n/a           191.7           205.0
+Long-term debt                               n/a           173.0            42.5
+Total liabilities                            n/a           390.0           266.6
+Retained earnings                            n/a        -1,171.9          -762.9
+Shareholders' equity                       -91.9          -129.6           299.6
+
+### C40: UpHealth, Inc. (Health, education and professional services), annual report filed 2023-03-31
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                      5.4           123.8           158.8
+Operating income                            -1.9          -380.0          -161.4
+Impairment charges                           0.0           297.9           116.2
+Depreciation and amortization                0.3            16.8            21.8
+Interest expense                             0.1            19.5            26.5
+Net income                                  -2.2          -341.0          -223.0
+Cash flow from operations                   -1.1           -62.8           -22.4
+Capital spending                             0.0             3.7             6.8
+Cash                                         1.8            58.2            15.6
+Receivables                                  6.7            22.8            21.9
+Inventory                                    0.1             2.9             0.2
+Current assets                              12.7           106.7            43.3
+Total assets                               262.4           569.3           339.8
+Accounts payable                             2.7            13.6            18.0
+Debt due within a year                      22.5            22.1             0.0
+Current liabilities                         34.9            96.7            69.0
+Long-term debt                               0.3            98.4           146.0
+Total liabilities                           41.7           235.5           233.7
+Retained earnings                           -2.2          -343.2          -566.2
+Shareholders' equity                       220.7           333.8           106.1

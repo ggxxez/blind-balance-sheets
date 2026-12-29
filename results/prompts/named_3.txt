@@ -1,0 +1,247 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most). "n/a" means missing from the data, not zero.
+
+### C21: Cal Dive International, Inc. (Oil and gas extraction and services), annual report filed 2014-03-11
+US dollars, millions. Year ending:
+                                      2011-12-31      2012-12-31      2013-12-31
+Revenue                                    479.8           464.8           517.0
+Operating income                           -77.2           -80.6           -50.0
+Impairment charges                          38.2            28.8            21.0
+Depreciation and amortization               66.7            61.6            55.8
+Interest expense                             9.2            14.8            21.3
+Net income                                 -66.9           -68.3           -37.6
+Cash flow from operations                   38.3             3.0           -29.9
+Capital spending                            32.3            43.2            25.0
+Cash                                        15.6             8.3            12.2
+Receivables                                 67.0            76.8            55.4
+Inventory                                    n/a             n/a             n/a
+Current assets                             180.9           179.9           230.0
+Total assets                               704.9           630.7           650.7
+Accounts payable                            78.3            73.5           114.7
+Debt due within a year                       6.0             4.2            14.0
+Current liabilities                        121.1           115.7           162.0
+Long-term debt                             144.0           133.1           179.5
+Total liabilities                          375.3           359.1           403.6
+Retained earnings                          -89.0          -154.0          -190.7
+Shareholders' equity                       329.6           271.6           247.1
+
+### C22: DESTINATION XL GROUP, INC. (Retail and restaurants), annual report filed 2020-03-19
+US dollars, millions. Year ending:
+                                      2018-02-01      2019-02-01      2020-02-01
+Revenue                                    468.0           473.8           474.0
+Operating income                           -18.0           -10.1            -4.4
+Impairment charges                           4.1             4.6             0.9
+Depreciation and amortization               31.1            28.7            24.6
+Interest expense                             n/a             n/a             n/a
+Net income                                 -18.8           -13.5            -7.8
+Cash flow from operations                   31.0            15.7            15.8
+Capital spending                            22.6            11.8            13.4
+Cash                                         5.4             4.9             4.3
+Receivables                                  n/a             n/a             n/a
+Inventory                                  103.3           106.8           102.4
+Current assets                             121.7           127.7           123.9
+Total assets                               240.4           226.1           390.9
+Accounts payable                            34.0            34.4            31.8
+Debt due within a year                       1.4             n/a             n/a
+Current liabilities                        109.8           107.9           130.4
+Long-term debt                              10.7            14.8            14.8
+Total liabilities                          170.4           167.4           332.5
+Retained earnings                         -139.3          -153.5          -156.1
+Shareholders' equity                        70.0            58.6            58.4
+
+### C23: INVACARE CORP (Instruments and other manufacturing), annual report filed 2022-03-09
+US dollars, millions. Year ending:
+                                      2019-12-31      2020-12-31      2021-12-31
+Revenue                                    928.0           850.7           872.5
+Operating income                           -10.4            11.3           -24.2
+Impairment charges                           0.6             0.0            28.6
+Depreciation and amortization               15.6            14.3            16.8
+Interest expense                            29.1            28.5            24.3
+Net income                                 -53.3           -28.3           -45.6
+Cash flow from operations                    2.7            21.9           -14.3
+Capital spending                            10.9            22.3            17.7
+Cash                                        80.1           105.3            83.7
+Receivables                                116.7           108.6           117.1
+Inventory                                  120.5           115.5           144.3
+Current assets                             355.9           374.5           385.4
+Total assets                               852.1           946.0           909.5
+Accounts payable                            88.0            85.4           130.0
+Debt due within a year                       0.1             5.6             3.1
+Current liabilities                        218.7           230.4           247.3
+Long-term debt                             219.5           239.4           305.0
+Total liabilities                          543.6           612.1           691.0
+Retained earnings                           87.5            58.5            22.6
+Shareholders' equity                       308.5           333.8           218.5
+
+### C24: Casa Systems Inc (Electronics), annual report filed 2023-03-15
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                    393.2           401.3           286.5
+Operating income                            24.2            18.3           -68.5
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization               18.0            15.7            13.4
+Interest expense                            16.9            15.0            17.6
+Net income                                  24.8             3.2           -79.2
+Cash flow from operations                   53.6            33.6            -8.6
+Capital spending                             5.2             3.9             3.7
+Cash                                       157.5           154.7           126.3
+Receivables                                 94.1            85.8            74.5
+Inventory                                  101.2            84.8            81.8
+Current assets                             370.7           355.0           291.8
+Total assets                               493.0           468.7           398.3
+Accounts payable                            41.2            28.1            29.3
+Debt due within a year                      15.2             1.9           225.2
+Current liabilities                        119.2            90.9           323.9
+Long-term debt                             276.1           274.2             n/a
+Total liabilities                          416.6           386.8           348.9
+Retained earnings                         -102.3           -99.1          -178.2
+Shareholders' equity                        76.4            81.9            49.4
+
+### C25: FUSION TELECOMMUNICATIONS INTERNATIONAL INC (Business, leisure and personal services), annual report filed 2018-03-22
+US dollars, millions. Year ending:
+                                      2015-12-31      2016-12-31      2017-12-31
+Revenue                                    101.7           124.7           150.5
+Operating income                            -9.0            -7.6            -5.4
+Impairment charges                           0.0             0.0             0.6
+Depreciation and amortization               13.0            13.1            14.5
+Interest expense                             6.1             6.7             8.6
+Net income                                  -8.2           -12.7           -14.1
+Cash flow from operations                   -0.2             0.3             5.3
+Capital spending                             n/a             4.8             4.3
+Cash                                         7.5             7.2             2.6
+Receivables                                  n/a             n/a             n/a
+Inventory                                    n/a             n/a             n/a
+Current assets                              16.8            17.7            17.6
+Total assets                               104.5           132.0           122.1
+Accounts payable                            13.1            19.7            25.1
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         15.1            24.3            33.0
+Long-term debt                              25.0             n/a             n/a
+Total liabilities                           90.0           122.8           123.3
+Retained earnings                         -170.5          -183.2          -197.3
+Shareholders' equity                        14.5             9.2            -1.3
+
+### C26: APPLIED OPTOELECTRONICS, INC. (Electronics), annual report filed 2023-02-27
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                    234.6           211.6           222.8
+Operating income                           -48.8           -56.8           -59.0
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization               24.7            25.4            23.2
+Interest expense                             5.6             5.6             6.3
+Net income                                 -58.5           -54.2           -66.4
+Cash flow from operations                  -44.0           -11.6           -14.0
+Capital spending                            15.8             8.0             3.2
+Cash                                        43.4            34.7            24.7
+Receivables                                 43.0            47.9            61.2
+Inventory                                  110.4            92.5            79.7
+Current assets                             209.2           194.1           183.2
+Total assets                               480.8           454.5           408.3
+Accounts payable                            29.5            34.4            47.8
+Debt due within a year                      38.3            49.7            57.1
+Current liabilities                        103.1           109.0           138.6
+Long-term debt                              13.9             5.0             0.0
+Total liabilities                          202.9           199.9           223.6
+Retained earnings                          -88.5          -142.7          -209.1
+Shareholders' equity                       277.9           254.6           184.7
+
+### C27: AAC Holdings, Inc. (Health, education and professional services), annual report filed 2019-04-15
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                    279.8           317.6           295.8
+Operating income                           -17.7             3.2           -37.5
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization               17.7            21.5            22.0
+Interest expense                             8.2            16.8            32.2
+Net income                                 -21.2           -12.9           -59.4
+Cash flow from operations                    0.1            19.3           -28.9
+Capital spending                            37.3            33.0            18.9
+Cash                                         4.0            13.8             5.4
+Receivables                                 87.3            63.7            47.9
+Inventory                                    n/a             n/a             n/a
+Current assets                              96.5            81.6            64.0
+Total assets                               383.9           391.6           452.3
+Accounts payable                             9.2             4.6            13.5
+Debt due within a year                       9.4             4.7           309.4
+Current liabilities                         45.3            60.6           361.4
+Long-term debt                             179.7           196.5             9.8
+Total liabilities                          273.5           292.1           410.0
+Retained earnings                           19.1           -38.2           -97.6
+Shareholders' equity                       110.4            99.5            42.3
+
+### C28: Quotient Technology Inc. (Business, leisure and personal services), annual report filed 2019-02-27
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                    275.2           322.1           387.0
+Operating income                           -19.7           -15.1           -19.2
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization               22.8            17.8            25.0
+Interest expense                             n/a             1.6            13.4
+Net income                                 -19.5           -15.1           -28.3
+Cash flow from operations                   21.8            48.5            22.0
+Capital spending                             6.3             6.5             6.1
+Cash                                       106.2           334.6           302.0
+Receivables                                 71.9            81.2           112.1
+Inventory                                    n/a             n/a             n/a
+Current assets                             253.6           484.5           444.9
+Total assets                               362.8           629.1           662.4
+Accounts payable                             5.0             6.1            17.1
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         45.9            80.3            92.1
+Long-term debt                               n/a           145.8           155.7
+Total liabilities                           51.0           231.0           282.3
+Retained earnings                         -238.4          -287.3          -322.1
+Shareholders' equity                       311.7           398.0           380.1
+
+### C29: Momentive Performance Materials Inc. (Chemicals and pharmaceuticals), annual report filed 2013-04-01
+US dollars, millions. Year ending:
+                                      2010-12-31      2011-12-31      2012-12-31
+Revenue                                  2,588.0         2,637.0         2,357.0
+Operating income                           262.0           142.0           -39.0
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization              197.0           197.0           187.0
+Interest expense                           251.0           257.0           278.0
+Net income                                 -64.0          -141.0          -365.0
+Cash flow from operations                  253.0           106.0           -95.0
+Capital spending                            91.0           112.0           107.0
+Cash                                       250.0           199.0           110.0
+Receivables                                385.0           315.0           293.0
+Inventory                                    n/a           394.0           374.0
+Current assets                           1,043.0           989.0           847.0
+Total assets                             3,292.0         3,161.0         2,904.0
+Accounts payable                           303.0           308.0           254.0
+Debt due within a year                      27.0            39.0            35.0
+Current liabilities                        550.0           611.0           557.0
+Long-term debt                           2,952.0         2,895.0         3,081.0
+Total liabilities                        3,896.0         3,897.0         4,052.0
+Retained earnings                       -1,428.0        -1,569.0        -1,934.0
+Shareholders' equity                      -604.0          -736.0        -1,148.0
+
+### C30: SELECTA BIOSCIENCES INC (Chemicals and pharmaceuticals), annual report filed 2022-03-10
+US dollars, millions. Year ending:
+                                      2019-12-31      2020-12-31      2021-12-31
+Revenue                                      6.7            16.6            85.1
+Operating income                           -52.5           -56.8            -4.6
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization                0.7             0.6             0.6
+Interest expense                             1.5             1.6             2.8
+Net income                                 -55.4           -68.9           -25.7
+Cash flow from operations                  -51.4            34.9           -60.4
+Capital spending                             0.0             0.8             1.1
+Cash                                        89.9           138.7           114.1
+Receivables                                  5.0             7.2             9.9
+Inventory                                    n/a             n/a             n/a
+Current assets                              96.7           151.3           144.4
+Total assets                                99.6           165.4           159.9
+Accounts payable                             0.5             0.4             0.2
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         34.9            81.5            72.3
+Long-term debt                               n/a             n/a             n/a
+Total liabilities                           91.2           183.4           137.4
+Retained earnings                         -335.8          -404.6          -430.3
+Shareholders' equity                         8.4           -18.0            22.5
