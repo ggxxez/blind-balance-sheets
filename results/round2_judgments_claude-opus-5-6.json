@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "K257",
+  "probability": 13,
+  "reason": "Debt due within a year of 14 against cash of only 5.5, with continuing operating losses of 11, is a real liquidity strain, but total debt is modest and equity of 53 leaves room to refinance or raise stock."
+ },
+ {
+  "id": "K888",
+  "probability": 27,
+  "reason": "Long-term debt of 36 against an operating loss of 2.1 and negative operating cash flow of 1.5 means interest is not covered, though little debt is due soon and cash of 8.2 buys some time."
+ },
+ {
+  "id": "K512",
+  "probability": 9,
+  "reason": "Operating cash burn of 27 roughly equals cash of 28, but the burn is shrinking, capital spending has been cut to 3.7 and debt of 20 is moderate."
+ },
+ {
+  "id": "K197",
+  "probability": 38,
+  "reason": "Long-term debt of 73 with cash of only 0.14 and operating cash flow of 2.6 leaves almost no cushion, and equity has turned negative after repeated losses."
+ },
+ {
+  "id": "K586",
+  "probability": 70,
+  "reason": "Debt of 24 reclassified as due within a year against cash of 0.48 signals covenant or going-concern trouble, made worse by the early 2020 oil price collapse at the time of filing."
+ },
+ {
+  "id": "K432",
+  "probability": 2,
+  "reason": "Equity of 73 and cash of 13 against long-term debt of 23, with operating cash flow back to positive, make a filing very unlikely."
+ },
+ {
+  "id": "K919",
+  "probability": 22,
+  "reason": "Long-term debt of 87 with negative equity is very heavy for a shrinking rural telephone business, although operating income of 8.2 still covers interest of 6.9."
+ },
+ {
+  "id": "K283",
+  "probability": 20,
+  "reason": "Operating cash burn of 32 against cash of 38 leaves little more than a year of runway with debt of 27, though revenue is growing and equity markets had funded it before."
+ },
+ {
+  "id": "K363",
+  "probability": 1,
+  "reason": "Positive operating cash flow of 3.9, negligible interest expense and equity of 68 show a growing software company with no solvency pressure."
+ },
+ {
+  "id": "K291",
+  "probability": 2,
+  "reason": "Equity of 75 against long-term debt of 13 and roughly break-even operations point to only mild working capital strain."
+ },
+ {
+  "id": "K649",
+  "probability": 30,
+  "reason": "Long-term debt of about 85% of assets against operating income of only 2 and negative cash flow of -3.9 points to an unsustainable capital structure, though little debt is due within a year.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K475",
+  "probability": 50,
+  "reason": "Equity collapsed to -66 after a 33 impairment and interest expense of 11, partly offset by positive operating cash flow of 13 and cash of 10.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K851",
+  "probability": 22,
+  "reason": "Cash fell to 2.3 against current liabilities of 31 with persistent net losses (-13), though operating cash flow turned positive at 4.5.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K596",
+  "probability": 77,
+  "reason": "Current liabilities jumped to 140 as all long-term debt (110 to 0) was reclassified as current, signalling default or imminent maturity against cash of only 8.1.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K957",
+  "probability": 17,
+  "reason": "Revenue fell from 68 to 44 with a net loss of -20 and short-term debt of 14 versus cash of 5.5, but equity of 53 gives a cushion.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K886",
+  "probability": 10,
+  "reason": "Operating cash burn of -32 nearly equals cash of 38, but growing revenue, positive equity and no debt due within a year suggest it can raise equity.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K600",
+  "probability": 2,
+  "reason": "Cash of 27 against current liabilities of 7.3, positive operating cash flow of 9.2 and negligible interest expense show little bankruptcy risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K369",
+  "probability": 4,
+  "reason": "Operating income recovered to 5.1 with operating cash flow of 5.6 and equity rising to 38, leaving modest leverage risk typical of an airline.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K218",
+  "probability": 20,
+  "reason": "Operating cash flow turned to -4.5 with cash of only 1.8 while long-term debt rose to 31, though equity of 38 and rising revenue help.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K827",
+  "probability": 13,
+  "reason": "Long-term debt of 59 with 6.1 newly due within a year is heavy, but operating income of 5.1, operating cash flow of 4.7 and cash of 10 roughly cover obligations.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K190",
+  "probability": 50,
+  "reason": "Long-term debt of 52 against only 7.4 of cash and 3.6 of equity, with operating losses of 15 and continued cash burn, leaves little runway without a sale or restructuring."
+ },
+ {
+  "id": "K335",
+  "probability": 24,
+  "reason": "The 28 net loss was mostly a 25 impairment, but equity fell to 7.9 on 130 of assets, with current liabilities of 37 exceeding current assets of 26 and debt up to 32."
+ },
+ {
+  "id": "K196",
+  "probability": 42,
+  "reason": "Operating cash outflow of 17 plus capital spending of 7.2 exceeds the 12 of cash, with 9.1 of debt due within a year, so survival depends on new financing."
+ },
+ {
+  "id": "K298",
+  "probability": 1,
+  "reason": "Cash of 27, positive operating cash flow of 9.2 and no reported debt make a filing very unlikely despite legacy liabilities."
+ },
+ {
+  "id": "K419",
+  "probability": 45,
+  "reason": "Operating cash burn of 28 exceeds the 21 of cash while long-term debt is 150 and equity is -69, though no debt is due within a year."
+ },
+ {
+  "id": "K981",
+  "probability": 42,
+  "reason": "Cash of only 5.1 against interest expense of 12 and long-term debt of 51, with current liabilities double current assets, points to a serious liquidity strain."
+ },
+ {
+  "id": "K183",
+  "probability": 17,
+  "reason": "Cash fell to 3.3 with negative operating cash flow of 4.4 and debt of 45 during a heavy plant build, but equity of 36 and no near-term maturities still allow fundraising."
+ },
+ {
+  "id": "K553",
+  "probability": 1,
+  "reason": "Cash of 27, equity of 60 and no reported debt make a filing very unlikely."
+ },
+ {
+  "id": "K814",
+  "probability": 60,
+  "reason": "Equity of -66 with long-term debt of 67, interest expense of 11 and operating losses of 36 indicates an unsustainable capital structure, despite operating cash flow of 13."
+ },
+ {
+  "id": "K173",
+  "probability": 1,
+  "reason": "Debt of about 2 against cash of 8.9, current assets of 81 and equity of 57 leaves almost no insolvency risk."
+ },
+ {
+  "id": "K467",
+  "probability": 27,
+  "reason": "Operating loss swung to -37 with cash flow from operations at -17 against only 12 of cash and 32 of current liabilities, though long-term debt is small.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K942",
+  "probability": 1,
+  "reason": "Cash flow from operations of 21 against interest of 3.6 easily supports the debt despite negative equity.",
+  "name_guess": "Sirius XM Holdings"
+ },
+ {
+  "id": "K438",
+  "probability": 2,
+  "reason": "Cash of 27, no visible debt and equity of 60 leave little reason to file.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K186",
+  "probability": 9,
+  "reason": "Long-term debt jumped from 1.8 to 35 to fund capital spending, but equity of 62 and operating cash flow of 12 give a cushion.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K105",
+  "probability": 36,
+  "reason": "Long-term debt of 150 against 92 of assets, with operating cash burn of 28 exceeding cash of 21, points to a likely restructuring, though no debt is due within a year.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K792",
+  "probability": 7,
+  "reason": "Operating cash flow fell to about zero against interest of 3.4 and long-term debt of 45, but equity is positive and no debt is due within a year.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K370",
+  "probability": 21,
+  "reason": "Current liabilities of 37 exceed current assets of 26 with cash of only 4.7 after a debt-funded expansion and a 25 impairment.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K735",
+  "probability": 2,
+  "reason": "Equity of 80, long-term debt of only 13 and positive operating cash flow make a filing unlikely.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K407",
+  "probability": 6,
+  "reason": "Long-term debt of 86 and negative equity are heavy, but operating income of 12 covers interest of 7.1 and almost no debt is due soon.",
+  "name_guess": "Clear Channel Outdoor Holdings"
+ },
+ {
+  "id": "K371",
+  "probability": 17,
+  "reason": "An operating loss of 59 with a 41 impairment and long-term debt of 43 against cash of 8.6 is stressful, but a large gain restored equity to 44 and near-term debt is small.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K671",
+  "probability": 33,
+  "reason": "Current liabilities of 180 against cash of 5.5 and a 31 operating cash burn leave almost no runway without new funding; the figures do not look like the named company, so I judged on the figures."
+ },
+ {
+  "id": "K984",
+  "probability": 20,
+  "reason": "Operating cash burn of 49 against cash of 41, with 62 of long-term debt and negative equity, means under a year of runway, though little debt is due soon; the figures do not look like the named company, so I judged on the figures."
+ },
+ {
+  "id": "K771",
+  "probability": 3,
+  "reason": "Operating income of 5.4 covers interest of 1.3 about four times and operating cash flow is positive, so the figures show little distress; they do not look like the named company, so I judged on the figures."
+ },
+ {
+  "id": "K858",
+  "probability": 13,
+  "reason": "Operating income of -1.5 fails to cover interest of 4.6 and equity is -27, but only 0.28 of debt is due within a year and operating cash flow is still slightly positive."
+ },
+ {
+  "id": "K717",
+  "probability": 19,
+  "reason": "Operating cash flow of -17 plus capital spending of 7.2 exceeds cash of 12, with 9.1 of debt due within a year; the figures do not look like the named company, so I judged on the figures."
+ },
+ {
+  "id": "K887",
+  "probability": 2,
+  "reason": "Equity of 82 and current assets of 37 against current liabilities of 9.2 make the small 3.2 cash burn easy to carry; the figures do not look like the named company, so I judged on the figures."
+ },
+ {
+  "id": "K742",
+  "probability": 3,
+  "reason": "Cash of 120 covers more than two years of the 48 operating burn and there is almost no debt; the figures do not look like the named company, so I judged on the figures."
+ },
+ {
+  "id": "K306",
+  "probability": 27,
+  "reason": "Long-term debt of 85 sits against operating income of 2, negative operating cash flow and cash of only 2.6, though little debt is due within a year."
+ },
+ {
+  "id": "K701",
+  "probability": 12,
+  "reason": "Operating cash flow fell to -4.5 with cash of only 1.8 and debt rising to 31, but equity of 38 and current assets above current liabilities give some cushion."
+ },
+ {
+  "id": "K487",
+  "probability": 77,
+  "reason": "Debt of about 150 is now classed as due within a year against cash of 0.16 and equity of -49, which points to default or an imminent restructuring; the figures do not look like the named company, so I judged on the figures."
+ },
+ {
+  "id": "K839",
+  "probability": 2,
+  "reason": "Operating cash flow of +15.4 with 110.1 of equity and little debt points to low risk; I also recall no filing in the window, so this is not a purely figure-based estimate."
+ },
+ {
+  "id": "K103",
+  "probability": 1,
+  "reason": "Operating cash flow of 1,166.3 against interest of 181.6 at a regulated, profitable utility makes bankruptcy very unlikely."
+ },
+ {
+  "id": "K926",
+  "probability": 2,
+  "reason": "Cash of 197.5 against 66.3 of debt due within a year, with positive cash flow, makes it safe; I also recall no filing in the window (its Chapter 11 was in 2014)."
+ },
+ {
+  "id": "K805",
+  "probability": 97,
+  "reason": "Interest expense of 118.0 against an operating loss of 28.1 on about 1,275 of debt is unsustainable; I also recall its actual Chapter 11 filing in October 2023, which drives the high number."
+ },
+ {
+  "id": "K318",
+  "probability": 96,
+  "reason": "Operating cash flow of -10.4 with only 28.3 of cash against about 115 of debt signals distress; I also recall its actual Chapter 11 filing in December 2017, which drives the high number."
+ },
+ {
+  "id": "K280",
+  "probability": 98,
+  "reason": "Operating cash flow of 0.5 after 107.5 of interest expense on 1,880.4 of debt is unsustainable; I also recall its actual Chapter 11 filing in January 2024, which drives the high number."
+ },
+ {
+  "id": "K362",
+  "probability": 1,
+  "reason": "Total debt of only about 2.7 against 68.1 of equity leaves almost nothing to force a filing, and I recall none."
+ },
+ {
+  "id": "K558",
+  "probability": 99,
+  "reason": "Debt of 1,816.5 due within a year against 2.2 of cash points to imminent restructuring; I also recall its actual Chapter 11 filing in mid-2019."
+ },
+ {
+  "id": "K514",
+  "probability": 95,
+  "reason": "Operating cash burn of 100.9 against 106.0 of cash leaves about a year of runway; I also recall its actual Chapter 11 filing in February 2023, which drives a number well above what the balance sheet alone would support."
+ },
+ {
+  "id": "K454",
+  "probability": 95,
+  "reason": "Cash of 2.6 against 33.0 of current liabilities with negative equity shows thin liquidity; I also recall its actual Chapter 11 filing in June 2019 after a debt-funded merger, which drives the high number."
+ },
+ {
+  "id": "K341",
+  "probability": 2,
+  "reason": "Operating cash flow of -12 is a real burn, but cash of 18, current assets of 49 against current liabilities of 9.5 and growing drug revenue with convertible funding access make near-term Chapter 11 unlikely."
+ },
+ {
+  "id": "K224",
+  "probability": 3,
+  "reason": "Operating cash flow recovered to 11 with cash of 14 and little debt due within a year (1.2), which outweighs the heavy long-term debt of 78."
+ },
+ {
+  "id": "K401",
+  "probability": 3,
+  "reason": "Long-term debt fell from 72 to 18 while operating cash flow was 20, leaving a much stronger balance sheet despite heavy capital spending."
+ },
+ {
+  "id": "K927",
+  "probability": 66,
+  "reason": "Debt due within a year jumped to 40 against cash of only 2.1 and operating cash flow of 1.9, a sign of covenant default and a severe liquidity shortfall in a weak shipping market."
+ },
+ {
+  "id": "K262",
+  "probability": 2,
+  "reason": "No long-term debt is reported, interest expense is only 0.53 and operating cash flow is positive at 6, so there is little to force a filing."
+ },
+ {
+  "id": "K759",
+  "probability": 11,
+  "reason": "Equity of -22, cash of 0.73 and operating cash flow of -8.4 are weak, but the losses reflect the pandemic, only 0.68 of debt is due within a year and stores were recovering."
+ },
+ {
+  "id": "K714",
+  "probability": 37,
+  "reason": "Operating cash flow of about zero (0.015) against long-term debt of 45 and interest of 3.4 in a declining radio advertising market points to covenant pressure and a likely restructuring, though no maturity is immediate."
+ },
+ {
+  "id": "K820",
+  "probability": 2,
+  "reason": "Equity of 62 and operating cash flow of 12 comfortably support long-term debt of 35, even with capital spending of 35 funded by borrowing."
+ },
+ {
+  "id": "K641",
+  "probability": 1,
+  "reason": "The loss came from a 12 impairment charge, while cash of 16, equity of 46 and positive operating cash flow show a sound company."
+ },
+ {
+  "id": "K661",
+  "probability": 20,
+  "reason": "Total liabilities of 150 against assets of 98, with operating cash flow of just 1.8 and heavy debt and pension obligations in a shrinking newspaper business, are serious, but only 0.28 of debt is due within a year."
+ },
+ {
+  "id": "K571",
+  "probability": 95,
+  "reason": "Debt due within a year of 225.2 against 126.3 of cash with operations now losing money; I also recognise the name and recall an April 2024 Chapter 11 filing, so this is not a purely figure-based estimate."
+ },
+ {
+  "id": "K498",
+  "probability": 95,
+  "reason": "Cash fell from 136.3 to 30.7 with operating cash flow of -40.7 and 406.0 of long-term debt; I also recall its February 2016 Chapter 11 filing, which drives most of the confidence."
+ },
+ {
+  "id": "K726",
+  "probability": 96,
+  "reason": "Debt due within a year jumped to 156.8 against 9.6 of cash; I also recall its August 2016 Chapter 11 filing, which drives most of the confidence."
+ },
+ {
+  "id": "K374",
+  "probability": 97,
+  "reason": "Cash of only 9.5 against 249.7 of current liabilities going into the pandemic; I also recall its August 2020 Chapter 11 filing, which drives most of the confidence."
+ },
+ {
+  "id": "K613",
+  "probability": 96,
+  "reason": "Operating cash flow of -42.2 against 29.4 of cash; I also recall its September 2012 Chapter 11 filing, which drives most of the confidence."
+ },
+ {
+  "id": "K366",
+  "probability": 95,
+  "reason": "Cash of 7.3 against operating cash burn of 47.2 and 198.7 of current liabilities; I also recall its prepackaged Chapter 11 around the end of March 2024, which drives most of the confidence."
+ },
+ {
+  "id": "K410",
+  "probability": 93,
+  "reason": "Cash dropped from 24.0 to 4.4 with 84.2 of long-term debt; I also recall its March 2015 Chapter 11 filing, which drives most of the confidence since the figures alone would suggest a lower number."
+ },
+ {
+  "id": "K466",
+  "probability": 95,
+  "reason": "Operating cash flow turned to -29.9 with 12.2 of cash and 179.5 of long-term debt; I also recall its March 2015 Chapter 11 filing, which drives most of the confidence."
+ },
+ {
+  "id": "K386",
+  "probability": 42,
+  "reason": "Debt due within a year of 1,895.2 against 105.9 of cash made a restructuring near certain, but I recall that the subsidiary Monitronics filed in June 2019 while the Ascent parent merged into it without filing itself."
+ },
+ {
+  "id": "K156",
+  "probability": 97,
+  "reason": "Debt due within a year of 208.1 against 16.2 of cash and negative operating cash flow; I also recall its June 2019 Chapter 11 filing, which drives most of the confidence."
+ },
+ {
+  "id": "K761",
+  "probability": 2,
+  "reason": "Cash of about 120 against total liabilities of 17 and no meaningful debt covers more than two years of the 48 operating cash burn."
+ },
+ {
+  "id": "K592",
+  "probability": 27,
+  "reason": "Current liabilities of 31 are about twice current assets of 15, with cash of only 2.3, negative operating income against interest of 6 and equity wiped out."
+ },
+ {
+  "id": "K214",
+  "probability": 1,
+  "reason": "Revenue more than doubled to 150 with positive operating cash flow of 3.3, ample current assets of 110 and almost no debt."
+ },
+ {
+  "id": "K969",
+  "probability": 14,
+  "reason": "Long-term debt jumped to 58 after an acquisition, on top of negative equity and almost no cash (0.33), though interest of 1.4 is modest and current assets of 51 exceed current liabilities of 29."
+ },
+ {
+  "id": "K626",
+  "probability": 12,
+  "reason": "Long-term debt of 85 with negative operating cash flow of 3.9 and negative equity is heavy, but positive operating income, adequate current liquidity and a pending merger that would refinance the debt reduce the risk."
+ },
+ {
+  "id": "K125",
+  "probability": 45,
+  "reason": "Operating loss of 5.8 and cash of only 5 against current liabilities of 28 left a lease-heavy mall retailer very exposed when stores closed in spring 2020."
+ },
+ {
+  "id": "K351",
+  "probability": 33,
+  "reason": "Long-term debt of 84 with interest of 7.2 against an operating loss of 1.8 is unsustainable leverage, eased only by positive operating cash flow and few near-term maturities."
+ },
+ {
+  "id": "K180",
+  "probability": 3,
+  "reason": "Operating cash flow of 6.6 covers capital spending of 4.2 and cash of 6.7 exceeds debt due of 4.1, so the parent looks safe despite long-term debt of 54 and a distressed subsidiary."
+ },
+ {
+  "id": "K843",
+  "probability": 58,
+  "reason": "Operating cash burn of 49 exceeds remaining cash of 41, with an operating loss of 92, negative equity and 62 of long-term debt in a used-car seller with little access to new capital."
+ },
+ {
+  "id": "K970",
+  "probability": 1,
+  "reason": "Steady operating cash flow of 5.3 comfortably above capital spending of 1.8, with equity of 36 and little debt due, makes the long-term debt of 46 manageable."
+ },
+ {
+  "id": "K868",
+  "probability": 97,
+  "reason": "Shareholders' equity of -202.8 with 350.2 of long-term debt and interest of 48.2 against an operating loss points to restructuring, and I also recall the company filing a prepackaged Chapter 11 in March 2013."
+ },
+ {
+  "id": "K145",
+  "probability": 96,
+  "reason": "Cash flow from operations of -91.7 against 136.0 of cash leaves under two years of runway with 73.3 of debt, and I also recall the company filing Chapter 11 in July 2023."
+ },
+ {
+  "id": "K445",
+  "probability": 2,
+  "reason": "Cash flow from operations of 2,072.0 and 1,973.0 of cash cover interest of 1,061.0, and I recall that only its GenOn subsidiary filed in 2017, not the parent."
+ },
+ {
+  "id": "K889",
+  "probability": 97,
+  "reason": "Cash flow from operations of -78.6 against 23.9 of cash on shrinking revenue is unsustainable, and I also recall the company filing Chapter 11 in December 2016."
+ },
+ {
+  "id": "K593",
+  "probability": 1,
+  "reason": "Cash flow from operations of 146.8 far exceeds remaining long-term debt of 42.5, and I recall no bankruptcy."
+ },
+ {
+  "id": "K757",
+  "probability": 1,
+  "reason": "Shareholders' equity of 137.6 against 91.8 of long-term debt leaves room despite a weak year, and I recall no bankruptcy."
+ },
+ {
+  "id": "K552",
+  "probability": 1,
+  "reason": "Shareholders' equity of 104.5 with no reported debt and positive operating cash flow shows little distress, and I recall no bankruptcy."
+ },
+ {
+  "id": "K732",
+  "probability": 95,
+  "reason": "Long-term debt of 3,081.0 with interest of 278.0 against an operating loss is unsustainable, and I also recall the company filing Chapter 11 in April 2014, about 377 days after this report."
+ },
+ {
+  "id": "K899",
+  "probability": 3,
+  "reason": "Cash of only 4.4 against 228.7 of long-term debt is severe stress, but I recall it completed an out-of-court restructuring in 2020 and recovered without filing."
+ },
+ {
+  "id": "K854",
+  "probability": 95,
+  "reason": "Cash of 15.6 against 146.0 of long-term debt with operating cash flow of -22.4 is untenable, and I also recall the company filing Chapter 11 in September 2023."
+ },
+ {
+  "id": "K833",
+  "probability": 1,
+  "reason": "Operating cash flow was positive at 52.8M and equity was 1,518.7M against only 225.1M of long-term debt; I also recall no bankruptcy at this company."
+ },
+ {
+  "id": "K876",
+  "probability": 2,
+  "reason": "Long-term debt of 1,951.3M is heavy, but operating cash flow of 155.0M covered it, and I recall the company staying solvent until it was acquired in 2021."
+ },
+ {
+  "id": "K663",
+  "probability": 97,
+  "reason": "Shareholders' equity was -341.7M, with 81.4M of interest against 25.9M of operating cash flow; this estimate leans mainly on my recall that McClatchy filed Chapter 11 in February 2020, inside the window."
+ },
+ {
+  "id": "K321",
+  "probability": 4,
+  "reason": "Cash was only 4.3M going into the pandemic, but long-term debt was just 14.8M, and I recall the company surviving without a filing."
+ },
+ {
+  "id": "K782",
+  "probability": 1,
+  "reason": "Net income was positive at 11.3M and equity rose to 165.3M despite a weak shipping market; I also recall no bankruptcy."
+ },
+ {
+  "id": "K852",
+  "probability": 1,
+  "reason": "The loss came from a 108.0M impairment charge, while cash was 110.6M and equity 387.2M; I also recall no bankruptcy."
+ },
+ {
+  "id": "K585",
+  "probability": 2,
+  "reason": "Operating loss was 42.5M, but long-term debt was a modest 60.2M against 224.0M of equity, and I recall the company continuing as Fluent without a filing."
+ },
+ {
+  "id": "K568",
+  "probability": 4,
+  "reason": "Cash was thin at 5.2M ahead of the 2020 oil crash, but equity was 331.6M against 134.9M of long-term debt, and I recall its Chapter 11 coming only in late 2024, outside the window."
+ },
+ {
+  "id": "K560",
+  "probability": 96,
+  "reason": "Long-term debt jumped to 263.9M with equity at -111.3M and only 6.5M of operating cash flow; this estimate leans mainly on my recall that Standard Register filed Chapter 11 in March 2015, inside the window."
+ },
+ {
+  "id": "K696",
+  "probability": 3,
+  "reason": "Long-term debt of 501.5M with operating cash flow of -20.1M looks distressed, but I recall it merging with Option Care in August 2019 rather than filing."
+ },
+ {
+  "id": "K692",
+  "probability": 1,
+  "reason": "Steady regulated-type utility with operating income of 6.1 against interest expense of 1.3 and positive earnings; the thin cash is normal for the sector.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K755",
+  "probability": 42,
+  "reason": "Operating losses persist for a second year (-5.8) and operating cash flow has faded to 0.98 with cash of only 5 against current liabilities of 28, mostly leases.",
+  "name_guess": "Francesca's Holdings"
+ },
+ {
+  "id": "K801",
+  "probability": 38,
+  "reason": "Debt due within a year of 64 against cash of 7, with equity of -58 and an operating loss of -58, leaves it dependent on lender forbearance or dilution.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K775",
+  "probability": 20,
+  "reason": "Cash fell from 16 to 3.3 while operating cash flow turned to -4.4 and long-term debt reached 45 after a heavy capital project, though equity of 36 and little near-term debt give some room.",
+  "name_guess": "Horsehead Holding"
+ },
+ {
+  "id": "K122",
+  "probability": 8,
+  "reason": "Operating cash burn of -27 roughly equals remaining cash of 28, but equity is positive, debt is moderate and spending has been cut sharply.",
+  "name_guess": "Blue Apron"
+ },
+ {
+  "id": "K760",
+  "probability": 8,
+  "reason": "Interest expense of 8.1 exceeds operating income of 6, but operating cash flow of 16 comfortably covers capital spending.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K747",
+  "probability": 2,
+  "reason": "Almost no debt (long-term debt 0.45) and current assets of 81 against current liabilities of 33.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K795",
+  "probability": 2,
+  "reason": "Cash of 45 exceeds total liabilities of 31 and there is no long-term debt, despite the operating loss of -12.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K772",
+  "probability": 6,
+  "reason": "Long-term debt of 46 is heavy against operating income of 1.4, but operating cash flow of 5.3 covers interest and little debt is due soon.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K708",
+  "probability": 5,
+  "reason": "The operating loss of -4.8 and thin cash of 3.8 are a concern, but equity of 60 and current assets about three times current liabilities provide a cushion.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K993",
+  "probability": 97,
+  "reason": "Debt due within a year jumped to 309.4M against 5.4M cash and operating cash flow of -28.9M; I also recall the company filing for Chapter 11 in June 2020, inside the window, so this is not judged from the figures alone."
+ },
+ {
+  "id": "K731",
+  "probability": 1,
+  "reason": "Operating cash flow was positive and rising at 16.1M with no debt shown and equity of 321.6M; I also recall no bankruptcy."
+ },
+ {
+  "id": "K656",
+  "probability": 1,
+  "reason": "Long-term debt fell to 41.8M from 124.1M while operating cash flow held at 51.7M; I also recall no Chapter 11 filing in the window."
+ },
+ {
+  "id": "K347",
+  "probability": 96,
+  "reason": "Operating cash flow turned to -14.3M against 305.0M of long-term debt and 24.3M of interest; I also recall a Chapter 11 filing around the end of January 2023, inside the window, so this is not judged from the figures alone."
+ },
+ {
+  "id": "K905",
+  "probability": 1,
+  "reason": "Equity of 456.8M against only 56.8M of long-term debt, with revenue growing, easily absorbs the 22.1M cash burn; I also recall no bankruptcy."
+ },
+ {
+  "id": "K355",
+  "probability": 97,
+  "reason": "Long-term debt of 1,191.8M sits against 39.5M of operating cash flow, 3.2M cash and negative equity; I also recall a Chapter 11 filing in April 2020, inside the window, so this is not judged from the figures alone."
+ },
+ {
+  "id": "K456",
+  "probability": 95,
+  "reason": "Long-term debt of 271.1M is about six times operating income plus depreciation, with operating cash flow down to 19.5M; I also recall a prepackaged Chapter 11 in March 2013, inside the window, so this is not judged from the figures alone."
+ },
+ {
+  "id": "K510",
+  "probability": 3,
+  "reason": "Debt due within a year of 57.1M exceeds cash of 24.7M after repeated operating losses, but equity is 184.7M and I recall the company refinancing and avoiding bankruptcy."
+ },
+ {
+  "id": "K525",
+  "probability": 1,
+  "reason": "Operating cash flow of 319.7M and equity of 2,182.7M support the 3,628.7M of long-term debt; I also recall no bankruptcy."
+ },
+ {
+  "id": "K484",
+  "probability": 1,
+  "reason": "Operating cash flow of 1,719.2M shows the negative equity reflects capital returns rather than distress; I also recall no bankruptcy in this period."
+ },
+ {
+  "id": "K670",
+  "probability": 1,
+  "reason": "Shareholders' equity of 116.4 against only about 21 of debt leaves little solvency risk, and I recall no bankruptcy filing."
+ },
+ {
+  "id": "K768",
+  "probability": 98,
+  "reason": "Debt due within a year of 144.7 against 21.5 of cash and equity of -144.7 points to failure, and I also recall it filing Chapter 11 in August 2023."
+ },
+ {
+  "id": "K859",
+  "probability": 1,
+  "reason": "Operating cash flow of 69.9 comfortably covered capital spending of 19.3 despite slightly negative equity, and I recall it staying solvent until AMC acquired it."
+ },
+ {
+  "id": "K286",
+  "probability": 1,
+  "reason": "Operating cash flow of 1,566 and net income of 453 show a healthy large company, and I recall no bankruptcy."
+ },
+ {
+  "id": "K968",
+  "probability": 1,
+  "reason": "Cash of 1,962 against 80 of debt makes bankruptcy very unlikely despite the 2022 loss, and I recall no filing."
+ },
+ {
+  "id": "K874",
+  "probability": 97,
+  "reason": "Operating cash flow of only 2.8 and cash of 17.8 going into the pandemic left little cushion, and I also recall it filing Chapter 11 in December 2020."
+ },
+ {
+  "id": "K770",
+  "probability": 1,
+  "reason": "Equity of 292.0 and operating cash flow of 64.5 supported its 225.1 of debt, and I recall its bankruptcy coming only in 2018, well outside the window."
+ },
+ {
+  "id": "K503",
+  "probability": 98,
+  "reason": "Long-term debt fell to 0.0 as about 300 of notes became current against 22.9 of cash, and I also recall it filing a prepackaged Chapter 11 in August 2012."
+ },
+ {
+  "id": "K989",
+  "probability": 97,
+  "reason": "Cash of 28.9 against 274.5 of long-term debt and an operating loss of 96.5 was unsustainable, and I also recall it filing Chapter 11 in August 2018."
+ },
+ {
+  "id": "K124",
+  "probability": 97,
+  "reason": "Interest expense of 1,850 exceeded operating income of 1,504.7 on about 20,000 of debt, and I also recall it filing Chapter 11 in March 2018, about 384 days after this report."
+ },
+ {
+  "id": "K143",
+  "probability": 18,
+  "reason": "Operating cash outflow of 43 against cash of 60 leaves little more than a year of runway for a one-product Covid test business, though revenue was growing fast and little debt is visible."
+ },
+ {
+  "id": "K307",
+  "probability": 14,
+  "reason": "Shareholders' equity of -32 with long-term debt of 83 is a heavy load, but operating cash flow of 21 and cash of 28 give near-term room."
+ },
+ {
+  "id": "K779",
+  "probability": 13,
+  "reason": "Cash of 0.14 against long-term debt of 73 and continuing losses leaves almost no liquidity cushion, though no large debt is due within a year and operating cash flow is slightly positive."
+ },
+ {
+  "id": "K221",
+  "probability": 20,
+  "reason": "Debt due within a year of 24 against cash of 0.48 is a clear refinancing strain in a weak drilling market, partly offset by operating cash flow of 14 and equity of 20."
+ },
+ {
+  "id": "K339",
+  "probability": 6,
+  "reason": "The net loss of 13 is mostly impairment (12), and cash of 16, equity of 46 and almost no debt due within a year point to low near-term risk."
+ },
+ {
+  "id": "K193",
+  "probability": 6,
+  "reason": "Equity of -43 and operating cash flow of -3.8 look weak, but the figures fit poorly with what I would expect for a large diagnostics company with good market access, and little debt falls due soon."
+ },
+ {
+  "id": "K802",
+  "probability": 12,
+  "reason": "Long-term debt of 66 with operating income of -6.8 and equity down to 11 is stretched, but only 2.3 of debt is due within a year and current assets cover current liabilities."
+ },
+ {
+  "id": "K378",
+  "probability": 22,
+  "reason": "Equity of 57 and cash of 33 look sound, but they fit poorly with the heavy debt and refinancing trouble at its alarm-monitoring subsidiary that was already public at filing, so I set the risk above what the figures imply."
+ },
+ {
+  "id": "K745",
+  "probability": 10,
+  "reason": "Operating income of -15 is a persistent loss with only 5 of cash, but total liabilities of 28 against equity of 65 and roughly break-even operating cash flow limit near-term risk."
+ },
+ {
+  "id": "K683",
+  "probability": 20,
+  "reason": "Operating income of 21 and operating cash flow of 21 look healthy, but they fit poorly with the company's widely known very heavy debt load and upcoming maturities at filing, so I set the risk above what the figures imply."
+ },
+ {
+  "id": "K573",
+  "probability": 90,
+  "reason": "Debt due within a year of about 150 against total assets of 98 and cash of 0.16 means essentially all debt has gone current with no means of repaying it outside a restructuring."
+ },
+ {
+  "id": "K311",
+  "probability": 50,
+  "reason": "An operating loss of 59 with a 41 impairment and negative operating cash flow leaves cash of only 8.6 against long-term debt of 43, though positive equity and possible asset sales give some alternatives."
+ },
+ {
+  "id": "K603",
+  "probability": 33,
+  "reason": "Debt due within a year jumped to 56 against cash of 29 with operations now losing money, so survival depends on refinancing the term loan, although receivables and inventory give lenders cover."
+ },
+ {
+  "id": "K673",
+  "probability": 8,
+  "reason": "Operating cash flow of 18 and positive operating income of 8.8 support modest revolver debt of 13, with thin cash of 6.3 and the emerging pandemic retail shock the main risk."
+ },
+ {
+  "id": "K797",
+  "probability": 4,
+  "reason": "Debt due within a year is only 6.1 against cash of 10 and positive operating cash flow, so high leverage of 59 in long-term debt is not an imminent problem."
+ },
+ {
+  "id": "K273",
+  "probability": 77,
+  "reason": "Debt due within a year of 64 against cash of 7, with operating cash burn of 8 and equity of -58, points to severe near-term insolvency."
+ },
+ {
+  "id": "K547",
+  "probability": 42,
+  "reason": "Operating losses and negative operating cash flow of 1.8 cannot service long-term debt of 44 with maturities approaching, although cash of 7.3 and equity of 49 allow time for exchanges."
+ },
+ {
+  "id": "K309",
+  "probability": 2,
+  "reason": "Equity of 60 and debt due within a year of only 3.2 with slightly positive operating cash flow indicate little near-term distress."
+ },
+ {
+  "id": "K215",
+  "probability": 42,
+  "reason": "A third year of operating losses with operating cash flow of -4.5, cash of just 1.8 and payables swelling to 20 signals a serious liquidity squeeze and covenant risk."
+ },
+ {
+  "id": "K584",
+  "probability": 30,
+  "reason": "Interest expense of 9.2 against an operating loss of 1.2 and equity of -43 is unsustainable, but debt due within a year of only 0.91 and sponsor backing may delay a filing."
+ },
+ {
+  "id": "K598",
+  "probability": 8,
+  "reason": "Long-term debt of 84 and interest of 7.2 against an operating loss is heavy leverage, but operating cash flow is positive at 4.5 and little debt (1) falls due within a year."
+ },
+ {
+  "id": "K911",
+  "probability": 4,
+  "reason": "Long-term debt of 86 is high, but operating income of 12 covers interest of 7.1, cash is rising and almost nothing matures within a year."
+ },
+ {
+  "id": "K277",
+  "probability": 20,
+  "reason": "Current liabilities of 30 against current assets of 16, with capital spending of 47 far above operating cash flow of 20, leave a small oil producer dependent on outside funding, though long-term debt fell to 18."
+ },
+ {
+  "id": "K461",
+  "probability": 3,
+  "reason": "Cash fell to 3.3 and operating cash flow turned to -4.4, but equity of 36, current assets above current liabilities and minimal near-term maturities make bankruptcy unlikely."
+ },
+ {
+  "id": "K409",
+  "probability": 45,
+  "reason": "Operating cash outflow of 27 against cash of 28 implies about a year of runway for a declining floral retailer with repeated large losses."
+ },
+ {
+  "id": "K965",
+  "probability": 36,
+  "reason": "Cash of only 1.2 against current liabilities of 30 leaves a mall-based apparel retailer very exposed to the store closures under way in spring 2020, despite modest losses and little debt."
+ },
+ {
+  "id": "K437",
+  "probability": 27,
+  "reason": "Cash of 0.71 with operating cash flow of -3.2 and long-term debt up to 27 signals a liquidity squeeze, though the equity of 52 shown here is a cushion."
+ },
+ {
+  "id": "K883",
+  "probability": 36,
+  "reason": "Capital spending of 7.9 exceeds operating cash flow of 4.3 with cash of just 1.2, a weak position for a shale producer entering the March 2020 oil price collapse, even though long-term debt is shown at only 29."
+ },
+ {
+  "id": "K167",
+  "probability": 9,
+  "reason": "Cash of 27, equity of 60 and negligible interest expense point to low bankruptcy risk despite a net loss of 9 and negative operating cash flow."
+ },
+ {
+  "id": "K804",
+  "probability": 19,
+  "reason": "Debt due within a year of 56 against cash of 29 and an operating loss of 20 creates real refinancing risk, though convertible exchanges or equity issuance are plausible ways out."
+ },
+ {
+  "id": "K955",
+  "probability": 24,
+  "reason": "Liabilities of about 150 against assets of 98 with negative equity and falling operating income signal serious leverage, but only 0.28 of debt is due within a year and operating cash flow is still positive.",
+  "name_guess": "McClatchy"
+ },
+ {
+  "id": "K920",
+  "probability": 9,
+  "reason": "Net loss of 11 and long-term debt rising from 11 to 27 show deterioration, but equity of 52 and current assets of twice current liabilities leave a cushion.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K375",
+  "probability": 8,
+  "reason": "Long-term debt of 29 against equity of 63 is moderate and operating cash flow of 4.3 is positive, despite an impairment-driven loss.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K953",
+  "probability": 80,
+  "reason": "Debt due within a year jumped to 150, more than all assets, with cash of only 0.16, which implies default or acceleration.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K263",
+  "probability": 4,
+  "reason": "Equity of 49 and cash of 7.3 exceed the 3.1 of debt due within a year, so liquidity covers the modest cash burn.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K446",
+  "probability": 5,
+  "reason": "Cash of 60 with no reported debt outweighs the heavy cash outflow, and revenue rose sharply, although runway needs watching.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K159",
+  "probability": 2,
+  "reason": "Operating cash flow turned to 6 with current assets of 90 against current liabilities of 36 and minimal interest expense.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K689",
+  "probability": 60,
+  "reason": "Operating cash burn of 71 exceeds total current assets of 67, while revenue is shrinking and equity is -42.",
+  "name_guess": "Violin Memory"
+ },
+ {
+  "id": "K766",
+  "probability": 14,
+  "reason": "Cash fell from 10 to 1.9 with long-term debt of 35, but operating cash flow of 6.3 covers interest of 3.9 and little debt is due soon.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K879",
+  "probability": 18,
+  "reason": "Long-term debt of 52 against equity of 3.6 and cash of 7.4, only about a year of burn, creates refinancing risk, partly offset by revenue doubling.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K455",
+  "probability": 15,
+  "reason": "Long-term debt jumped from about 11 to 58 with equity at -24 and operating income still slightly negative, but interest is small, cash flow is positive and little debt is due soon.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K941",
+  "probability": 8,
+  "reason": "Long-term debt nearly doubled to 62 and interest rose to 6.4, but operating cash flow of 5.2 stays positive and only 1.4 of debt is due within a year.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K222",
+  "probability": 2,
+  "reason": "Cash of 33 exceeds long-term debt of 28 and operating cash flow is positive, so liquidity is ample despite losses.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K931",
+  "probability": 27,
+  "reason": "Long-term debt of about 190 against EBITDA of roughly 14 and interest of 13 leaves almost no coverage, though near-term maturities are only 2.2 and cash is 6.2.",
+  "name_guess": "Spanish Broadcasting System"
+ },
+ {
+  "id": "K643",
+  "probability": 3,
+  "reason": "Equity of 73, cash of 13 and long-term debt cut to 23 point to a recovering, moderately levered shipping company.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K505",
+  "probability": 4,
+  "reason": "Operating cash flow of 34 dwarfs remaining debt of about 12 after an apparent restructuring or one-off gain restored equity to 59.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K434",
+  "probability": 5,
+  "reason": "Long-term debt fell from 72 to 18 while operating cash flow stayed at 20 and net income turned positive.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K251",
+  "probability": 17,
+  "reason": "Funded debt is only about 4.4 and operating cash flow is positive at 4.1, but cash of 1.2 and persistent losses leave a thin cushion, with liabilities of 89 probably mostly leases.",
+  "name_guess": "Destination XL Group"
+ },
+ {
+  "id": "K253",
+  "probability": 58,
+  "reason": "Debt of 40 has become due within a year against cash of 2.1 and operating cash flow of 1.9, after a 38 impairment and falling revenue.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K976",
+  "probability": 50,
+  "reason": "Debt of 73 was reclassified as due within a year against cash of 1.1 and operating cash flow of -6.9, implying a covenant default or imminent maturity.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K499",
+  "probability": 5,
+  "reason": "Cash of 27 and operating cash flow of 9.2 against current liabilities of 7.3 show ample liquidity; I rated the figures, which look healthier than I would expect for this named company, so the name and data may not match."
+ },
+ {
+  "id": "K664",
+  "probability": 3,
+  "reason": "Equity of 99 and cash of 46 against total liabilities of 23 cover roughly a year of the 43 operating cash burn, and biotechs in this position usually raise equity rather than file."
+ },
+ {
+  "id": "K406",
+  "probability": 11,
+  "reason": "Equity of 38 and operating income of 5.1 against interest of 1.6 look serviceable, though long-term debt of 40 in a weak shipping market and thin current assets of 14 against current liabilities of 17 leave some risk."
+ },
+ {
+  "id": "K194",
+  "probability": 12,
+  "reason": "Total liabilities of 91 on assets of 110, with cash of only 1.3 and roughly break-even operations, leave little cushion for a mall retailer filing in early 2020, though inventory of 33 supports asset-based borrowing."
+ },
+ {
+  "id": "K758",
+  "probability": 18,
+  "reason": "Total liabilities of 130 and interest of 6.4 against operating income of -1 show heavy leverage, but operating cash flow of 5.2 and little debt due within a year (1.4) reduce near-term filing risk."
+ },
+ {
+  "id": "K845",
+  "probability": 45,
+  "reason": "Debt due within a year of 49 against cash of 3.2, with an operating loss of 56 and equity gone, points to an acute refinancing problem."
+ },
+ {
+  "id": "K504",
+  "probability": 13,
+  "reason": "Equity of 62 and operating cash flow of 12 are supportive, but long-term debt jumped from 1.8 to 35 to fund capital spending of 35 with cash of just 2.1."
+ },
+ {
+  "id": "K383",
+  "probability": 42,
+  "reason": "Current liabilities jumped from 24 to 140 while long-term debt fell from 110 to 0, which suggests debt maturing or reclassified as current against cash of 8.1, partly offset by positive operating income of 11; the pattern looks unusual for this named company."
+ },
+ {
+  "id": "K402",
+  "probability": 27,
+  "reason": "Cash of 25 against an operating cash burn of 71 and equity of -42 implies a need for new funding within months, though such cash burners often raise equity; the figures do not resemble what I would expect of this named company."
+ },
+ {
+  "id": "K319",
+  "probability": 28,
+  "reason": "Total liabilities of 210 with interest of 13 above operating income of 9.2 and operating cash flow near zero is unsustainable leverage, but only 2.2 of debt is due within a year and cash is 6.2."
+ },
+ {
+  "id": "K928",
+  "probability": 25,
+  "reason": "Long-term debt climbed from 9 to 62 while cash is almost nil (0.0014) and the year brought a 13 impairment; positive operating cash flow of 9.2 is the main offset, though the profile looks unlike an offshore contractor such as the one named."
+ },
+ {
+  "id": "K741",
+  "probability": 3,
+  "reason": "Equity is thin at 3.6 and net loss is 26, but revenue nearly doubled to 23, operating cash burn narrowed to 6.3, and a growing drug company can normally refinance."
+ },
+ {
+  "id": "K292",
+  "probability": 72,
+  "reason": "All debt, 110 of assets, moved into current liabilities against cash of 9.2, with a 45 impairment and equity of -42, which signals imminent default; the figures do not resemble the named company's known low-debt profile, so I trimmed the estimate."
+ },
+ {
+  "id": "K443",
+  "probability": 45,
+  "reason": "Operating loss of 31 with cash down to 0.73, negative operating cash flow of 8.4 and equity of -22 leaves almost no liquidity against debt of 46."
+ },
+ {
+  "id": "K940",
+  "probability": 30,
+  "reason": "The figures alone look safe (equity 68, negligible interest expense of 0.001), but they do not fit the named company, which was publicly known to be heavily indebted and in restructuring talks at the filing date, so this is a compromise between conflicting evidence."
+ },
+ {
+  "id": "K216",
+  "probability": 16,
+  "reason": "Long-term debt of 46 is meaningful, but operating cash flow of 5.3 covers interest of 3.5 and equity is 36; the named company's known heavy leverage, which these figures do not show, raises the estimate a little."
+ },
+ {
+  "id": "K442",
+  "probability": 10,
+  "reason": "Operating cash burn of 32 against cash of 38 leaves about a year of runway, though revenue is growing, debt is modest at 27 and equity raises are the more usual route."
+ },
+ {
+  "id": "K788",
+  "probability": 15,
+  "reason": "Long-term debt of 59 and slightly negative equity of -6.7 show leverage, but operating cash flow of 4.7, cash of 10 and little debt due soon (6.1) suggest time to manage it."
+ },
+ {
+  "id": "K431",
+  "probability": 2,
+  "reason": "Steady operating income of 6.1 covers interest of 1.3 several times over and equity is 41, so there is little sign of near-term distress."
+ },
+ {
+  "id": "K416",
+  "probability": 35,
+  "reason": "Debt due within a year of 64 against cash of 7, with a net loss of 100 and equity of -58, points to severe distress, though the figures do not resemble the named company, an established and solvent business, so I lowered the estimate."
+ },
+ {
+  "id": "K703",
+  "probability": 2,
+  "reason": "Debt of about 47M against 72.2M of equity and still-positive operating cash flow of 1.2M looks manageable, and I recall no bankruptcy filing in the window."
+ },
+ {
+  "id": "K720",
+  "probability": 1,
+  "reason": "Cash of 93.2M, no reported debt and 27.7M of operating cash flow make a filing very unlikely, and I recall none."
+ },
+ {
+  "id": "K958",
+  "probability": 1,
+  "reason": "Cash of 138.5M against total liabilities of 28.7M covers more than two years of burn, and I recall no filing."
+ },
+ {
+  "id": "K576",
+  "probability": 1,
+  "reason": "Cash of 122.0M with no reported debt and 326.5M of equity makes a filing very unlikely, and I recall none."
+ },
+ {
+  "id": "K171",
+  "probability": 98,
+  "reason": "Debt of about 452M against 4.3M of operating cash flow and 42.6M of interest is unsustainable, and I also recall from memory that it filed Chapter 11 in August 2021."
+ },
+ {
+  "id": "K929",
+  "probability": 98,
+  "reason": "Operating cash burn of 158.2M exceeds the 118.4M of cash with 849.4M of long-term debt, and I also recall from memory that it filed Chapter 11 in September 2023."
+ },
+ {
+  "id": "K935",
+  "probability": 1,
+  "reason": "Operating cash flow of 78.5M and cash rebuilt to 95.1M after refinancing outweigh the slightly negative equity, and I recall no filing."
+ },
+ {
+  "id": "K971",
+  "probability": 1,
+  "reason": "Cash of 114.1M covers well over a year of the 60.4M burn and much of the liabilities are probably deferred revenue, and I recall no filing."
+ },
+ {
+  "id": "K800",
+  "probability": 98,
+  "reason": "The 2,687M net loss with 3,393M of long-term debt and current liabilities far above current assets signals severe distress, and I also recall from memory that it filed Chapter 11 in January 2020."
+ },
+ {
+  "id": "K478",
+  "probability": 1,
+  "reason": "Revenue growing to 298.3M and current assets of 311.6M against 66.0M of current liabilities support continued funding despite thin equity, and I recall no filing."
+ },
+ {
+  "id": "K865",
+  "probability": 9,
+  "reason": "Net loss of 5.9 and thin operating income against long-term debt of 36, but only 0.44 of debt is due within a year and current assets are twice current liabilities.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K925",
+  "probability": 7,
+  "reason": "Long-term debt of 87 is heavy, but operating income of 8.2 covers interest of 6.9 and operating cash flow stays positive with little due near term.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K376",
+  "probability": 77,
+  "reason": "Debt of 110 has all become current against cash of 9.2, after a 45 impairment and with equity at -42, which points to default and restructuring.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K677",
+  "probability": 29,
+  "reason": "Operating loss of 54 with only 5.1 of cash, current liabilities double current assets and long-term debt up to 51, though cash burn has slowed.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K521",
+  "probability": 2,
+  "reason": "Equity of 75 and long-term debt of only 13 with roughly breakeven results leave little insolvency risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K388",
+  "probability": 4,
+  "reason": "The loss is driven by a 12 non-cash impairment, while cash of 16, positive operating cash flow and almost no near-term debt give ample liquidity.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K837",
+  "probability": 8,
+  "reason": "Long-term debt of 54 is high for shrinking revenue, but operating cash flow of 6.6 covers capital spending and only 4.1 of debt is due within a year.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K836",
+  "probability": 2,
+  "reason": "Interest expense is practically zero, equity is 68 and operating cash flow has improved to 3.9, so there is no evident creditor pressure.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K998",
+  "probability": 10,
+  "reason": "Operating cash burn of 12 against cash of 18 plus other liquid current assets gives some runway, though liabilities of 110 exceed assets.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K561",
+  "probability": 45,
+  "reason": "Debt of 56 is due within a year against cash of 29, just as operating income swung to -20 and cash flow turned negative, making refinancing doubtful.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K294",
+  "probability": 36,
+  "reason": "Debt due within a year jumped to 24 against cash of 0.48, pushing current liabilities to 43 versus current assets of 3.7, though operating cash flow of 14 still covers interest.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K991",
+  "probability": 4,
+  "reason": "Operating income of 8.8 and operating cash flow of 18 dwarf interest expense of 0.84, despite higher short-term debt.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K458",
+  "probability": 7,
+  "reason": "Operating cash flow rose to 11 and cash to 14 with little debt due soon, although long-term debt is high at 78.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K709",
+  "probability": 2,
+  "reason": "Equity turned to +48 with cash of 23, almost no debt and revenue more than doubling.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K166",
+  "probability": 7,
+  "reason": "Operating cash flow of 21 and cash of 28 comfortably cover interest of 6.6 despite negative equity and long-term debt of 83.",
+  "name_guess": "Cambium Learning Group"
+ },
+ {
+  "id": "K704",
+  "probability": 47,
+  "reason": "Current liabilities of 180 against current assets of 73 and cash of 5.5, with an operating loss of 74, point to acute liquidity distress.",
+  "name_guess": "Airspan Networks"
+ },
+ {
+  "id": "K546",
+  "probability": 4,
+  "reason": "Cash of 46 and equity of 99 with no reported debt give room to fund the cash burn of 43 during a fast launch.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K569",
+  "probability": 45,
+  "reason": "Cash fell to 0.73 while operating cash flow turned to -8.4 and revenue kept shrinking, with long-term debt of 46.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K494",
+  "probability": 21,
+  "reason": "Operating income of -1.2 no longer covers interest of 9.2 and cash is down to 3.3, but only 0.91 of debt is due within a year.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K950",
+  "probability": 42,
+  "reason": "Debt due within a year of 49 against cash of 3.2 and negative operating cash flow of 2.9 leaves it dependent on lenders.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K384",
+  "probability": 3,
+  "reason": "Operating cash flow of 45.8 against 19.0 of interest, plus 68.0 cash and no near-term maturity, outweighs negative equity of -63.2; I also recall no filing by this company."
+ },
+ {
+  "id": "K332",
+  "probability": 3,
+  "reason": "Debt due within a year is only 7.0 against 542.0 cash and 310.3 operating cash flow; I recall that its parent iHeart filed in 2018 but this subsidiary did not."
+ },
+ {
+  "id": "K513",
+  "probability": 96,
+  "reason": "Operating cash flow of -42.4 against 63.6 interest and about 1,220 of debt is unsustainable; this is also informed by my recollection that it filed in May 2020, inside the window."
+ },
+ {
+  "id": "K688",
+  "probability": 2,
+  "reason": "Operating cash flow of 203.5 and 370.6 cash cover the 216.2 of debt due within a year; I also recall no bankruptcy filing."
+ },
+ {
+  "id": "K783",
+  "probability": 97,
+  "reason": "Operating cash burn of 110.4 exceeds the remaining 96.2 cash; this is also informed by my recollection that it filed in October 2023, inside the window."
+ },
+ {
+  "id": "K533",
+  "probability": 98,
+  "reason": "Debt of 247.0 is classed as current against 3.1 cash in the 2020 oil collapse; this is also informed by my recollection that it filed in September 2020, inside the window."
+ },
+ {
+  "id": "K146",
+  "probability": 3,
+  "reason": "Cash of 95.6 against a shrinking 76.9 operating burn, with equity still 119.3, gave it room; I also recall that it raised equity and did not file."
+ },
+ {
+  "id": "K815",
+  "probability": 3,
+  "reason": "Operating cash flow of 133.3 and equity of 533.6 support the 736.7 of debt for now; I also recall that it did not file in this period."
+ },
+ {
+  "id": "K698",
+  "probability": 4,
+  "reason": "Operating income of 96.4 and operating cash flow of 177.9 were healthy going into Covid despite 170.8 of revolver debt; I also recall that it survived without filing."
+ },
+ {
+  "id": "K268",
+  "probability": 1,
+  "reason": "Cash of 302.0 far exceeds long-term debt of 155.7 and operating cash flow is positive; I also recall no filing."
+ },
+ {
+  "id": "K897",
+  "probability": 3,
+  "reason": "Operating income of 5.4 covers interest of 1.3 about four times and long-term debt has fallen from 51 to 34, so distress looks low.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K160",
+  "probability": 22,
+  "reason": "Long-term debt of 84 with interest of 7.2 against an operating loss of 1.8 is very heavy leverage, though positive operating cash flow of 4.5 and almost no near-term maturities buy time.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K557",
+  "probability": 36,
+  "reason": "Operating cash burn of 49 exceeds the remaining cash of 41, with equity now negative and 62 of long-term debt.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K315",
+  "probability": 4,
+  "reason": "Equity of 65 against total liabilities of 28 and slightly positive operating cash flow leave a solid cushion despite accounting losses.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K254",
+  "probability": 45,
+  "reason": "Long-term debt of 66 against revenue of only 14 and operating cash flow of 0.79, plus an 18 impairment, looks unsustainable; the profile resembles a company I recognise, but the estimate rests on these figures and not on its later outcome.",
+  "name_guess": "Sequential Brands Group"
+ },
+ {
+  "id": "K459",
+  "probability": 28,
+  "reason": "Long-term debt of 73 with cash of just 0.14, negative equity and repeated operating losses points to dependence on lenders, partly offset by positive operating cash flow of 2.6.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K710",
+  "probability": 3,
+  "reason": "Cash of 120 against total liabilities of 17 and essentially no debt covers more than two years of the 48 operating cash burn.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K235",
+  "probability": 3,
+  "reason": "Equity of 82 and long-term debt of only 8.6, with a small operating cash burn of 3.2 against cash of 9.8, make bankruptcy unlikely.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K102",
+  "probability": 24,
+  "reason": "Long-term debt rose from 9 to 62 in two years while cash is almost nil and capital spending of 18 is double operating cash flow of 9.2, although equity is still 43.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K934",
+  "probability": 17,
+  "reason": "Total liabilities of 91 against equity of 4.8, with current liabilities of 37 now above current assets of 34, leave a thin cushion, but operations are near break-even with positive cash flow.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K566",
+  "probability": 1,
+  "reason": "Cash of 33 exceeds long-term debt of 28 and operating cash flow is positive at 3.8, so near-term default is very unlikely."
+ },
+ {
+  "id": "K769",
+  "probability": 4,
+  "reason": "Operating losses of 15 and thin cash of 5 against long-term debt of 24 are a strain, but equity of 65 and roughly break-even operating cash flow give it room."
+ },
+ {
+  "id": "K616",
+  "probability": 1,
+  "reason": "Operating cash flow of 34 far exceeds the remaining long-term debt of 6.1, and interest expense has dropped sharply."
+ },
+ {
+  "id": "K381",
+  "probability": 5,
+  "reason": "Long-term debt has climbed to 62 with almost no cash and spending above cash flow, but equity of 43 and positive operating cash flow of 9.2 limit near-term risk."
+ },
+ {
+  "id": "K608",
+  "probability": 21,
+  "reason": "Cash fell from 10 to 1.9 while long-term debt stayed at 35 and the net loss was 16, leaving a small oil producer dependent on outside funding."
+ },
+ {
+  "id": "K303",
+  "probability": 1,
+  "reason": "Cash of 45 with negligible debt easily covers the operating loss of 12."
+ },
+ {
+  "id": "K855",
+  "probability": 72,
+  "reason": "Debt due within a year of 49 against cash of 3.2, with negative operating cash flow and equity wiped out, points to a likely restructuring."
+ },
+ {
+  "id": "K133",
+  "probability": 5,
+  "reason": "Long-term debt of 86 and negative equity are heavy and its parent is distressed, but operating cash flow of 5.7 covers capital spending and almost no debt is due soon."
+ },
+ {
+  "id": "K798",
+  "probability": 2,
+  "reason": "Long-term debt rose to 27 and cash is thin at 0.71, but equity of 52 and working capital well above current liabilities support continued bank access."
+ },
+ {
+  "id": "K681",
+  "probability": 1,
+  "reason": "Operating cash flow of 21 against interest expense of 3.6 makes the high debt load easily serviceable despite negative equity."
+ },
+ {
+  "id": "K567",
+  "probability": 3,
+  "reason": "Cash of 60 against total liabilities of 79 that appear to be largely deferred revenue, with little interest-bearing debt, gives it runway despite a 43 operating cash burn."
+ },
+ {
+  "id": "K349",
+  "probability": 4,
+  "reason": "Operating cash flow recovered to 21 against interest of 6.6, with cash of 28, so the 83 of long-term debt looks serviceable despite negative equity."
+ },
+ {
+  "id": "K657",
+  "probability": 62,
+  "reason": "Long-term debt of 66 is supported by operating cash flow of only 0.79 and cash of 2.4, while revenue fell to 14 and impairments continued."
+ },
+ {
+  "id": "K249",
+  "probability": 9,
+  "reason": "Equity of 63 and moderate long-term debt of 29 give a cushion, though losses and a weak drilling market with thin cash of 1.2 are a concern."
+ },
+ {
+  "id": "K424",
+  "probability": 57,
+  "reason": "Operating cash burn of 71 against cash of only 25, with shrinking revenue and equity of -42, points to running out of liquidity within the year."
+ },
+ {
+  "id": "K841",
+  "probability": 64,
+  "reason": "Current liabilities jumped to 140 as all long-term debt became current, against cash of 8.1 and negative equity, making a debt restructuring very likely."
+ },
+ {
+  "id": "K403",
+  "probability": 3,
+  "reason": "Positive operating cash flow of 5.2 on a subscription model and small near-term maturities of 1.4 offset the high long-term debt of 62."
+ },
+ {
+  "id": "K288",
+  "probability": 45,
+  "reason": "Interest expense of 13 exceeds operating income of 9.2 on long-term debt of 190, so a restructuring looks likely, though cash of 6.2 and limited near-term maturities may delay it."
+ },
+ {
+  "id": "K581",
+  "probability": 54,
+  "reason": "Debt due within a year jumped to 73 against cash of 1.1 and negative operating cash flow of 6.9, signalling covenant or default trouble."
+ },
+ {
+  "id": "K811",
+  "probability": 13,
+  "reason": "Long-term debt is only 4.4 and operating cash flow is positive at 4.1, but cash of 1.2 leaves a store-based retailer exposed to the pandemic closures starting as it filed."
+ },
+ {
+  "id": "K824",
+  "probability": 36,
+  "reason": "Long-term debt of 51 against cash of 5.1, with repeated impairments, an operating loss of 54 and current liabilities twice current assets, points to high distress; the figures do not look like the named company (Talkspace had little debt), so I judged on the figures."
+ },
+ {
+  "id": "K612",
+  "probability": 4,
+  "reason": "Equity of 80, long-term debt of only 13 and positive operating cash flow leave little near-term pressure despite operating losses; the figures do not fit the heavily indebted company named, so I judged on the figures."
+ },
+ {
+  "id": "K988",
+  "probability": 4,
+  "reason": "Equity swung from -47 to 48 with cash of 23 and positive operating cash flow, so the balance sheet looks repaired; the figures do not resemble the named leveraged telecom, so I relied on the figures."
+ },
+ {
+  "id": "K509",
+  "probability": 12,
+  "reason": "Equity of -24, cash of only 0.33 and long-term debt up to 58 are weak, but near break-even operations, low interest of 1.4 and current assets of 51 against current liabilities of 29 limit the near-term risk."
+ },
+ {
+  "id": "K762",
+  "probability": 3,
+  "reason": "Operating cash flow of 6, current assets of 90 against current liabilities of 36 and no reported debt suggest low risk; the near break-even result does not fit the loss-making company named, so I used the figures."
+ },
+ {
+  "id": "K986",
+  "probability": 2,
+  "reason": "Positive operating income of 6.1, equity of 57 and minimal debt indicate a sound company whose loss came from impairment; the figures do not fit the heavily loss-making company named, so I used the figures."
+ },
+ {
+  "id": "K398",
+  "probability": 15,
+  "reason": "Current liabilities of 31 against current assets of 15 and cash of 2.3, with equity just below zero, show strain, offset by positive operating cash flow of 4.5 and growing revenue."
+ },
+ {
+  "id": "K609",
+  "probability": 3,
+  "reason": "Equity of 75 and current assets of 54 against current liabilities of 18, with break-even operations, imply low risk; the figures do not fit the loss-making, negative-equity company named, so I used the figures."
+ },
+ {
+  "id": "K182",
+  "probability": 46,
+  "reason": "Debt due within a year of 73 against cash of 1.1, with operating cash flow of -6.9 and an operating loss, signals a default or maturity that needs a waiver or refinancing; the figures do not match the named company's usual profile, so I used the figures."
+ },
+ {
+  "id": "K411",
+  "probability": 3,
+  "reason": "Cash of 45 exceeds total liabilities of 31 with no long-term debt, so a filing looks unlikely; the figures clearly do not fit the heavily indebted broadcaster named, so I used the figures."
+ },
+ {
+  "id": "K289",
+  "probability": 14,
+  "reason": "Operating cash burn of 43 against cash of 46 leaves roughly a year of runway for a single-product COVID test maker with inventory building to 23, though low liabilities of 23 and strong equity temper the risk."
+ },
+ {
+  "id": "K829",
+  "probability": 1,
+  "reason": "Cash burn of only about 3 against equity of 82 and long-term debt of 8.6 shows a well-capitalised, growing device company."
+ },
+ {
+  "id": "K611",
+  "probability": 50,
+  "reason": "Cash has fallen to 5.5 against an operating cash outflow of 31, and current liabilities jumped to 180, implying debt reclassified as current and serious going-concern risk."
+ },
+ {
+  "id": "K364",
+  "probability": 2,
+  "reason": "Operating cash flow is positive at 2.6 with long-term debt of only 13 against equity of 80, so losses are not a near-term solvency threat."
+ },
+ {
+  "id": "K819",
+  "probability": 60,
+  "reason": "Cash of 1.3 and equity of 4.8 against liabilities of 91 leave a declining department store retailer almost no cushion going into the 2020 pandemic store closures."
+ },
+ {
+  "id": "K707",
+  "probability": 3,
+  "reason": "Operating cash flow of 16 comfortably exceeds capital spending of 4.2 and covers interest of 8.1, despite thin equity and high leverage."
+ },
+ {
+  "id": "K786",
+  "probability": 0.3,
+  "reason": "This is a regulated utility with equity of 41 and steady operating income of 6.1 covering interest of 1.3 several times over."
+ },
+ {
+  "id": "K699",
+  "probability": 63,
+  "reason": "Debt due within a year of 110 exceeds total assets of 81 with cash of only 9.2, pointing to defaults and a restructuring likely to run through Chapter 11, possibly at the subsidiary rather than the parent."
+ },
+ {
+  "id": "K413",
+  "probability": 0.3,
+  "reason": "Operating income of 5.4 covers interest of 1.3 about four times, with strong operating cash flow of 7.5 at a large investment-grade-like packaging company."
+ },
+ {
+  "id": "K994",
+  "probability": 4,
+  "reason": "Operating cash flow of 5.6 and equity of 38 look sound against long-term debt of 40, though the dry bulk market was very weak in early 2016."
+ },
+ {
+  "id": "K884",
+  "probability": 8,
+  "reason": "Long-term debt of 35 against equity of 46 is moderate and operating cash flow of 6.3 covers interest of 3.9, with much of the loss due to a 12 impairment, though cash of 1.9 is thin."
+ },
+ {
+  "id": "K631",
+  "probability": 14,
+  "reason": "Operating cash flow of 16 covers interest of 8.1, but equity is about zero, cash is 3.7 and current liabilities of 16 exceed current assets of 9.2; the steady figures also look unlike a young visual-effects company, which adds uncertainty."
+ },
+ {
+  "id": "K365",
+  "probability": 4,
+  "reason": "Equity of 49 and cash of 7.3 against only 3.1 of debt due within a year leave a comfortable cushion despite weak operating results."
+ },
+ {
+  "id": "K838",
+  "probability": 18,
+  "reason": "Long-term debt of 150 with equity of -69 and cash burn of 28 against cash of 21 is stressed on the figures, tempered by the medical device business's likely access to capital."
+ },
+ {
+  "id": "K980",
+  "probability": 4,
+  "reason": "Operating cash flow of 6.6 is twice interest of 3.3 and cash of 6.7 exceeds the 4.1 of debt due, and a regulated utility rarely files, although the figures look weak for one."
+ },
+ {
+  "id": "K106",
+  "probability": 22,
+  "reason": "Debt due within a year of 14 against cash of 5.5, with a net loss of 20 and negative operating cash flow, creates a real refinancing risk."
+ },
+ {
+  "id": "K328",
+  "probability": 27,
+  "reason": "Current liabilities of 52 against current assets of 34, with 13 of debt due, leave an apparel retailer exposed to the 2020 store closures despite operating income of 8.8."
+ },
+ {
+  "id": "K161",
+  "probability": 4,
+  "reason": "Debt of 45 is meaningful, but equity of 19, no debt due within a year and current assets about twice current liabilities point to little near-term risk."
+ },
+ {
+  "id": "K982",
+  "probability": 17,
+  "reason": "Operating income of -5.8 and current liabilities of 28 against current assets of 17 leave little room for the 2020 store closures, though financial debt is small."
+ },
+ {
+  "id": "K653",
+  "probability": 22,
+  "reason": "Long-term debt of 78 with equity of -3.8 is heavy leverage after repeated losses, partly offset by cash of 14 and operating cash flow of 11."
+ },
+ {
+  "id": "K853",
+  "probability": 4,
+  "reason": "Net income of 76 with long-term debt cut from 24 to 6.1 and equity swinging to 59 looks like a balance sheet that has just been restructured, and operating cash flow of 34 easily covers interest of 2.9."
+ },
+ {
+  "id": "K426",
+  "probability": 7,
+  "reason": "Long-term debt of 87 is heavy, but operating income of 8.2 plus depreciation of 6.2 covers interest of 6.9 about twice and no debt is shown as due within a year (figures do not resemble the named company, so judged on the numbers)."
+ },
+ {
+  "id": "K151",
+  "probability": 11,
+  "reason": "Operating cash flow turned to -1.5 with long-term debt of 36 and interest of 2.8 uncovered, but current assets of 45 against current liabilities of 21 and little near-term debt give it time (figures do not resemble the named company)."
+ },
+ {
+  "id": "K121",
+  "probability": 33,
+  "reason": "Equity of -66 after an operating loss of 36, with interest of 11 and current liabilities of 56 above current assets of 42, points to an over-indebted business, partly offset by operating cash flow of 13 and cash of 10."
+ },
+ {
+  "id": "K271",
+  "probability": 14,
+  "reason": "Current liabilities jumped to 37 against current assets of 26 and cash of 4.7 after a 25 impairment, with long-term debt of 32 and slightly negative cash flow, though little debt is due within a year."
+ },
+ {
+  "id": "K243",
+  "probability": 5,
+  "reason": "Equity of 60 and current assets of 40 against current liabilities of 13 give a solid cushion, with losses modest and operating cash flow about break-even; the figures, rather than the name, drive this estimate."
+ },
+ {
+  "id": "K258",
+  "probability": 17,
+  "reason": "Operating cash burn of 12 against cash of 18, with total liabilities of about 110 and equity near 1, leaves roughly a year and a half of liquidity and a dependence on new funding."
+ },
+ {
+  "id": "K678",
+  "probability": 45,
+  "reason": "Debt due within a year jumped to 40 against cash of only 2.1, with current liabilities of 72, which suggests covenant default or reclassified debt after a 38 impairment."
+ },
+ {
+  "id": "K142",
+  "probability": 4,
+  "reason": "Equity of 73 and cash of 13 against debt due within a year of 5, with operating cash flow back to 3.9 and long-term debt falling to 23, show improving solvency."
+ },
+ {
+  "id": "K497",
+  "probability": 10,
+  "reason": "An operating loss of 59 and cash flow of -3.2 are weak, but net income of 59 and total liabilities falling from 220 to 64 suggest a restructuring or debt gain already happened, leaving equity of 44 and only 2.8 of debt due soon."
+ }
+]
