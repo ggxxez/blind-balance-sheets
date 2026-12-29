@@ -226,6 +226,9 @@ def score() -> None:
     }
     report = {"pairs_dropped": sorted(dropped), "pairs_used": int(keep.sum() // 2)}
     for judge in ("claude-opus-5-6", "gpt-oss-20b"):
+        if not (results / f"round2_judgments_{judge}.json").exists():
+            print(f"{judge} has not judged yet")
+            continue
         report[judge] = judge_report(judge, cases, keep, formulas)
     (results / "round2_scores.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     print(json.dumps(report, indent=1))

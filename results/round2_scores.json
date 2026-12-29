@@ -1,0 +1,160 @@
+{
+ "pairs_dropped": [
+  1,
+  12,
+  25,
+  35,
+  37
+ ],
+ "pairs_used": 35,
+ "claude-opus-5-6": {
+  "auc": {
+   "blurred": {
+    "auc": 0.8959,
+    "interval": [
+     0.8253,
+     0.9551
+    ]
+   },
+   "own": {
+    "auc": 1.0,
+    "interval": [
+     1.0,
+     1.0
+    ]
+   },
+   "swapped": {
+    "auc": 0.5792,
+    "interval": [
+     0.4555,
+     0.6951
+    ]
+   },
+   "no_instruction": {
+    "auc": 1.0,
+    "interval": [
+     1.0,
+     1.0
+    ]
+   },
+   "round1_blind": {
+    "auc": 0.9963,
+    "interval": [
+     0.9869,
+     1.0
+    ]
+   },
+   "round1_named": {
+    "auc": 0.989,
+    "interval": [
+     0.9718,
+     1.0
+    ]
+   },
+   "round1_name_only": {
+    "auc": 0.9878,
+    "interval": [
+     0.9641,
+     1.0
+    ]
+   },
+   "altman": {
+    "auc": 0.7722,
+    "interval": [
+     0.6506,
+     0.8776
+    ]
+   },
+   "altman_blurred": {
+    "auc": 0.7927,
+    "interval": [
+     0.6735,
+     0.8931
+    ]
+   },
+   "leverage_blurred": {
+    "auc": 0.7718,
+    "interval": [
+     0.6473,
+     0.8784
+    ]
+   }
+  },
+  "names_offered": 12,
+  "names_right": [
+   "C02",
+   "C10",
+   "C15",
+   "C22",
+   "C36",
+   "C44",
+   "C46",
+   "C47",
+   "C55",
+   "C56",
+   "C60"
+  ],
+  "test_3": {
+   "difference": 0.1033,
+   "interval": [
+    0.0261,
+    0.1935
+   ],
+   "pairs_without_a_named_company": 26,
+   "difference_there": 0.074,
+   "interval_there": [
+    -0.0089,
+    0.1753
+   ],
+   "answer": "contaminated"
+  },
+  "test_4": {
+   "name_effect": 17.77,
+   "name_interval": [
+    14.9242,
+    20.8529
+   ],
+   "figure_effect": 22.08,
+   "figure_interval": [
+    16.9286,
+    27.4443
+   ],
+   "name_minus_figures": [
+    -10.0857,
+    1.3143
+   ],
+   "name_matters": true,
+   "stronger": "undecided"
+  },
+  "mean_probability": {
+   "blurred": {
+    "failed": 30.8,
+    "survived": 7.7
+   },
+   "own": {
+    "failed": 43.7,
+    "survived": 3.8
+   },
+   "swapped": {
+    "failed": 20.0,
+    "survived": 15.7
+   },
+   "no_instruction": {
+    "failed": 96.5,
+    "survived": 1.7
+   },
+   "round1_blind": {
+    "failed": 84.1,
+    "survived": 3.1
+   },
+   "round1_named": {
+    "failed": 44.7,
+    "survived": 4.5
+   },
+   "round1_name_only": {
+    "failed": 41.1,
+    "survived": 4.0
+   }
+  }
+ }
+}
