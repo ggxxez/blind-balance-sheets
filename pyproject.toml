@@ -1,0 +1,15 @@
+[project]
+name = "blind-balance-sheets"
+version = "0.1.0"
+description = "Does an AI read financial statements, or remember which companies went bankrupt?"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
