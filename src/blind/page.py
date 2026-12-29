@@ -20,6 +20,16 @@ def outcome(case: dict, dropped: set[str]) -> str:
     return "filed" if case["failed"] else "did not file"
 
 
+def local_text(local: dict) -> str:
+    four = local["test_4"]
+    assert not local["names_right"] and not four["name_matters"] and four["stronger"] == "figures"
+    return (
+        f"gpt-oss:20b, a small open model that recognised none of the companies, behaved differently. Swapping the name moved it by "
+        f"{whole(four['name_effect'])} points ({four['name_interval'][0]:.0f} to {four['name_interval'][1]:.0f}, so possibly not at all), "
+        f"and changing the figures by {whole(four['figure_effect'])}. The two models differ in many ways, so this is a clue and not proof."
+    )
+
+
 def main() -> None:
     results = sec.ROOT / "results"
     cases = load_cases()
@@ -78,6 +88,7 @@ def main() -> None:
             f"My limit was 8 names, fixed in advance, so I do not count that as a win. Without the companies it named, the lead is "
             f"{three['difference_there']:.2f} and its interval includes zero ({three['interval_there'][0]:.2f} to {three['interval_there'][1]:.2f})."
         ),
+        "local_text": local_text(local),
         "example": [
             {"name": label, "p": answers[c]["C80"]["probability"], "reason": answers[c]["C80"]["reason"]}
             for c, label in (

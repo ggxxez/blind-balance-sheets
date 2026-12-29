@@ -28,6 +28,7 @@ AUC is the chance that a company that filed is ranked as riskier than one that d
 | Does blurring every figure by about 15% hide the companies? | Not fully. Claude still named 11 of 80, above the limit of 8 set in advance. |
 | Test 3: with blurred figures, does Claude beat the formula? | Not decided, because of the 11 names. AUC is 0.90 against 0.79 for Altman and 0.77 for liabilities over assets. The lead over Altman is 0.10 (0.03 to 0.19), or 0.07 (-0.01 to 0.18) without the companies it named. |
 | Test 4: does the name move the answer when the figures stay the same? | Yes. Swapping the name moves the probability by 18 points on average (15 to 21). Changing the figures moves it by 22 (17 to 27). Which is stronger is undecided. |
+| Is a model that recognises nobody pulled by the name too? | Not shown. gpt-oss:20b named none correctly. Swapping the name moved it by 3 points (-1 to 7), changing the figures by 27 (17 to 37). Its AUC on blurred figures was 0.85, not shown to beat the formula (lead 0.06, -0.03 to 0.16). This is description, not one of the tests. |
 | Does telling the model to use nothing that became known later remove the memory? | Not from the ranking. With real names and exact figures, the average for companies that filed falls from 96% to 45%, but AUC barely moves: 1.000 without the instruction, 0.989 with it. |
 
 The picture above uses one set of figures, J.Jill's, which did not go bankrupt. With its own name it got 11%. With no name, or with
@@ -84,7 +85,8 @@ instruction changes the probabilities while leaving the ranking in place.
   against skill.
 - Part of the name effect is fair: an analyst on the day would also know the company.
 - Recognising a company does not prove that memory drove the answer.
-- Claude alone decides the tests, with one run per prompt and ten companies per session.
+- Claude alone decides the tests, with one run per prompt and ten companies per session. The two models differ in much more than
+  what they remember, so the contrast between them is a clue, not proof.
 - Half the companies here failed. In real life one or two in a hundred do.
 - The labels were checked by AI agents against linked sources, not by hand.
 - Total liabilities is computed as assets minus equity, so for a few companies it includes preferred stock.

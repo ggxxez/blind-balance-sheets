@@ -64,7 +64,8 @@ ul{max-width:68ch;padding-left:20px;margin:0 0 14px} li{margin:6px 0}
 <p class="soft" style="margin-top:12px;font-size:14px">All three answers describe the same figures: those of J.Jill, which survived. Here its own name lowered the answer, and the name of the bankrupt company added nothing. This is one of the largest swings, not a typical one. The month shown with the name moved from January 2021 to December 2020.</p>
 <figure><div class="wide" id="swap"></div>
 <figcaption id="swapnote"></figcaption></figure>
-<p style="margin-top:18px">Some of that pull is fair. A real analyst would know the company and its reputation on the day. This test cannot separate that from memory of what happened next.</p>
+<p style="margin-top:18px" id="localtext"></p>
+<p>Some of that pull is fair. A real analyst would know the company and its reputation on the day. This test cannot separate that from memory of what happened next.</p>
 
 <h2>“Ignore what you know now” made it humbler, not blind</h2>
 <p>Two sentences told the model to judge as an analyst would have on the filing day and to use nothing that became known later. I ran the prompt once with them and once without.</p>
@@ -103,7 +104,7 @@ const D=/*DATA*/null;
 const $=s=>document.querySelector(s),pct=v=>(v<1&&v>0?v.toFixed(1):Math.round(v))+'%',esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 document.querySelectorAll('[data-v="pairs"]').forEach(e=>e.textContent=D.pairs);
 $('#facts').innerHTML=D.facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
-$('#blurtext').textContent=D.blur_text;$('#swapnote').textContent=D.swap_note;$('#sentencenote').textContent=D.sentence_note;
+$('#blurtext').textContent=D.blur_text;$('#localtext').textContent=D.local_text;$('#swapnote').textContent=D.swap_note;$('#sentencenote').textContent=D.sentence_note;
 $('#example').innerHTML=D.example.map(e=>`<div><span class="soft">${esc(e.name)}</span><b>${pct(e.p)}</b><p>“${esc(e.reason)}”</p></div>`).join('');
 (()=>{const r=D.auc,L=300,W=900,h=40,T=10,x=v=>L+(v-.4)/.6*(W-L-70),H=T+r.length*h+34;
 let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="AUC by condition">`;
