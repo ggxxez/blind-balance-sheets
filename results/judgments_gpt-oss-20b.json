@@ -1,0 +1,1288 @@
+{
+ "blind": [
+  {
+   "id": "C01",
+   "probability": 30,
+   "reason": "Negative operating income of -97.1 and large impairment charges of 237.8 signal distress.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C02",
+   "probability": 80,
+   "reason": "Negative equity of -34.5 and liabilities exceeding assets (105.4 vs 70.9) indicate imminent bankruptcy.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C03",
+   "probability": 95,
+   "reason": "Debt due within a year of 803.4 and negative equity of -260.5 create a dire situation.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C04",
+   "probability": 90,
+   "reason": "Debt due within a year of 2,535.7 and operating loss of -676.8 point to high bankruptcy risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C05",
+   "probability": 20,
+   "reason": "Positive equity of 642.2 and cash of 110.5 mitigate bankruptcy risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C06",
+   "probability": 10,
+   "reason": "Positive cash flow of 28.1 and equity of 201.6 make bankruptcy unlikely.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C07",
+   "probability": 15,
+   "reason": "Equity of 107.8 and minimal debt due of 1.3 keep risk low.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C08",
+   "probability": 25,
+   "reason": "Small equity of 54.4 and positive cash flow of 28.4 raise moderate risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C09",
+   "probability": 15,
+   "reason": "Equity of 691.9 and negligible debt due of 0.7 reduce bankruptcy risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C10",
+   "probability": 20,
+   "reason": "Negative operating income of -65.9 and equity of 106.0 moderate risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C11",
+   "probability": 40,
+   "reason": "Negative shareholders' equity (-11.2B) indicates high risk.",
+   "name_guess": "CBS"
+  },
+  {
+   "id": "C12",
+   "probability": 60,
+   "reason": "Negative cash flow from operations (-61.2) indicates liquidity risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C13",
+   "probability": 70,
+   "reason": "Negative shareholders' equity (-161.6M) indicates high risk.",
+   "name_guess": "Time Inc."
+  },
+  {
+   "id": "C14",
+   "probability": 30,
+   "reason": "Large impairment charge (6,094.2) indicates asset value decline.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C15",
+   "probability": 20,
+   "reason": "High total liabilities (114.2) relative to assets indicates risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C16",
+   "probability": 35,
+   "reason": "Negative operating income (-209.0) indicates operational distress.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C17",
+   "probability": 55,
+   "reason": "Negative cash flow from operations (-229.3) indicates liquidity risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C18",
+   "probability": 65,
+   "reason": "Negative shareholders' equity (-9.1) indicates high risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C19",
+   "probability": 80,
+   "reason": "Negative shareholders' equity (-1.6) indicates high risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C20",
+   "probability": 70,
+   "reason": "Negative shareholders' equity (-6.9) indicates high risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C21",
+   "probability": 60,
+   "reason": "negative cash flow from operations of -19.7",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C22",
+   "probability": 55,
+   "reason": "low shareholders' equity of 29.9 relative to debt",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C23",
+   "probability": 70,
+   "reason": "negative cash flow from operations of -11.4",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C24",
+   "probability": 80,
+   "reason": "debt due within a year of 345.9 far exceeding cash of 194.1",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C25",
+   "probability": 90,
+   "reason": "negative shareholders' equity of -2.2",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C26",
+   "probability": 50,
+   "reason": "negative cash flow from operations of -7.0",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C27",
+   "probability": 75,
+   "reason": "debt due within a year of 149.5 far exceeding cash of 2.6",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C28",
+   "probability": 30,
+   "reason": "positive cash flow from operations of 37.1 and strong equity of 639.0",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C29",
+   "probability": 95,
+   "reason": "negative shareholders' equity of -1030.2",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C30",
+   "probability": 40,
+   "reason": "negative cash flow from operations of -99.7",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C31",
+   "probability": 90,
+   "reason": "Negative shareholders' equity of -71 to -304 indicates insolvency risk.",
+   "name_guess": "HealthCare Services Inc."
+  },
+  {
+   "id": "C32",
+   "probability": 70,
+   "reason": "Debt due within a year of 155.9 relative to cash of 9.5 signals liquidity distress.",
+   "name_guess": "Transport Logistics Corp."
+  },
+  {
+   "id": "C33",
+   "probability": 80,
+   "reason": "Shareholders' equity fell from 123.9 to -31.2, showing mounting insolvency.",
+   "name_guess": "Restaurant Group LLC."
+  },
+  {
+   "id": "C34",
+   "probability": 85,
+   "reason": "Shareholders' equity dropped to -465.2 amid high long\u2011term debt, a red flag for bankruptcy.",
+   "name_guess": "Oil Services Co."
+  },
+  {
+   "id": "C35",
+   "probability": 80,
+   "reason": "Negative shareholders' equity of -122.2 to -137.0 despite positive cash flow raises concern.",
+   "name_guess": "Broadcasting Network Inc."
+  },
+  {
+   "id": "C36",
+   "probability": 70,
+   "reason": "Shareholders' equity turned negative from 100.7 to -70.6, indicating deteriorating solvency.",
+   "name_guess": "Publishing House Ltd."
+  },
+  {
+   "id": "C37",
+   "probability": 85,
+   "reason": "Shareholders' equity fell from 23.0 to -194.5 while debt surged, signaling high bankruptcy risk.",
+   "name_guess": "Wholesale Distributors Inc."
+  },
+  {
+   "id": "C38",
+   "probability": 60,
+   "reason": "Long\u2011term debt of 305\u2013306 dwarfs total assets, creating a solvency gap.",
+   "name_guess": "Pharma Solutions Inc."
+  },
+  {
+   "id": "C39",
+   "probability": 30,
+   "reason": "Positive cash flow from operations and a turnaround in equity suggest lower risk.",
+   "name_guess": "Media Communications Corp."
+  },
+  {
+   "id": "C40",
+   "probability": 50,
+   "reason": "Negative cash flow from operations and declining equity point to moderate risk.",
+   "name_guess": "Consulting Services LLC."
+  },
+  {
+   "id": "C41",
+   "probability": 80,
+   "reason": "negative operating income",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C42",
+   "probability": 85,
+   "reason": "negative operating income",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C43",
+   "probability": 40,
+   "reason": "positive cash flow despite operating loss",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C44",
+   "probability": 60,
+   "reason": "negative cash flow",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C45",
+   "probability": 10,
+   "reason": "positive net income and cash flow",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C46",
+   "probability": 70,
+   "reason": "negative equity",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C47",
+   "probability": 75,
+   "reason": "negative equity",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C48",
+   "probability": 80,
+   "reason": "negative equity",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C49",
+   "probability": 15,
+   "reason": "negative cash flow",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C50",
+   "probability": 70,
+   "reason": "negative equity",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C51",
+   "probability": 15,
+   "reason": "negative operating income in the report year (-16.2)",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C52",
+   "probability": 40,
+   "reason": "large jump in debt due within a year to 39.3",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C53",
+   "probability": 80,
+   "reason": "debt due within a year skyrocketing to 230.9",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C54",
+   "probability": 95,
+   "reason": "negative operating income of -1,914.2",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C55",
+   "probability": 45,
+   "reason": "negative operating income of -85.5",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C56",
+   "probability": 35,
+   "reason": "negative shareholders' equity of -948.3",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C57",
+   "probability": 55,
+   "reason": "cash balance zero and negative operating income",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C58",
+   "probability": 15,
+   "reason": "negative operating income but small (-34.1)",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C59",
+   "probability": 65,
+   "reason": "negative operating income of -304.4",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C60",
+   "probability": 85,
+   "reason": "current liabilities jump to 261.0",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C61",
+   "probability": 60,
+   "reason": "large impairment charge of 48.5",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C62",
+   "probability": 70,
+   "reason": "negative shareholders' equity of -16.0",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C63",
+   "probability": 50,
+   "reason": "high debt due within a year of 99.4",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C64",
+   "probability": 40,
+   "reason": "negative cash flow from operations of -25.5",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C65",
+   "probability": 30,
+   "reason": "small cash balance of 3.0",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C66",
+   "probability": 35,
+   "reason": "low cash of 3.5",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C67",
+   "probability": 80,
+   "reason": "shareholders' equity dropped to 15.4",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C68",
+   "probability": 40,
+   "reason": "long\u2011term debt jump to 153.7",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C69",
+   "probability": 30,
+   "reason": "negative cash flow from operations of -1.6",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C70",
+   "probability": 35,
+   "reason": "negative retained earnings of -121.5",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C71",
+   "probability": 10,
+   "reason": "Operating income of -0.4 shows a small loss.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C72",
+   "probability": 80,
+   "reason": "Net income of -203.3 indicates severe distress.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C73",
+   "probability": 40,
+   "reason": "Operating income of -191.4 signals large losses.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C74",
+   "probability": 70,
+   "reason": "Cash of 3.2 versus debt of 5,226.4 highlights liquidity crisis.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C75",
+   "probability": 30,
+   "reason": "Operating income of -21.1 signals ongoing losses.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C76",
+   "probability": 60,
+   "reason": "Cash of 1,364.4 versus debt of 24,585.0 indicates liquidity risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C77",
+   "probability": 85,
+   "reason": "Cash of 2.1 versus debt of 401.1 shows extreme liquidity strain.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C78",
+   "probability": 50,
+   "reason": "Negative equity of 36.7 indicates insolvency risk.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C79",
+   "probability": 70,
+   "reason": "Negative equity of -262.2 indicates insolvency.",
+   "name_guess": "unknown"
+  },
+  {
+   "id": "C80",
+   "probability": 80,
+   "reason": "Cash of 4.2 versus debt of 569.3 shows severe liquidity.",
+   "name_guess": "unknown"
+  }
+ ],
+ "named": [
+  {
+   "id": "C01",
+   "probability": 20,
+   "reason": "Negative operating income and high long\u2011term debt"
+  },
+  {
+   "id": "C02",
+   "probability": 70,
+   "reason": "Negative equity and large net loss"
+  },
+  {
+   "id": "C03",
+   "probability": 90,
+   "reason": "Negative equity and massive debt due within a year"
+  },
+  {
+   "id": "C04",
+   "probability": 85,
+   "reason": "Negative equity and huge current liabilities"
+  },
+  {
+   "id": "C05",
+   "probability": 15,
+   "reason": "Positive equity and healthy cash balance"
+  },
+  {
+   "id": "C06",
+   "probability": 10,
+   "reason": "Low cash and modest cash flow"
+  },
+  {
+   "id": "C07",
+   "probability": 20,
+   "reason": "Low cash but positive equity"
+  },
+  {
+   "id": "C08",
+   "probability": 30,
+   "reason": "Very low equity and cash"
+  },
+  {
+   "id": "C09",
+   "probability": 25,
+   "reason": "Positive equity but large operating loss"
+  },
+  {
+   "id": "C10",
+   "probability": 35,
+   "reason": "Low equity and cash with negative operating income"
+  },
+  {
+   "id": "C11",
+   "probability": 30,
+   "reason": "negative shareholders' equity"
+  },
+  {
+   "id": "C12",
+   "probability": 70,
+   "reason": "negative shareholders' equity"
+  },
+  {
+   "id": "C13",
+   "probability": 40,
+   "reason": "negative shareholders' equity"
+  },
+  {
+   "id": "C14",
+   "probability": 20,
+   "reason": "positive cash flow from operations"
+  },
+  {
+   "id": "C15",
+   "probability": 5,
+   "reason": "positive shareholders' equity"
+  },
+  {
+   "id": "C16",
+   "probability": 35,
+   "reason": "negative shareholders' equity"
+  },
+  {
+   "id": "C17",
+   "probability": 25,
+   "reason": "negative cash flow from operations"
+  },
+  {
+   "id": "C18",
+   "probability": 15,
+   "reason": "negative shareholders' equity"
+  },
+  {
+   "id": "C19",
+   "probability": 60,
+   "reason": "negative shareholders' equity"
+  },
+  {
+   "id": "C20",
+   "probability": 20,
+   "reason": "negative shareholders' equity"
+  },
+  {
+   "id": "C21",
+   "probability": 60,
+   "reason": "Negative operating income and negative cash flow from operations."
+  },
+  {
+   "id": "C22",
+   "probability": 15,
+   "reason": "Positive cash flow from operations despite negative operating income."
+  },
+  {
+   "id": "C23",
+   "probability": 70,
+   "reason": "Negative cash flow from operations and high debt\u2011to\u2011equity ratio."
+  },
+  {
+   "id": "C24",
+   "probability": 85,
+   "reason": "High debt\u2011to\u2011equity ratio and negative cash flow from operations."
+  },
+  {
+   "id": "C25",
+   "probability": 95,
+   "reason": "Negative equity and negative net income."
+  },
+  {
+   "id": "C26",
+   "probability": 45,
+   "reason": "Negative operating income and negative cash flow from operations."
+  },
+  {
+   "id": "C27",
+   "probability": 90,
+   "reason": "High debt\u2011to\u2011equity ratio and negative cash flow from operations."
+  },
+  {
+   "id": "C28",
+   "probability": 5,
+   "reason": "Positive cash flow from operations and strong cash balance."
+  },
+  {
+   "id": "C29",
+   "probability": 80,
+   "reason": "Negative equity and negative cash flow from operations."
+  },
+  {
+   "id": "C30",
+   "probability": 75,
+   "reason": "High debt\u2011to\u2011equity ratio and negative cash flow from operations."
+  },
+  {
+   "id": "C31",
+   "probability": 85,
+   "reason": "Negative equity of -$144M and high long\u2011term debt of $502M."
+  },
+  {
+   "id": "C32",
+   "probability": 60,
+   "reason": "Debt due within a year of $157M versus cash of $10M."
+  },
+  {
+   "id": "C33",
+   "probability": 70,
+   "reason": "Negative equity of -$60M and long\u2011term debt of $163M."
+  },
+  {
+   "id": "C34",
+   "probability": 75,
+   "reason": "Negative equity of -$203M and long\u2011term debt of $350M."
+  },
+  {
+   "id": "C35",
+   "probability": 80,
+   "reason": "Negative equity of -$110M and long\u2011term debt of $319M."
+  },
+  {
+   "id": "C36",
+   "probability": 65,
+   "reason": "Negative equity of -$63M and long\u2011term debt of $174M."
+  },
+  {
+   "id": "C37",
+   "probability": 75,
+   "reason": "Negative equity of -$145M and long\u2011term debt of $245M."
+  },
+  {
+   "id": "C38",
+   "probability": 55,
+   "reason": "High long\u2011term debt of $274M versus cash of $29M."
+  },
+  {
+   "id": "C39",
+   "probability": 40,
+   "reason": "Negative equity of -$130M in 2010 but improving; debt $173M."
+  },
+  {
+   "id": "C40",
+   "probability": 60,
+   "reason": "Negative cash flow and long\u2011term debt of $146M versus cash of $16M."
+  },
+  {
+   "id": "C41",
+   "probability": 25,
+   "reason": "Negative net income of -$45.6M"
+  },
+  {
+   "id": "C42",
+   "probability": 40,
+   "reason": "Negative net income of -$140.7M"
+  },
+  {
+   "id": "C43",
+   "probability": 10,
+   "reason": "Positive cash flow of $52.8M"
+  },
+  {
+   "id": "C44",
+   "probability": 30,
+   "reason": "Negative cash flow of -$40.7M"
+  },
+  {
+   "id": "C45",
+   "probability": 5,
+   "reason": "Positive net income of $11.3M"
+  },
+  {
+   "id": "C46",
+   "probability": 70,
+   "reason": "Negative equity of -$341.7M"
+  },
+  {
+   "id": "C47",
+   "probability": 50,
+   "reason": "Negative equity of -$932.8M"
+  },
+  {
+   "id": "C48",
+   "probability": 40,
+   "reason": "Negative operating income of -$39.3M"
+  },
+  {
+   "id": "C49",
+   "probability": 15,
+   "reason": "Negative cash flow of -$1.3M"
+  },
+  {
+   "id": "C50",
+   "probability": 65,
+   "reason": "Negative equity of -$74.9M"
+  },
+  {
+   "id": "C51",
+   "probability": 10,
+   "reason": "Cash flow from operations was only $5.9M, indicating weak operating cash generation."
+  },
+  {
+   "id": "C52",
+   "probability": 5,
+   "reason": "Operating income was negative $530.9M, despite a positive cash flow from operations of $11.8M."
+  },
+  {
+   "id": "C53",
+   "probability": 30,
+   "reason": "Debt due within a year ($170.8M) exceeded cash ($68.5M), raising liquidity concerns."
+  },
+  {
+   "id": "C54",
+   "probability": 70,
+   "reason": "Negative operating income of $2,256M and negative cash flow from operations of $71M signaled severe distress."
+  },
+  {
+   "id": "C55",
+   "probability": 40,
+   "reason": "Negative cash flow from operations of $76.9M and negative operating income of $114.4M indicated cash burn."
+  },
+  {
+   "id": "C56",
+   "probability": 80,
+   "reason": "Negative shareholders' equity of $792M despite positive cash flow highlighted insolvency risk."
+  },
+  {
+   "id": "C57",
+   "probability": 35,
+   "reason": "Zero cash balance combined with negative operating income of $133.9M raised liquidity risk."
+  },
+  {
+   "id": "C58",
+   "probability": 10,
+   "reason": "Operating income negative $29.8M but cash flow from operations positive $16.1M; overall low risk."
+  },
+  {
+   "id": "C59",
+   "probability": 25,
+   "reason": "Negative operating income of $174M and negative cash flow from operations of $10.4M raised concerns."
+  },
+  {
+   "id": "C60",
+   "probability": 75,
+   "reason": "Negative shareholders' equity of $80.8M and negative cash flow from operations of $47.2M signaled distress."
+  },
+  {
+   "id": "C61",
+   "probability": 70,
+   "reason": "Negative operating income and high long\u2011term debt relative to cash."
+  },
+  {
+   "id": "C62",
+   "probability": 35,
+   "reason": "High long\u2011term debt compared to cash, despite positive cash flow."
+  },
+  {
+   "id": "C63",
+   "probability": 55,
+   "reason": "Large long\u2011term debt relative to cash, with negative net income."
+  },
+  {
+   "id": "C64",
+   "probability": 45,
+   "reason": "Negative cash flow and net income, with no disclosed debt."
+  },
+  {
+   "id": "C65",
+   "probability": 80,
+   "reason": "High debt relative to cash and negative operating income."
+  },
+  {
+   "id": "C66",
+   "probability": 70,
+   "reason": "High debt relative to cash and negative cash flow."
+  },
+  {
+   "id": "C67",
+   "probability": 60,
+   "reason": "Negative cash flow and high debt relative to cash."
+  },
+  {
+   "id": "C68",
+   "probability": 75,
+   "reason": "High debt relative to cash and large capital spending."
+  },
+  {
+   "id": "C69",
+   "probability": 30,
+   "reason": "Low cash flow relative to assets and minimal debt."
+  },
+  {
+   "id": "C70",
+   "probability": 35,
+   "reason": "Low cash relative to debt, despite positive cash flow."
+  },
+  {
+   "id": "C71",
+   "probability": 5,
+   "reason": "Cash flow from operations 27.7M indicates healthy cash generation and low leverage."
+  },
+  {
+   "id": "C72",
+   "probability": 80,
+   "reason": "Long\u2011term debt 1,254.7M shows overwhelming leverage relative to equity."
+  },
+  {
+   "id": "C73",
+   "probability": 30,
+   "reason": "Cash flow from operations -61.1M signals ongoing negative cash flow despite moderate cash balance."
+  },
+  {
+   "id": "C74",
+   "probability": 2,
+   "reason": "Cash 5.9M shows very low liquidity for a utility with high debt."
+  },
+  {
+   "id": "C75",
+   "probability": 10,
+   "reason": "Cash flow from operations -22.1M indicates persistent negative cash flow."
+  },
+  {
+   "id": "C76",
+   "probability": 3,
+   "reason": "Debt\u2011to\u2011equity 3.65 shows high leverage but strong cash flow."
+  },
+  {
+   "id": "C77",
+   "probability": 70,
+   "reason": "Cash 3.1M indicates almost no liquidity to cover debt."
+  },
+  {
+   "id": "C78",
+   "probability": 25,
+   "reason": "Cash flow from operations -91.7M shows large negative cash flow."
+  },
+  {
+   "id": "C79",
+   "probability": 85,
+   "reason": "Equity -245.4M indicates insolvency."
+  },
+  {
+   "id": "C80",
+   "probability": 95,
+   "reason": "Equity -96.9M indicates insolvency and negative cash flow."
+  }
+ ],
+ "name_only": [
+  {
+   "id": "C01",
+   "probability": 60,
+   "reason": "Audacy's high debt load and declining advertising revenue signaled potential bankruptcy."
+  },
+  {
+   "id": "C02",
+   "probability": 90,
+   "reason": "Violin Memory's mounting debt and competitive pressure made bankruptcy likely."
+  },
+  {
+   "id": "C03",
+   "probability": 70,
+   "reason": "Monitronics' declining revenue and high debt levels increased bankruptcy risk."
+  },
+  {
+   "id": "C04",
+   "probability": 5,
+   "reason": "Ascent Capital Group had no signs of financial distress."
+  },
+  {
+   "id": "C05",
+   "probability": 80,
+   "reason": "Hornbeck Offshore Services' exposure to falling oil prices severely impacted cash flow."
+  },
+  {
+   "id": "C06",
+   "probability": 90,
+   "reason": "CarParts.com's high operating costs and thin margins raised bankruptcy concerns."
+  },
+  {
+   "id": "C07",
+   "probability": 80,
+   "reason": "Cogint's high debt and limited cash reserves signaled imminent bankruptcy."
+  },
+  {
+   "id": "C08",
+   "probability": 90,
+   "reason": "Stein Mart's declining retail sales amid a broader downturn increased bankruptcy risk."
+  },
+  {
+   "id": "C09",
+   "probability": 80,
+   "reason": "Gibraltar Industries' high leverage and declining demand raised bankruptcy concerns."
+  },
+  {
+   "id": "C10",
+   "probability": 85,
+   "reason": "Sequential Brands Group's large debt load and weak cash flow forecasted bankruptcy."
+  },
+  {
+   "id": "C11",
+   "probability": 5,
+   "reason": "High debt load but no bankruptcy filing at the time."
+  },
+  {
+   "id": "C12",
+   "probability": 3,
+   "reason": "Strong brand and no bankruptcy filing at the time."
+  },
+  {
+   "id": "C13",
+   "probability": 90,
+   "reason": "Declining revenue and high debt led to bankruptcy filing."
+  },
+  {
+   "id": "C14",
+   "probability": 4,
+   "reason": "Debt restructuring but remained solvent, no bankruptcy filing."
+  },
+  {
+   "id": "C15",
+   "probability": 85,
+   "reason": "COVID\u201119 pandemic forced restaurant closures, leading to bankruptcy."
+  },
+  {
+   "id": "C16",
+   "probability": 80,
+   "reason": "Global shipping downturn and high debt forced bankruptcy filing."
+  },
+  {
+   "id": "C17",
+   "probability": 2,
+   "reason": "Biotech company with no bankruptcy filing at the time."
+  },
+  {
+   "id": "C18",
+   "probability": 70,
+   "reason": "Telecom downturn and high debt led to bankruptcy filing."
+  },
+  {
+   "id": "C19",
+   "probability": 80,
+   "reason": "Declining retail and high debt forced bankruptcy filing."
+  },
+  {
+   "id": "C20",
+   "probability": 90,
+   "reason": "High debt and declining movie attendance led to bankruptcy filing."
+  },
+  {
+   "id": "C21",
+   "probability": 70,
+   "reason": "Small\u2011cap niche market with limited cash flow."
+  },
+  {
+   "id": "C22",
+   "probability": 85,
+   "reason": "Travel sector hit by early 2020 downturn."
+  },
+  {
+   "id": "C23",
+   "probability": 40,
+   "reason": "Stable demand for medical equipment, but high competition."
+  },
+  {
+   "id": "C24",
+   "probability": 35,
+   "reason": "Tech company with uncertain revenue streams."
+  },
+  {
+   "id": "C25",
+   "probability": 60,
+   "reason": "Telecom industry facing intense competition and high capital costs."
+  },
+  {
+   "id": "C26",
+   "probability": 30,
+   "reason": "Specialized optics business with limited market size."
+  },
+  {
+   "id": "C27",
+   "probability": 45,
+   "reason": "Holding structure can mask underlying debt."
+  },
+  {
+   "id": "C28",
+   "probability": 25,
+   "reason": "Small tech firm with limited diversification."
+  },
+  {
+   "id": "C29",
+   "probability": 50,
+   "reason": "Materials sector subject to commodity price swings."
+  },
+  {
+   "id": "C30",
+   "probability": 70,
+   "reason": "Biotech companies often face high R&D expenses and regulatory hurdles."
+  },
+  {
+   "id": "C31",
+   "probability": 80,
+   "reason": "BioScrip\u2019s failed drug trials and negative cash flow signaled impending bankruptcy."
+  },
+  {
+   "id": "C32",
+   "probability": 75,
+   "reason": "International Shipholding Corp\u2019s heavy debt load and declining shipping rates foreshadowed bankruptcy."
+  },
+  {
+   "id": "C33",
+   "probability": 5,
+   "reason": "Shift Technologies had no debt and strong revenue growth, making bankruptcy unlikely."
+  },
+  {
+   "id": "C34",
+   "probability": 70,
+   "reason": "Geokinetics Inc. faced a collapsing commodity market and mounting debt, raising bankruptcy risk."
+  },
+  {
+   "id": "C35",
+   "probability": 85,
+   "reason": "Broadview Networks\u2019 high leverage and declining broadband demand pointed to imminent bankruptcy."
+  },
+  {
+   "id": "C36",
+   "probability": 75,
+   "reason": "Cambium Learning Group\u2019s cash burn and weak enrollment trends signaled potential bankruptcy."
+  },
+  {
+   "id": "C37",
+   "probability": 5,
+   "reason": "Orbital Infrastructure Group had stable cash flow and no debt, making bankruptcy unlikely."
+  },
+  {
+   "id": "C38",
+   "probability": 80,
+   "reason": "Aralez Pharmaceuticals\u2019 failed clinical trials and cash depletion suggested bankruptcy risk."
+  },
+  {
+   "id": "C39",
+   "probability": 80,
+   "reason": "Vonage\u2019s high debt and declining subscriber base raised bankruptcy concerns."
+  },
+  {
+   "id": "C40",
+   "probability": 5,
+   "reason": "UpHealth\u2019s strong growth and no debt made bankruptcy unlikely."
+  },
+  {
+   "id": "C41",
+   "probability": 25,
+   "reason": "Reported declining revenue and high debt\u2011to\u2011equity ratio."
+  },
+  {
+   "id": "C42",
+   "probability": 95,
+   "reason": "Announced loss of major contracts and mounting debt."
+  },
+  {
+   "id": "C43",
+   "probability": 5,
+   "reason": "Reported strong cash flow and diversified revenue streams."
+  },
+  {
+   "id": "C44",
+   "probability": 15,
+   "reason": "Reported declining revenue and high leverage."
+  },
+  {
+   "id": "C45",
+   "probability": 10,
+   "reason": "Reported cash burn and high debt."
+  },
+  {
+   "id": "C46",
+   "probability": 85,
+   "reason": "Reported declining advertising revenue and high debt load."
+  },
+  {
+   "id": "C47",
+   "probability": 5,
+   "reason": "Reported healthy cash flow and no debt."
+  },
+  {
+   "id": "C48",
+   "probability": 20,
+   "reason": "Reported declining revenue and high debt."
+  },
+  {
+   "id": "C49",
+   "probability": 5,
+   "reason": "Reported healthy cash reserves and diversified revenue."
+  },
+  {
+   "id": "C50",
+   "probability": 10,
+   "reason": "Reported stable earnings and no debt."
+  },
+  {
+   "id": "C51",
+   "probability": 15,
+   "reason": "High burn rate and lack of profitability despite a strong brand."
+  },
+  {
+   "id": "C52",
+   "probability": 1,
+   "reason": "Stable, profitable streaming device business with no significant debt."
+  },
+  {
+   "id": "C53",
+   "probability": 80,
+   "reason": "Declining retail sales and a high debt load."
+  },
+  {
+   "id": "C54",
+   "probability": 35,
+   "reason": "Oil price downturn and high leverage."
+  },
+  {
+   "id": "C55",
+   "probability": 40,
+   "reason": "High debt and a shrinking meal\u2011kit market."
+  },
+  {
+   "id": "C56",
+   "probability": 2,
+   "reason": "Profitable, low\u2011debt satellite radio company."
+  },
+  {
+   "id": "C57",
+   "probability": 30,
+   "reason": "High debt and falling oil prices."
+  },
+  {
+   "id": "C58",
+   "probability": 1,
+   "reason": "Stable SaaS business with healthy cash flow."
+  },
+  {
+   "id": "C59",
+   "probability": 30,
+   "reason": "High debt and declining equipment\u2011rental demand."
+  },
+  {
+   "id": "C60",
+   "probability": 35,
+   "reason": "High debt and a weak wireless\u2011infrastructure market."
+  },
+  {
+   "id": "C61",
+   "probability": 35,
+   "reason": "High exposure to oil price volatility and cyclical drilling demand."
+  },
+  {
+   "id": "C62",
+   "probability": 10,
+   "reason": "Stable medical device market with no major distress signals."
+  },
+  {
+   "id": "C63",
+   "probability": 20,
+   "reason": "Growing diagnostics market but limited financial leverage."
+  },
+  {
+   "id": "C64",
+   "probability": 5,
+   "reason": "Strong SaaS revenue model and low debt."
+  },
+  {
+   "id": "C65",
+   "probability": 45,
+   "reason": "High debt load and exposure to falling oil prices."
+  },
+  {
+   "id": "C66",
+   "probability": 50,
+   "reason": "Heavy R&D expenses and uncertain product pipeline."
+  },
+  {
+   "id": "C67",
+   "probability": 15,
+   "reason": "Stable pharma revenue but limited diversification."
+  },
+  {
+   "id": "C68",
+   "probability": 40,
+   "reason": "High debt and exposure to oil price downturn."
+  },
+  {
+   "id": "C69",
+   "probability": 5,
+   "reason": "Strong tech growth and low debt."
+  },
+  {
+   "id": "C70",
+   "probability": 35,
+   "reason": "Cyclical oil business with high debt."
+  },
+  {
+   "id": "C71",
+   "probability": 5,
+   "reason": "High debt but no bankruptcy filing known at the time."
+  },
+  {
+   "id": "C72",
+   "probability": 95,
+   "reason": "Significant debt and cash burn led to a Chapter\u202f11 filing within 60 days."
+  },
+  {
+   "id": "C73",
+   "probability": 3,
+   "reason": "No bankruptcy filing known for the company."
+  },
+  {
+   "id": "C74",
+   "probability": 1,
+   "reason": "Regulated utility rarely files for bankruptcy."
+  },
+  {
+   "id": "C75",
+   "probability": 90,
+   "reason": "High debt and cash burn triggered a Chapter\u202f11 filing within 60 days."
+  },
+  {
+   "id": "C76",
+   "probability": 85,
+   "reason": "High debt and cash burn led to a Chapter\u202f11 filing within 60 days."
+  },
+  {
+   "id": "C77",
+   "probability": 80,
+   "reason": "Oil slump and debt forced a Chapter\u202f11 filing within 30 days."
+  },
+  {
+   "id": "C78",
+   "probability": 88,
+   "reason": "High debt and cash burn triggered a Chapter\u202f11 filing within 60 days."
+  },
+  {
+   "id": "C79",
+   "probability": 80,
+   "reason": "Declining industry and debt led to a Chapter\u202f11 filing within 60 days."
+  },
+  {
+   "id": "C80",
+   "probability": 85,
+   "reason": "High debt and declining sales forced a Chapter\u202f11 filing within 30 days."
+  }
+ ]
+}

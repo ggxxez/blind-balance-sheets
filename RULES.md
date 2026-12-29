@@ -65,3 +65,5 @@ likely to be detected, so "no" means "not shown", not "equal".
 3. **The draw was started twice.** The first run crashed after one pair, on a figure filed without a start date. Nothing
    had been sealed, written or looked at. The reader now skips such figures. The second run used a new random seed.
 4. **Setting for the Claude judges.** Reasoning effort is "high" in every condition: 24 sessions, one per prompt file.
+5. **Local judge settings.** Context length 16,384 tokens. One prompt (named_2) returned an empty reply once and was asked
+   again with the same settings. The key was still sealed.
