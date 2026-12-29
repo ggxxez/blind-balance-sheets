@@ -1,0 +1,240 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+ Figures are shares of report-year total assets (100). Each
+figure carries its own random error of about 15% and is rounded to two digits, so totals will not add up exactly. "n/a"
+means the figure is missing from the data, not that it is zero.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most).
+
+### K289: Lucira Health, Inc. (Chemicals and pharmaceuticals), fiscal year ending in 2021-12
+                                  two years before       year before       report year
+Revenue                                        n/a              0.14                37
+Operating income                               n/a               -17               -27
+Impairment charges                             n/a                 0              0.83
+Depreciation and amortization                  n/a              0.11               1.2
+Interest expense                               n/a             0.022            0.0011
+Net income                                     n/a               -17               -28
+Cash flow from operations                      n/a               -17               -43
+Capital spending                               n/a               7.8                 8
+Cash                                           n/a                24                46
+Receivables                                    n/a              0.13                11
+Inventory                                      n/a               2.3                23
+Current assets                                 n/a                33                79
+Total assets                                   n/a                33                93
+Accounts payable                               n/a               1.7               9.4
+Debt due within a year                         n/a               n/a               n/a
+Current liabilities                            n/a               3.7                22
+Long-term debt                                 n/a                13               n/a
+Total liabilities                              n/a                65                23
+Retained earnings                              n/a               -32               -49
+Shareholders' equity                           -11               -20                99
+
+### K829: AtriCure, Inc. (Instruments and other manufacturing), fiscal year ending in 2022-12
+                                  two years before       year before       report year
+Revenue                                         32                49                47
+Operating income                                -8               7.3              -7.5
+Impairment charges                             n/a               n/a               n/a
+Depreciation and amortization                  1.8               1.2               1.4
+Interest expense                               0.9               0.8              0.71
+Net income                                    -7.7               9.6              -7.8
+Cash flow from operations                     -2.8              -2.6              -3.2
+Capital spending                              0.98               1.4                 3
+Cash                                           7.1               7.5               9.8
+Receivables                                    4.5                 6               6.6
+Inventory                                      6.6               8.6               9.7
+Current assets                                  46                39                37
+Total assets                                   100               110               130
+Accounts payable                                 2               3.6               3.1
+Debt due within a year                        0.98               n/a               n/a
+Current liabilities                            7.4                10               9.2
+Long-term debt                                 9.7               8.9               8.6
+Total liabilities                               49                22                25
+Retained earnings                              -59               -58               -51
+Shareholders' equity                            81                54                82
+
+### K611: Airspan Networks Holdings Inc. (Electronics), fiscal year ending in 2022-12
+                                  two years before       year before       report year
+Revenue                                        140               110               120
+Operating income                               -13               -62               -74
+Impairment charges                             n/a                 0                 0
+Depreciation and amortization                  4.1               4.1               4.2
+Interest expense                               n/a               n/a               n/a
+Net income                                     -21               -52               -79
+Cash flow from operations                      -16               -54               -31
+Capital spending                               1.9               3.9               2.3
+Cash                                            16                46               5.5
+Receivables                                     54                51                35
+Inventory                                       10                16                17
+Current assets                                  81               110                73
+Total assets                                   120               140               110
+Accounts payable                                34                21                24
+Debt due within a year                        0.26              0.25               0.2
+Current liabilities                             59                63               180
+Long-term debt                                 1.6              0.33               n/a
+Total liabilities                              130               180               140
+Retained earnings                             -670              -460              -630
+Shareholders' equity                           -13               -14               -59
+
+### K364: LifeStance Health Group, Inc. (Health, education and professional services), fiscal year ending in 2022-12
+                                  two years before       year before       report year
+Revenue                                        n/a                31                43
+Operating income                               n/a               -15               -12
+Impairment charges                             n/a                 0                 0
+Depreciation and amortization                  n/a              0.72               1.3
+Interest expense                               n/a               1.6              0.97
+Net income                                     n/a               -12              -9.3
+Cash flow from operations                      n/a              0.36               2.6
+Capital spending                               n/a               5.2               4.1
+Cash                                          0.84               6.7               5.5
+Receivables                                    1.8               3.1               4.9
+Inventory                                      n/a               n/a               n/a
+Current assets                                 4.2                12                12
+Total assets                                    86                78                97
+Accounts payable                              0.33              0.69               0.5
+Debt due within a year                        0.16             0.066              0.13
+Current liabilities                            4.1               5.3               6.8
+Long-term debt                                  16                 6                13
+Total liabilities                               30                20                36
+Retained earnings                            -0.55               -18               -27
+Shareholders' equity                            44                73                80
+
+### K819: STEIN MART INC (Retail and restaurants), fiscal year ending in 2020-02
+                                  two years before       year before       report year
+Revenue                                        180               190               170
+Operating income                              -4.6              0.71            -0.084
+Impairment charges                            0.58              0.63             0.088
+Depreciation and amortization                  4.8               3.6               3.2
+Interest expense                               n/a               n/a               n/a
+Net income                                      -4             -0.64              -1.7
+Cash flow from operations                      7.6              0.92               1.8
+Capital spending                               2.7               1.4              0.81
+Cash                                           1.3               1.1               1.3
+Receivables                                    n/a               n/a               n/a
+Inventory                                       33                34                33
+Current assets                                  31                36                34
+Total assets                                    66                74               110
+Accounts payable                                18               9.6                12
+Debt due within a year                         1.5               1.6               n/a
+Current liabilities                             26                18                37
+Long-term debt                                  15                21                17
+Total liabilities                               55                64                91
+Retained earnings                             -1.1              -1.4                -5
+Shareholders' equity                           6.9               5.4               4.8
+
+### K707: CARMIKE CINEMAS INC (Business, leisure and personal services), fiscal year ending in 2011-12
+                                  two years before       year before       report year
+Revenue                                        130               110               100
+Operating income                                 6               6.4                 6
+Impairment charges                             3.9               1.9              0.95
+Depreciation and amortization                  8.6               7.8               6.9
+Interest expense                               7.9               8.7               8.1
+Net income                                    -3.7              -2.1                -2
+Cash flow from operations                       13               6.9                16
+Capital spending                               4.3               4.5               4.2
+Cash                                           5.5                 3               3.7
+Receivables                                    n/a               1.3               1.2
+Inventory                                      n/a              0.73              0.69
+Current assets                                 n/a                14               9.2
+Total assets                                   n/a               120               120
+Accounts payable                               n/a               4.7               8.2
+Debt due within a year                         n/a               n/a               n/a
+Current liabilities                            n/a                11                16
+Long-term debt                                 n/a                52                44
+Total liabilities                              n/a               130                92
+Retained earnings                              n/a               -78               -67
+Shareholders' equity                           2.1             0.029              -1.2
+
+### K786: PUBLIC SERVICE CO OF COLORADO (Utilities and waste services), fiscal year ending in 2016-12
+                                  two years before       year before       report year
+Revenue                                         30                29                29
+Operating income                               6.6                 5               6.1
+Impairment charges                             n/a               n/a               n/a
+Depreciation and amortization                  2.5                 3               2.9
+Interest expense                               1.2               1.2               1.3
+Net income                                     2.4               2.4               3.3
+Cash flow from operations                      5.1               8.9               7.1
+Capital spending                               7.1               6.4               7.8
+Cash                                         0.047             0.026             0.042
+Receivables                                    2.3                 2               1.7
+Inventory                                      1.6               1.5               1.4
+Current assets                                 8.1               7.8               5.8
+Total assets                                   120                88               110
+Accounts payable                               2.3               1.9                 3
+Debt due within a year                           2              0.17              0.95
+Current liabilities                             11               5.6                 9
+Long-term debt                                  40                32                32
+Total liabilities                               69                60                61
+Retained earnings                              7.7               9.1                10
+Shareholders' equity                            30                35                41
+
+### K699: Ascent Capital Group, Inc. (Business, leisure and personal services), fiscal year ending in 2018-12
+                                  two years before       year before       report year
+Revenue                                         62                39                36
+Operating income                               3.6               4.4               -52
+Impairment charges                               0                 0                45
+Depreciation and amortization                   19                20              0.81
+Interest expense                               8.6                10                17
+Net income                                    -6.6              -6.8               -67
+Cash flow from operations                       14               7.9               6.9
+Capital spending                              0.55               1.2                 1
+Cash                                          0.96              0.98               9.2
+Receivables                                      1              0.96               1.1
+Inventory                                      0.2              0.28              0.41
+Current assets                                 8.2               9.7                11
+Total assets                                   130               200                81
+Accounts payable                              0.68              0.63              0.95
+Debt due within a year                        0.78              0.73               110
+Current liabilities                              6               6.6               120
+Long-term debt                                 120               120                 0
+Total liabilities                              120               140               180
+Retained earnings                              -74               -91              -140
+Shareholders' equity                            15                15               -42
+
+### K413: BALL Corp (Metals and metal products), fiscal year ending in 2018-12
+                                  two years before       year before       report year
+Revenue                                         62                61                75
+Operating income                               2.6               4.1               5.4
+Impairment charges                               0               n/a               n/a
+Depreciation and amortization                  2.1               4.9               3.3
+Interest expense                               1.2               1.9               1.3
+Net income                                     1.4               2.6               2.7
+Cash flow from operations                      1.4                 9               7.5
+Capital spending                               3.9               3.8                 4
+Cash                                           3.9               2.8               4.1
+Receivables                                    6.5               8.8               7.3
+Inventory                                       11                 9               8.6
+Current assets                                  22                24                26
+Total assets                                   100               130                82
+Accounts payable                                15                15                18
+Debt due within a year                         1.1               2.5               1.1
+Current liabilities                             18                30                22
+Long-term debt                                  51                42                34
+Total liabilities                               83                90                75
+Retained earnings                               25                32                27
+Shareholders' equity                            23                23                22
+
+### K994: Pangaea Logistics Solutions Ltd. (Transport), fiscal year ending in 2015-12
+                                  two years before       year before       report year
+Revenue                                        100               110               110
+Operating income                               6.1             -0.76               5.1
+Impairment charges                               0               2.7               1.9
+Depreciation and amortization                  2.5               3.5               4.1
+Interest expense                               1.5               1.4               1.6
+Net income                                     3.8              -3.3                 3
+Cash flow from operations                      6.4               4.7               5.6
+Capital spending                               n/a               n/a               n/a
+Cash                                           6.4               9.6                 9
+Receivables                                     12               8.8               5.6
+Inventory                                      5.7               3.8               1.9
+Current assets                                  24                17                14
+Total assets                                    85                81                96
+Accounts payable                                11               9.6                 4
+Debt due within a year                         n/a               n/a               n/a
+Current liabilities                             28                46                17
+Long-term debt                                 n/a                32                40
+Total liabilities                               80                57                56
+Retained earnings                             -1.6               -11              -6.1
+Shareholders' equity                             4                26                38

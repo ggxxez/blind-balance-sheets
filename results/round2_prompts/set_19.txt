@@ -1,0 +1,241 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+The companies are anonymous. Figures are shares of report-year total assets (100). Each
+figure carries its own random error of about 15% and is rounded to two digits, so totals will not add up exactly. "n/a"
+means the figure is missing from the data, not that it is zero.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most),
+and name_guess (your best guess at the company's real name, or "unknown").
+
+### K455 (Printing and publishing)
+                                  two years before       year before       report year
+Revenue                                        140               100               150
+Operating income                              -6.4              -4.2             -0.69
+Impairment charges                               0                 0              0.31
+Depreciation and amortization                  5.1               5.1               5.6
+Interest expense                              0.51              0.63               1.4
+Net income                                     -32              -6.8              -1.4
+Cash flow from operations                      2.3               3.2               1.2
+Capital spending                               3.5               1.4               2.9
+Cash                                          0.33              0.15              0.33
+Receivables                                     28                15                30
+Inventory                                      9.9               9.5                15
+Current assets                                  37                31                51
+Total assets                                    66                46               120
+Accounts payable                               5.9               7.3                12
+Debt due within a year                        0.53              0.48               1.5
+Current liabilities                             17                13                29
+Long-term debt                                  13                11                58
+Total liabilities                               98                99               140
+Retained earnings                               12               -29               -24
+Shareholders' equity                           -27               -28               -24
+
+### K941 (Business, leisure and personal services)
+                                  two years before       year before       report year
+Revenue                                         18                32                52
+Operating income                              0.41                 2                -1
+Impairment charges                               0                 0              0.31
+Depreciation and amortization                  1.1               1.3               2.2
+Interest expense                               1.9               1.7               6.4
+Net income                                    -1.6             -0.85                -3
+Cash flow from operations                      6.9                 6               5.2
+Capital spending                              0.92               1.1               1.1
+Cash                                           1.1               1.3               2.1
+Receivables                                    n/a               n/a               n/a
+Inventory                                      n/a               n/a               n/a
+Current assets                                 4.6               3.2               5.4
+Total assets                                    60                58                84
+Accounts payable                              0.34              0.44               0.6
+Debt due within a year                         2.1               2.2               1.4
+Current liabilities                             12                24                19
+Long-term debt                                  37                33                62
+Total liabilities                               65                58               130
+Retained earnings                              -20               -28               -24
+Shareholders' equity                           4.5               5.5               4.2
+
+### K222 (Business, leisure and personal services)
+                                  two years before       year before       report year
+Revenue                                         38                58                54
+Operating income                              -2.8                -2              -3.7
+Impairment charges                               0                 0                 0
+Depreciation and amortization                  3.8               3.6               4.4
+Interest expense                               n/a              0.27                 2
+Net income                                    -2.6              -2.5              -4.4
+Cash flow from operations                      2.6               7.9               3.8
+Capital spending                              0.95               1.2                 1
+Cash                                            14                40                33
+Receivables                                     11                12                18
+Inventory                                      n/a               n/a               n/a
+Current assets                                  31                81                57
+Total assets                                    66               110               110
+Accounts payable                               0.7              0.91               2.1
+Debt due within a year                         n/a               n/a               n/a
+Current liabilities                            7.1                11                16
+Long-term debt                                 n/a                24                28
+Total liabilities                              7.6                39                31
+Retained earnings                              -30               -30               -48
+Shareholders' equity                            40                61                57
+
+### K931 (Communications and broadcasting)
+                                  two years before       year before       report year
+Revenue                                         49                45                49
+Operating income                               7.4               8.4               9.2
+Impairment charges                             0.2              0.18             0.069
+Depreciation and amortization                    5               4.7               4.6
+Interest expense                                12                13                13
+Net income                                    -6.1              -6.3              -2.2
+Cash flow from operations                      1.7             -0.58              -0.1
+Capital spending                               2.9               2.3               2.4
+Cash                                           3.6               5.6               6.2
+Receivables                                     12                11                10
+Inventory                                     0.16              0.21              0.17
+Current assets                                  20                22                25
+Total assets                                   110               120               110
+Accounts payable                               1.1               1.1               1.1
+Debt due within a year                       0.022               1.3               2.2
+Current liabilities                             13                18                13
+Long-term debt                                 140               110               190
+Total liabilities                              170               210               210
+Retained earnings                             -100               -78               -95
+Shareholders' equity                           -79               -85               -80
+
+### K643 (Transport)
+                                  two years before       year before       report year
+Revenue                                         11                14                19
+Operating income                               -14              -1.9             0.027
+Impairment charges                             4.5               1.5               3.7
+Depreciation and amortization                  5.9               3.2               3.8
+Interest expense                               1.9               1.4                 2
+Net income                                    -9.4              -3.6              -2.4
+Cash flow from operations                     -3.7               1.6               3.9
+Capital spending                             0.026             0.017              0.11
+Cash                                           7.5               9.9                13
+Receivables                                   0.73              0.64               1.4
+Inventory                                     0.55              0.68               2.2
+Current assets                                  12                12                17
+Total assets                                    90                85                85
+Accounts payable                              0.35              0.62               1.1
+Debt due within a year                        0.31               1.7                 5
+Current liabilities                            2.2               3.6               5.8
+Long-term debt                                  36                35                23
+Total liabilities                               33                32                31
+Retained earnings                              -35               -33               -46
+Shareholders' equity                            58                63                73
+
+### K505 (Communications and broadcasting)
+                                  two years before       year before       report year
+Revenue                                        140               130               150
+Operating income                               8.5                17                18
+Impairment charges                             n/a               n/a               n/a
+Depreciation and amortization                   11               8.7               5.9
+Interest expense                                10               9.6               2.9
+Net income                                    -6.7               -13                76
+Cash flow from operations                      7.6                34                34
+Capital spending                               4.9                 3               2.2
+Cash                                           6.4                14               9.9
+Receivables                                    n/a               2.9                 3
+Inventory                                      n/a               1.3               1.4
+Current assets                                 n/a                23                20
+Total assets                                   n/a                44               100
+Accounts payable                               n/a               6.8                10
+Debt due within a year                         n/a               4.2               5.7
+Current liabilities                            n/a                34                26
+Long-term debt                                 n/a                24               6.1
+Total liabilities                              n/a                80                46
+Retained earnings                              n/a              -190              -140
+Shareholders' equity                           -18               -28                59
+
+### K434 (Oil and gas extraction and services)
+                                  two years before       year before       report year
+Revenue                                         31                28                51
+Operating income                               4.6              -7.7               6.9
+Impairment charges                               0                 8               2.7
+Depreciation and amortization                  7.8               7.6                15
+Interest expense                               2.1               2.8               1.9
+Net income                                     4.4              -8.2                16
+Cash flow from operations                      8.7                26                20
+Capital spending                                43                29                47
+Cash                                             0               0.7                 3
+Receivables                                    6.8                11                14
+Inventory                                      n/a               n/a               n/a
+Current assets                                 7.9               8.9                16
+Total assets                                    98               110                91
+Accounts payable                                11               n/a               n/a
+Debt due within a year                       0.067              0.25              0.94
+Current liabilities                             16                23                30
+Long-term debt                                  45                72                18
+Total liabilities                               73                80                53
+Retained earnings                              -97               -91               -60
+Shareholders' equity                            31                21                34
+
+### K251 (Retail and restaurants)
+                                  two years before       year before       report year
+Revenue                                        130               110               150
+Operating income                              -5.1              -2.6              -1.1
+Impairment charges                            0.75               1.3              0.23
+Depreciation and amortization                  9.4               7.8               5.6
+Interest expense                               n/a               n/a               n/a
+Net income                                    -4.5              -3.3              -1.8
+Cash flow from operations                       11               4.8               4.1
+Capital spending                               6.4               4.3               3.5
+Cash                                           1.5               2.1               1.2
+Receivables                                    n/a               n/a               n/a
+Inventory                                       24                34                27
+Current assets                                  37                40                29
+Total assets                                    59                56               100
+Accounts payable                               6.8               8.7               6.4
+Debt due within a year                        0.32               n/a               n/a
+Current liabilities                             26                27                30
+Long-term debt                                 2.2               4.4               4.4
+Total liabilities                               46                50                89
+Retained earnings                              -27               -47               -42
+Shareholders' equity                            19                15                15
+
+### K253 (Transport)
+                                  two years before       year before       report year
+Revenue                                         93                75                57
+Operating income                               2.3               -11               -44
+Impairment charges                               0               8.3                38
+Depreciation and amortization                  5.6               8.3               6.7
+Interest expense                               2.4               3.7               3.4
+Net income                                     6.4               -22               -48
+Cash flow from operations                      5.5               6.1               1.9
+Capital spending                               8.2                20               3.7
+Cash                                           5.1               7.3               2.1
+Receivables                                    9.7               8.3               8.5
+Inventory                                      n/a               n/a               n/a
+Current assets                                  26                22                34
+Total assets                                   170               180                95
+Accounts payable                                13                11                17
+Debt due within a year                         5.1               8.4                40
+Current liabilities                             21                20                72
+Long-term debt                                  40                71               n/a
+Total liabilities                              110                87                80
+Retained earnings                               58                47              -7.3
+Shareholders' equity                           110                77                27
+
+### K976 (Health, education and professional services)
+                                  two years before       year before       report year
+Revenue                                         52                62                70
+Operating income                              -4.8              0.88                -7
+Impairment charges                               0                 0                 0
+Depreciation and amortization                  3.4               4.4               5.8
+Interest expense                               1.7               3.5               8.3
+Net income                                    -5.5              -2.5               -12
+Cash flow from operations                    0.032               4.8              -6.9
+Capital spending                               6.1               6.5               3.2
+Cash                                          0.78               2.8               1.1
+Receivables                                     18                12                13
+Inventory                                      n/a               n/a               n/a
+Current assets                                  18                19                15
+Total assets                                    74                78               110
+Accounts payable                                 2              0.93                 3
+Debt due within a year                         2.3              0.86                73
+Current liabilities                            9.7                13                77
+Long-term debt                                  36                45                 2
+Total liabilities                               64                76                81
+Retained earnings                              4.5              -7.8               -16
+Shareholders' equity                            20                24               8.2

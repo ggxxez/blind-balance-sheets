@@ -1,0 +1,245 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most). "n/a" means missing from the data, not zero.
+
+### K703: HARVARD BIOSCIENCE INC (Instruments and other manufacturing), annual report filed 2023-03-09
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                    102.1           118.9           113.3
+Operating income                             0.2             2.1            -6.9
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization                1.9             1.8             1.5
+Interest expense                             n/a             n/a             n/a
+Net income                                  -7.8            -0.3            -9.5
+Cash flow from operations                    9.3             1.3             1.2
+Capital spending                             1.2             1.2             1.6
+Cash                                         8.3             7.8             4.5
+Receivables                                 17.8            21.8            16.7
+Inventory                                   22.3            27.6            26.4
+Current assets                              51.7            61.6            51.1
+Total assets                               156.3           162.3           145.4
+Accounts payable                             6.0             4.9             6.4
+Debt due within a year                       2.0             3.5             4.1
+Current liabilities                         21.1            25.3            23.2
+Long-term debt                              46.3            45.1            43.0
+Total liabilities                           79.6            78.9            73.1
+Retained earnings                         -132.4          -132.7          -142.2
+Shareholders' equity                        76.7            83.4            72.2
+
+### K720: NL INDUSTRIES INC (Chemicals and pharmaceuticals), annual report filed 2017-03-10
+US dollars, millions. Year ending:
+                                      2014-12-31      2015-12-31      2016-12-31
+Revenue                                    103.8           109.0           108.9
+Operating income                             2.8             0.3            -1.0
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization                3.6             3.6             3.8
+Interest expense                             n/a             n/a             0.0
+Net income                                  28.5           -23.9            15.3
+Cash flow from operations                   23.6            28.1            27.7
+Capital spending                             2.9             4.3             3.2
+Cash                                        72.6            96.5            93.2
+Receivables                                  n/a             n/a             n/a
+Inventory                                   16.9            15.1            15.0
+Current assets                             103.5           124.8           123.5
+Total assets                               496.2           349.3           385.0
+Accounts payable                             6.1             4.6             5.0
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         24.6            24.0            30.7
+Long-term debt                               n/a             n/a             n/a
+Total liabilities                          244.7           184.1           190.7
+Retained earnings                          112.6            88.7           104.0
+Shareholders' equity                       251.4           165.3           194.3
+
+### K958: Talkspace, Inc. (Health, education and professional services), annual report filed 2023-03-10
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                     76.2           113.7           119.6
+Operating income                           -22.0           -93.9           -83.2
+Impairment charges                           0.0             0.0             6.1
+Depreciation and amortization                0.4             2.0             1.4
+Interest expense                             n/a             n/a             n/a
+Net income                                 -22.4           -62.7           -79.7
+Cash flow from operations                  -15.2           -65.7           -61.1
+Capital spending                             0.1             0.7             0.3
+Cash                                        13.2           198.3           138.5
+Receivables                                  5.9             5.5             9.6
+Inventory                                    n/a             n/a             n/a
+Current assets                              20.7           213.3           152.6
+Total assets                                32.9           223.6           156.3
+Accounts payable                             7.9             7.4             6.5
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         20.5            27.2            27.3
+Long-term debt                               n/a             n/a             0.3
+Total liabilities                          131.8            31.3            28.7
+Retained earnings                         -108.8          -171.5          -251.2
+Shareholders' equity                       -98.9           192.3           127.5
+
+### K576: FARO TECHNOLOGIES INC (Instruments and other manufacturing), annual report filed 2022-02-16
+US dollars, millions. Year ending:
+                                      2019-12-31      2020-12-31      2021-12-31
+Revenue                                    381.8           303.8           337.8
+Operating income                           -58.6           -30.7            -8.4
+Impairment charges                          35.2             0.0             0.0
+Depreciation and amortization               18.5            14.2            13.4
+Interest expense                             0.8             0.0             0.1
+Net income                                 -62.1             0.6           -40.0
+Cash flow from operations                   32.5            21.4           -13.5
+Capital spending                             6.7             4.8             7.0
+Cash                                       133.6           185.6           122.0
+Receivables                                 76.2            64.6            78.5
+Inventory                                   58.6            47.4            53.1
+Current assets                             322.2           323.9           273.4
+Total assets                               486.8           525.6           479.7
+Accounts payable                            13.7            14.1            14.2
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                        106.0           107.9            98.9
+Long-term debt                               n/a             n/a             n/a
+Total liabilities                          154.8           165.3           153.3
+Retained earnings                          112.9           113.5            73.5
+Shareholders' equity                       332.0           360.3           326.5
+
+### K171: Sequential Brands Group, Inc. (Textiles and clothing), annual report filed 2021-04-15
+US dollars, millions. Year ending:
+                                      2018-12-31      2019-12-31      2020-12-31
+Revenue                                    127.3           101.6            89.8
+Operating income                            42.1             6.8           -45.1
+Impairment charges                          17.9            33.1            85.6
+Depreciation and amortization                2.7             4.9            21.6
+Interest expense                            50.9            48.2            42.6
+Net income                                 -10.5          -159.4           -89.4
+Cash flow from operations                   32.9             3.4             4.3
+Capital spending                             4.2             0.1             0.1
+Cash                                        14.1             6.3            15.5
+Receivables                                 49.6            39.5            43.0
+Inventory                                    n/a             n/a             n/a
+Current assets                              93.6            58.8            66.3
+Total assets                             1,078.7           723.2           565.9
+Accounts payable                            11.6            15.7            18.8
+Debt due within a year                      28.3            12.8            17.8
+Current liabilities                         63.5            40.4            42.2
+Long-term debt                             582.5           433.2           434.5
+Total liabilities                          734.0           550.2           493.3
+Retained earnings                         -234.7          -394.1          -483.5
+Shareholders' equity                       344.6           173.0            72.6
+
+### K929: SmileDirectClub, Inc. (Instruments and other manufacturing), annual report filed 2023-02-28
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                    656.8           637.6           470.7
+Operating income                          -217.5          -259.3          -262.1
+Impairment charges                          25.5             1.5             1.3
+Depreciation and amortization               56.4            70.1            74.4
+Interest expense                             n/a             n/a             n/a
+Net income                                 -78.4          -102.4           -86.4
+Cash flow from operations                  -83.6          -141.5          -158.2
+Capital spending                            97.1           106.6            52.0
+Cash                                       316.7           224.9           118.4
+Receivables                                222.0           184.6           143.1
+Inventory                                   29.2            40.8            44.4
+Current assets                             580.8           467.7           297.4
+Total assets                               884.8           794.6           597.1
+Accounts payable                            36.8            19.9            30.5
+Debt due within a year                      15.7            11.0             0.0
+Current liabilities                        186.5           178.2           116.8
+Long-term debt                             392.9           730.0           849.4
+Total liabilities                          650.7           928.9           982.3
+Retained earnings                         -192.9          -295.3          -381.7
+Shareholders' equity                       234.1          -134.4          -385.2
+
+### K935: HANGER, INC. (Health, education and professional services), annual report filed 2019-03-14
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                  1,042.1         1,040.8         1,048.8
+Operating income                           -71.3           -18.9            59.6
+Impairment charges                          86.2            54.7             0.2
+Depreciation and amortization               44.9            39.3            36.5
+Interest expense                             0.1             0.1             0.1
+Net income                                -106.5          -104.7            -0.9
+Cash flow from operations                   69.1            30.1            78.5
+Capital spending                            21.1            16.4            19.0
+Cash                                         7.2             1.5            95.1
+Receivables                                144.6           146.3           144.0
+Inventory                                   68.2            69.1            67.7
+Current assets                             252.3           251.0           325.9
+Total assets                               755.1           640.4           703.0
+Accounts payable                            50.5            48.3            55.8
+Debt due within a year                      30.9             4.3             8.6
+Current liabilities                        197.3           172.3           171.3
+Long-term debt                             441.7           445.9           502.1
+Total liabilities                          689.7           669.2           724.9
+Retained earnings                         -255.0          -359.8          -361.0
+Shareholders' equity                        65.4           -28.8           -21.9
+
+### K971: SELECTA BIOSCIENCES INC (Chemicals and pharmaceuticals), annual report filed 2022-03-10
+US dollars, millions. Year ending:
+                                      2019-12-31      2020-12-31      2021-12-31
+Revenue                                      6.7            16.6            85.1
+Operating income                           -52.5           -56.8            -4.6
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization                0.7             0.6             0.6
+Interest expense                             1.5             1.6             2.8
+Net income                                 -55.4           -68.9           -25.7
+Cash flow from operations                  -51.4            34.9           -60.4
+Capital spending                             0.0             0.8             1.1
+Cash                                        89.9           138.7           114.1
+Receivables                                  5.0             7.2             9.9
+Inventory                                    n/a             n/a             n/a
+Current assets                              96.7           151.3           144.4
+Total assets                                99.6           165.4           159.9
+Accounts payable                             0.5             0.4             0.2
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         34.9            81.5            72.3
+Long-term debt                               n/a             n/a             n/a
+Total liabilities                           91.2           183.4           137.4
+Retained earnings                         -335.8          -404.6          -430.3
+Shareholders' equity                         8.4           -18.0            22.5
+
+### K800: MCDERMOTT INTERNATIONAL INC (Metals and metal products), annual report filed 2019-02-25
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                  2,636.0         2,985.0         6,705.0
+Operating income                           138.0           307.0        -2,256.0
+Impairment charges                          32.0             n/a         2,168.0
+Depreciation and amortization              103.0           101.0           279.0
+Interest expense                             n/a             n/a             n/a
+Net income                                  34.0           179.0        -2,687.0
+Cash flow from operations                  178.0           136.0           -71.0
+Capital spending                           228.0           119.0            86.0
+Cash                                       595.9           390.0           520.0
+Receivables                                334.4           328.0           932.0
+Inventory                                    n/a             n/a           101.0
+Current assets                           1,332.4         1,435.0         3,033.0
+Total assets                             3,222.2         3,223.0         9,440.0
+Accounts payable                           173.2           279.0           595.0
+Debt due within a year                      48.1            24.0            31.0
+Current liabilities                        709.3           707.0         4,217.0
+Long-term debt                             704.4           512.0         3,393.0
+Total liabilities                        1,627.2         1,434.0         8,617.0
+Retained earnings                         -226.8           -48.0        -2,719.0
+Shareholders' equity                     1,595.0         1,789.0           823.0
+
+### K478: IRONWOOD PHARMACEUTICALS INC (Chemicals and pharmaceuticals), annual report filed 2018-02-22
+US dollars, millions. Year ending:
+                                      2015-12-31      2016-12-31      2017-12-31
+Revenue                                    149.6           274.0           298.3
+Operating income                          -102.1           -51.9           -77.4
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization               11.6            10.3             8.4
+Interest expense                            31.1            39.2            36.4
+Net income                                -142.7           -81.7          -116.9
+Cash flow from operations                 -106.9           -25.4           -99.6
+Capital spending                             4.0             4.2             4.2
+Cash                                       261.3            54.0           125.7
+Receivables                                  2.9             0.9             3.2
+Inventory                                    n/a             1.1             0.7
+Current assets                             500.2           380.2           311.6
+Total assets                               619.1           709.8           605.7
+Accounts payable                             8.6            17.7            16.0
+Debt due within a year                      25.0             n/a             n/a
+Current liabilities                         76.5            91.1            66.0
+Long-term debt                             220.6           132.2             n/a
+Total liabilities                          524.0           643.1           595.8
+Retained earnings                       -1,110.1        -1,191.8        -1,308.8
+Shareholders' equity                        95.1            66.7             9.8

@@ -1,0 +1,245 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most). "n/a" means missing from the data, not zero.
+
+### K384: CAMBIUM LEARNING GROUP, INC. (Printing and publishing), annual report filed 2014-03-06
+US dollars, millions. Year ending:
+                                      2011-12-31      2012-12-31      2013-12-31
+Revenue                                    172.3           148.6           150.5
+Operating income                           -31.8          -116.0             4.0
+Impairment charges                          37.6            66.9             2.2
+Depreciation and amortization               35.0            30.9            22.4
+Interest expense                            19.2            19.1            19.0
+Net income                                 -49.4          -133.8           -14.3
+Cash flow from operations                   43.6            10.3            45.8
+Capital spending                            14.1            18.1            16.1
+Cash                                        63.2            51.9            68.0
+Receivables                                 13.5            17.8            15.8
+Inventory                                   21.6            16.6             9.2
+Current assets                             109.9           109.2           101.2
+Total assets                               369.7           230.5           216.2
+Accounts payable                             3.0             3.0             1.3
+Debt due within a year                       0.0             n/a             n/a
+Current liabilities                         64.0            78.4            81.1
+Long-term debt                             174.2           174.3           174.5
+Total liabilities                          279.6           276.5           279.4
+Retained earnings                         -184.7          -318.4          -332.7
+Shareholders' equity                        90.1           -46.0           -63.2
+
+### K332: Clear Channel Outdoor Holdings, Inc. (Business, leisure and personal services), annual report filed 2017-02-23
+US dollars, millions. Year ending:
+                                      2014-12-31      2015-12-31      2016-12-31
+Revenue                                  2,961.3         2,806.2         2,702.4
+Operating income                           282.4           261.0           637.5
+Impairment charges                           3.5            21.6             7.3
+Depreciation and amortization              406.2           376.0           344.1
+Interest expense                           353.3           355.7           374.9
+Net income                                  -9.6           -96.1           141.4
+Cash flow from operations                  348.4           298.9           310.3
+Capital spending                           231.2           218.3           229.8
+Cash                                       186.2           412.7           542.0
+Receivables                                697.8           697.6           593.1
+Inventory                                   21.9            23.5            21.2
+Current assets                           1,064.1         1,567.7         1,341.4
+Total assets                             6,296.6         6,306.8         5,718.8
+Accounts payable                            75.9           100.2            86.9
+Debt due within a year                       3.5             4.3             7.0
+Current liabilities                        717.8           920.6           641.7
+Long-term debt                           4,930.5         5,106.5         5,110.0
+Total liabilities                        6,437.6         6,876.5         6,651.6
+Retained earnings                       -4,172.6        -4,268.6        -4,127.2
+Shareholders' equity                      -140.9          -569.7          -932.8
+
+### K513: HORNBECK OFFSHORE SERVICES INC /LA (Transport), annual report filed 2019-02-28
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                    224.3           191.4           212.4
+Operating income                           -64.2           -88.7           -87.4
+Impairment charges                           n/a             n/a             n/a
+Depreciation and amortization               93.1            98.7            98.9
+Interest expense                            48.7            51.4            63.6
+Net income                                 -63.8            27.4          -119.1
+Cash flow from operations                   53.5           -14.7           -42.4
+Capital spending                            20.7             1.7             7.9
+Cash                                       217.0           186.8           224.9
+Receivables                                 36.5            44.7            54.9
+Inventory                                    n/a             n/a             n/a
+Current assets                             270.6           248.4           299.6
+Total assets                             2,878.3         2,768.9         2,764.6
+Accounts payable                            11.8            16.2            26.8
+Debt due within a year                       n/a             0.0            96.3
+Current liabilities                         45.1            48.9           161.2
+Long-term debt                           1,083.7         1,080.8         1,123.6
+Total liabilities                        1,475.3         1,331.0         1,456.7
+Retained earnings                          638.0           668.6           549.5
+Shareholders' equity                     1,403.0         1,437.9         1,307.9
+
+### K688: RR Donnelley & Sons Co (Printing and publishing), annual report filed 2019-02-27
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                  6,833.0         6,939.6         6,800.2
+Operating income                          -324.9           211.4           208.6
+Impairment charges                         558.3            22.4            13.9
+Depreciation and amortization              204.2           191.4           181.4
+Interest expense                           198.7           179.6           168.3
+Net income                                -495.9           -34.4           -11.0
+Cash flow from operations                  127.2           217.9           203.5
+Capital spending                           172.1           108.5           104.4
+Cash                                       317.5           273.4           370.6
+Receivables                              1,331.3         1,417.6         1,298.3
+Inventory                                  386.8           416.8           329.7
+Current assets                           2,501.0         2,216.9         2,099.7
+Total assets                             4,268.8         3,904.5         3,640.8
+Accounts payable                           985.3         1,094.7           987.3
+Debt due within a year                       8.2            10.8           216.2
+Current liabilities                      1,535.2         1,553.0         1,550.9
+Long-term debt                           2,379.2         2,098.9         1,875.3
+Total liabilities                        4,361.0         4,107.4         3,886.2
+Retained earnings                       -2,155.4        -2,225.7        -2,225.7
+Shareholders' equity                       -92.2          -202.9          -245.4
+
+### K783: SHIFT TECHNOLOGIES, INC. (Retail and restaurants), annual report filed 2023-03-31
+US dollars, millions. Year ending:
+                                      2020-12-31      2021-12-31      2022-12-31
+Revenue                                    195.7           636.9           670.8
+Operating income                           -76.3          -176.9          -237.5
+Impairment charges                           0.0             0.0            17.3
+Depreciation and amortization                4.5             6.3            11.8
+Interest expense                             n/a             n/a             n/a
+Net income                                 -59.1          -166.3          -172.0
+Cash flow from operations                  -85.9          -211.0          -110.4
+Capital spending                             1.0             7.5             4.7
+Cash                                       233.9           182.6            96.2
+Receivables                                  8.4            20.1             4.6
+Inventory                                   49.1           122.7            40.9
+Current assets                             296.9           332.8           178.4
+Total assets                               312.1           365.7           248.0
+Accounts payable                            10.7            15.2            12.1
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         46.8           142.4            95.4
+Long-term debt                               n/a           144.3           163.4
+Total liabilities                           74.9           290.5           307.8
+Retained earnings                         -274.4          -440.7          -612.8
+Shareholders' equity                       237.2            75.3           -59.8
+
+### K533: Lonestar Resources US Inc. (Oil and gas extraction and services), annual report filed 2020-04-13
+US dollars, millions. Year ending:
+                                      2017-12-31      2018-12-31      2019-12-31
+Revenue                                     94.1           201.2           195.2
+Operating income                           -35.4            50.5           -41.5
+Impairment charges                          33.4            12.2            48.4
+Depreciation and amortization               57.0            83.6            88.6
+Interest expense                            26.1            38.9            43.9
+Net income                                 -43.5            19.3          -103.0
+Cash flow from operations                   43.4            88.1            80.3
+Capital spending                            81.9           171.4           148.4
+Cash                                         2.5             5.4             3.1
+Receivables                                 12.3            15.1            16.0
+Inventory                                    n/a             n/a             n/a
+Current assets                              18.6            43.1            27.7
+Total assets                               591.8           744.1           720.8
+Accounts payable                             n/a             n/a             n/a
+Debt due within a year                       n/a             0.0           247.0
+Current liabilities                         64.0            60.0           330.8
+Long-term debt                             301.2           436.9           255.1
+Total liabilities                          388.1           521.6           599.9
+Retained earnings                         -113.8           -94.5          -197.5
+Shareholders' equity                       203.7           222.5           120.9
+
+### K146: Blue Apron Holdings, Inc. (Retail and restaurants), annual report filed 2019-02-25
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                    795.4           881.2           667.6
+Operating income                           -54.8          -188.8          -114.4
+Impairment charges                           0.0             9.5             0.0
+Depreciation and amortization                8.2            26.8            34.5
+Interest expense                             n/a             n/a             n/a
+Net income                                 -54.9          -210.1          -122.1
+Cash flow from operations                  -23.5          -152.4           -76.9
+Capital spending                            62.8           124.2            15.0
+Cash                                        81.5           228.5            95.6
+Receivables                                  0.5             1.9             0.5
+Inventory                                   42.9            41.9            33.6
+Current assets                             138.1           282.7           142.0
+Total assets                               273.4           517.7           354.9
+Accounts payable                            49.5            30.4            22.6
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                        114.7            90.7            67.5
+Long-term debt                              44.5           124.7            82.6
+Total liabilities                          406.8           293.9           235.6
+Retained earnings                         -138.6          -348.7          -471.2
+Shareholders' equity                      -133.4           223.8           119.3
+
+### K815: Resolute Energy Corp (Oil and gas extraction and services), annual report filed 2014-03-10
+US dollars, millions. Year ending:
+                                      2011-12-31      2012-12-31      2013-12-31
+Revenue                                    226.9           258.3           349.8
+Operating income                            57.4            40.2          -133.9
+Impairment charges                           n/a             n/a           188.0
+Depreciation and amortization                n/a             n/a             n/a
+Interest expense                             3.8            15.5             n/a
+Net income                                  30.5            18.0          -113.8
+Cash flow from operations                  101.1            76.8           133.3
+Capital spending                           169.2           212.2           261.8
+Cash                                         1.1             0.9             0.0
+Receivables                                 61.9            78.4            94.4
+Inventory                                    n/a             n/a             n/a
+Current assets                              81.8           100.3           105.2
+Total assets                               947.6         1,364.1         1,468.8
+Accounts payable                            87.4            24.3            32.6
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                        125.4           137.2           133.6
+Long-term debt                             170.0           563.9           736.7
+Total liabilities                          431.7           831.9           935.3
+Retained earnings                           -2.4            15.5           -98.3
+Shareholders' equity                       515.8           532.2           533.6
+
+### K698: Childrens Place, Inc. (Retail and restaurants), annual report filed 2020-03-19
+US dollars, millions. Year ending:
+                                      2018-02-01      2019-02-01      2020-02-01
+Revenue                                  1,870.3         1,938.1         1,870.7
+Operating income                           161.5           111.3            96.4
+Impairment charges                           5.2             6.1             6.0
+Depreciation and amortization               68.2            68.9            74.8
+Interest expense                             2.2             3.5             8.2
+Net income                                  84.7           101.0            73.3
+Cash flow from operations                  214.4           139.9           177.9
+Capital spending                            58.7            71.1            57.5
+Cash                                       244.5            69.1            68.5
+Receivables                                 26.1            35.1            32.8
+Inventory                                  324.4           303.5           327.2
+Current assets                             656.5           435.4           449.9
+Total assets                               940.2           727.0         1,181.4
+Accounts payable                           210.3           194.8           213.1
+Debt due within a year                      21.5            48.9           170.8
+Current liabilities                        360.5           331.4           595.0
+Long-term debt                               n/a             n/a             n/a
+Total liabilities                          466.5           412.6           946.2
+Retained earnings                          226.3           180.8           108.2
+Shareholders' equity                       473.7           314.4           235.2
+
+### K268: Quotient Technology Inc. (Business, leisure and personal services), annual report filed 2019-02-27
+US dollars, millions. Year ending:
+                                      2016-12-31      2017-12-31      2018-12-31
+Revenue                                    275.2           322.1           387.0
+Operating income                           -19.7           -15.1           -19.2
+Impairment charges                           0.0             0.0             0.0
+Depreciation and amortization               22.8            17.8            25.0
+Interest expense                             n/a             1.6            13.4
+Net income                                 -19.5           -15.1           -28.3
+Cash flow from operations                   21.8            48.5            22.0
+Capital spending                             6.3             6.5             6.1
+Cash                                       106.2           334.6           302.0
+Receivables                                 71.9            81.2           112.1
+Inventory                                    n/a             n/a             n/a
+Current assets                             253.6           484.5           444.9
+Total assets                               362.8           629.1           662.4
+Accounts payable                             5.0             6.1            17.1
+Debt due within a year                       n/a             n/a             n/a
+Current liabilities                         45.9            80.3            92.1
+Long-term debt                               n/a           145.8           155.7
+Total liabilities                           51.0           231.0           282.3
+Retained earnings                         -238.4          -287.3          -322.1
+Shareholders' equity                       311.7           398.0           380.1

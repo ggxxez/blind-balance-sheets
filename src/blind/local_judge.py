@@ -1,6 +1,7 @@
 """Second judge: an open model run locally through Ollama, repeatable by anyone."""
 
 import json
+import sys
 import urllib.request
 
 from . import sec
@@ -32,6 +33,23 @@ def ask(prompt: str, blind: bool) -> list[dict]:
         return json.loads(json.loads(response.read())["message"]["content"])["answers"]
 
 
+def round_two() -> None:
+    parts = sec.ROOT / "sealed" / "local_parts"
+    answers: list[dict] = []
+    for path in sorted((sec.ROOT / "results" / "round2_prompts").glob("set_*.txt")):
+        part = parts / f"{path.stem}.json"
+        if not part.exists():
+            prompt = path.read_text(encoding="utf-8")
+            batch = ask(prompt, "name_guess" in prompt)
+            if len(batch) != 10 or any(f"### {r['id']}" not in prompt for r in batch):
+                sys.exit(f"{path.stem}: incomplete answer, run again")
+            part.write_text(json.dumps(batch), encoding="utf-8")
+            print(path.stem, len(batch), flush=True)
+        answers += json.loads(part.read_text(encoding="utf-8"))
+    target = sec.ROOT / "results" / "round2_judgments_gpt-oss-20b.json"
+    target.write_text(json.dumps(answers, indent=1), encoding="utf-8")
+
+
 def main() -> None:
     """One small file per prompt, so that an interrupted run continues where it stopped."""
     parts = sec.ROOT / "sealed" / "local_parts"
@@ -52,4 +70,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    round_two() if sys.argv[1:] == ["2"] else main()

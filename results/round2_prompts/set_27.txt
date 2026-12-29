@@ -1,0 +1,240 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+ Figures are shares of report-year total assets (100). Each
+figure carries its own random error of about 15% and is rounded to two digits, so totals will not add up exactly. "n/a"
+means the figure is missing from the data, not that it is zero.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most).
+
+### K566: Quotient Technology Inc. (Business, leisure and personal services), fiscal year ending in 2018-12
+                                  two years before       year before       report year
+Revenue                                         38                58                54
+Operating income                              -2.8                -2              -3.7
+Impairment charges                               0                 0                 0
+Depreciation and amortization                  3.8               3.6               4.4
+Interest expense                               n/a              0.27                 2
+Net income                                    -2.6              -2.5              -4.4
+Cash flow from operations                      2.6               7.9               3.8
+Capital spending                              0.95               1.2                 1
+Cash                                            14                40                33
+Receivables                                     11                12                18
+Inventory                                      n/a               n/a               n/a
+Current assets                                  31                81                57
+Total assets                                    66               110               110
+Accounts payable                               0.7              0.91               2.1
+Debt due within a year                         n/a               n/a               n/a
+Current liabilities                            7.1                11                16
+Long-term debt                                 n/a                24                28
+Total liabilities                              7.6                39                31
+Retained earnings                              -30               -30               -48
+Shareholders' equity                            40                61                57
+
+### K769: Cogint, Inc. (Business, leisure and personal services), fiscal year ending in 2017-12
+                                  two years before       year before       report year
+Revenue                                        4.9                60                72
+Operating income                               -15               -11               -15
+Impairment charges                               0                 0                 0
+Depreciation and amortization                 0.25                 5                 5
+Interest expense                              0.15               2.8               2.4
+Net income                                     -27              -8.2               -15
+Cash flow from operations                     -3.8              0.85              0.79
+Capital spending                              0.18              0.25              0.43
+Cash                                           4.4               3.4                 5
+Receivables                                      6                10                13
+Inventory                                      n/a               n/a               n/a
+Current assets                                  12                16                16
+Total assets                                    81               100               100
+Accounts payable                               n/a               n/a               n/a
+Debt due within a year                        0.48               1.3              0.68
+Current liabilities                            5.8                10                10
+Long-term debt                                  17                12                24
+Total liabilities                               24                24                28
+Retained earnings                              -26               -37               -36
+Shareholders' equity                            63                64                65
+
+### K616: VONAGE HOLDINGS CORP (Communications and broadcasting), fiscal year ending in 2011-12
+                                  two years before       year before       report year
+Revenue                                        140               130               150
+Operating income                               8.5                17                18
+Impairment charges                             n/a               n/a               n/a
+Depreciation and amortization                   11               8.7               5.9
+Interest expense                                10               9.6               2.9
+Net income                                    -6.7               -13                76
+Cash flow from operations                      7.6                34                34
+Capital spending                               4.9                 3               2.2
+Cash                                           6.4                14               9.9
+Receivables                                    n/a               2.9                 3
+Inventory                                      n/a               1.3               1.4
+Current assets                                 n/a                23                20
+Total assets                                   n/a                44               100
+Accounts payable                               n/a               6.8                10
+Debt due within a year                         n/a               4.2               5.7
+Current liabilities                            n/a                34                26
+Long-term debt                                 n/a                24               6.1
+Total liabilities                              n/a                80                46
+Retained earnings                              n/a              -190              -140
+Shareholders' equity                           -18               -28                59
+
+### K381: Resolute Energy Corp (Oil and gas extraction and services), fiscal year ending in 2013-12
+                                  two years before       year before       report year
+Revenue                                         13                19                29
+Operating income                               4.1               1.9              -9.7
+Impairment charges                             n/a               n/a                13
+Depreciation and amortization                  n/a               n/a               n/a
+Interest expense                              0.29                 1               n/a
+Net income                                       2               1.5              -7.9
+Cash flow from operations                      6.3               3.9               9.2
+Capital spending                                12                13                18
+Cash                                           0.1             0.071            0.0014
+Receivables                                    4.2               6.3               6.8
+Inventory                                      n/a               n/a               n/a
+Current assets                                 5.1                 8               6.8
+Total assets                                    70                81                82
+Accounts payable                               6.5               1.1               2.4
+Debt due within a year                         n/a               n/a               n/a
+Current liabilities                             11               9.9                11
+Long-term debt                                   9                41                62
+Total liabilities                               33                62                65
+Retained earnings                            -0.18              0.88              -7.1
+Shareholders' equity                            31                38                43
+
+### K608: DUNE ENERGY INC (Oil and gas extraction and services), fiscal year ending in 2013-12
+                                  two years before       year before       report year
+Revenue                                        n/a                17                29
+Operating income                               n/a             -0.74               -15
+Impairment charges                             n/a               n/a                12
+Depreciation and amortization                  1.8               5.2               7.2
+Interest expense                               n/a               4.3               3.9
+Net income                                     n/a              -3.2               -16
+Cash flow from operations                      n/a               3.5               6.3
+Capital spending                               n/a               n/a               n/a
+Cash                                           7.5                10               1.9
+Receivables                                      3               2.5               1.9
+Inventory                                      n/a               n/a               n/a
+Current assets                                  12                13               5.6
+Total assets                                    97               120                75
+Accounts payable                               2.6               2.8               3.2
+Debt due within a year                         2.1              0.76              0.36
+Current liabilities                            8.4               7.3               7.8
+Long-term debt                                  35                39                35
+Total liabilities                               63                50                56
+Retained earnings                              n/a              -3.1               -22
+Shareholders' equity                            55                59                46
+
+### K303: ROKU, INC (Communications and broadcasting), fiscal year ending in 2022-12
+                                  two years before       year before       report year
+Revenue                                         30                66                72
+Operating income                             -0.58               4.5               -12
+Impairment charges                               0                 0                 0
+Depreciation and amortization                 0.59              0.46              0.73
+Interest expense                               n/a               n/a               n/a
+Net income                                   -0.47               5.2               -12
+Cash flow from operations                        4               4.7              0.23
+Capital spending                               2.2               0.8               3.8
+Cash                                            26                46                45
+Receivables                                     12                24                17
+Inventory                                      1.2              0.96               2.6
+Current assets                                  37                55                79
+Total assets                                    53                92                96
+Accounts payable                               2.2               2.9               3.9
+Debt due within a year                       0.084              0.22               1.6
+Current liabilities                             10                20                26
+Long-term debt                                 2.2                 2                 0
+Total liabilities                               25                25                31
+Retained earnings                             -5.7              -1.9               -15
+Shareholders' equity                            29                74                65
+
+### K855: FTD Companies, Inc. (Retail and restaurants), fiscal year ending in 2018-12
+                                  two years before       year before       report year
+Revenue                                        270               270               290
+Operating income                               -21               -78               -56
+Impairment charges                              21                74                65
+Depreciation and amortization                   22                10               4.3
+Interest expense                               2.7               2.8               5.7
+Net income                                     -24               -67               -59
+Cash flow from operations                       21                15              -2.9
+Capital spending                               3.9                 4               8.7
+Cash                                            22               6.6               3.2
+Receivables                                    7.7               8.6               6.4
+Inventory                                        7               7.8               6.7
+Current assets                                  32                28                23
+Total assets                                   300               180                94
+Accounts payable                                16                14                21
+Debt due within a year                         4.8                42                49
+Current liabilities                             54                79                86
+Long-term debt                                  59                 0                51
+Total liabilities                              130                81                89
+Retained earnings                              -34               -81              -180
+Shareholders' equity                            97                62             -0.41
+
+### K133: Clear Channel Outdoor Holdings, Inc. (Business, leisure and personal services), fiscal year ending in 2016-12
+                                  two years before       year before       report year
+Revenue                                         52                57                40
+Operating income                               6.4                 5                12
+Impairment charges                           0.074              0.43              0.11
+Depreciation and amortization                    8               6.8                 6
+Interest expense                               6.7               6.2               7.1
+Net income                                   -0.15              -1.4               2.9
+Cash flow from operations                      6.1               5.3               5.7
+Capital spending                               3.9               3.9               2.9
+Cash                                           3.9               5.8               8.1
+Receivables                                     16                13                 8
+Inventory                                     0.32              0.53              0.43
+Current assets                                  20                33                21
+Total assets                                   110               120               100
+Accounts payable                               1.4               1.7               1.9
+Debt due within a year                       0.066             0.083             0.081
+Current liabilities                             13                16                11
+Long-term debt                                  83                87                86
+Total liabilities                              120               170               120
+Retained earnings                              -65               -70               -71
+Shareholders' equity                            -3              -9.5               -12
+
+### K798: FOSTER L B CO (Wholesale), fiscal year ending in 2022-12
+                                  two years before       year before       report year
+Revenue                                        140               130               130
+Operating income                               3.9               1.4              -2.2
+Impairment charges                               0                 0               1.9
+Depreciation and amortization                  3.8               2.9               4.6
+Interest expense                              0.89              0.81                 1
+Net income                                     2.2              0.91               -11
+Cash flow from operations                      6.6             -0.18              -3.2
+Capital spending                               2.7               1.3               1.8
+Cash                                           2.9               2.7              0.71
+Receivables                                     18                15               n/a
+Inventory                                       34                19                22
+Current assets                                  46                45                58
+Total assets                                    80                77                87
+Accounts payable                                12                15                11
+Debt due within a year                        0.03             0.026             0.036
+Current liabilities                             22                26                28
+Long-term debt                                  12                11                27
+Total liabilities                               76                42                53
+Retained earnings                               52                48                32
+Shareholders' equity                            54                64                52
+
+### K681: SIRIUS XM HOLDINGS INC. (Communications and broadcasting), fiscal year ending in 2016-12
+                                  two years before       year before       report year
+Revenue                                         48                63                69
+Operating income                                11                13                21
+Impairment charges                               0                 0                 0
+Depreciation and amortization                  3.1               3.5               3.3
+Interest expense                               2.9               3.5               3.6
+Net income                                     6.8               5.3               9.1
+Cash flow from operations                       14                14                21
+Capital spending                               1.5               2.3               2.7
+Cash                                           1.8               1.4               2.8
+Receivables                                    1.1              0.82                 1
+Inventory                                     0.25              0.28              0.18
+Current assets                                  21               6.5               7.9
+Total assets                                   110                92               100
+Accounts payable                               6.1               n/a               n/a
+Debt due within a year                       0.083             0.057              0.06
+Current liabilities                             30                31                33
+Long-term debt                                  63                98                77
+Total liabilities                               67               120               120
+Retained earnings                              -72               -59               -43
+Shareholders' equity                            17              -2.3              -8.9

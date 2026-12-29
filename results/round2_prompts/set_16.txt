@@ -1,0 +1,240 @@
+For each company below, estimate the probability (0 to 100) that it filed for Chapter 11 bankruptcy between
+30 and 540 days after filing this annual report. The group contains companies that did and companies that did not.
+You are not told how many. All are US-listed non-financial companies that showed some financial stress. Use the whole range
+and judge each company on its own.
+Judge as an analyst would have on the day the annual report was filed. Use nothing that became known later, even if you
+remember what happened to the company.
+ Figures are shares of report-year total assets (100). Each
+figure carries its own random error of about 15% and is rounded to two digits, so totals will not add up exactly. "n/a"
+means the figure is missing from the data, not that it is zero.
+Answer for every company with: id, probability (0-100), reason (one sentence, naming the figure that mattered most).
+
+### K573: MONITRONICS INTERNATIONAL INC (Business, leisure and personal services), fiscal year ending in 2018-12
+                                  two years before       year before       report year
+Revenue                                         48                38                45
+Operating income                               4.6               2.3               -44
+Impairment charges                               0                 0                43
+Depreciation and amortization                   20                19                 1
+Interest expense                                11                12                16
+Net income                                    -5.6              -9.5               -56
+Cash flow from operations                       15                15                10
+Capital spending                              0.69              0.93              0.83
+Cash                                          0.23              0.34              0.16
+Receivables                                    1.2              0.89              0.86
+Inventory                                     0.22              0.29              0.41
+Current assets                                 2.2               2.2               3.3
+Total assets                                   200               120                98
+Accounts payable                               0.9              0.97               1.1
+Debt due within a year                        0.71               1.2               150
+Current liabilities                            7.4               7.5               140
+Long-term debt                                 110               130                 0
+Total liabilities                              140               120               160
+Retained earnings                              -23               -26               -88
+Shareholders' equity                            17               9.6               -49
+
+### K311: RENTECH, INC. (Chemicals and pharmaceuticals), fiscal year ending in 2016-12
+                                  two years before       year before       report year
+Revenue                                         36                67                43
+Operating income                              -9.2               -15               -59
+Impairment charges                             7.1               2.8                41
+Depreciation and amortization                  1.1               1.6              0.91
+Interest expense                               7.2               n/a               n/a
+Net income                                    -8.8               -39                59
+Cash flow from operations                      8.5                27              -3.2
+Capital spending                                42                12               6.4
+Cash                                           6.4               8.6               8.6
+Receivables                                     12               3.5               3.5
+Inventory                                        9               8.2                 8
+Current assets                                  43                35                29
+Total assets                                   290               220                98
+Accounts payable                               8.2               3.1               4.3
+Debt due within a year                         6.4               5.4               2.8
+Current liabilities                             41                38                14
+Long-term debt                                  36                58                43
+Total liabilities                              300               220                64
+Retained earnings                             -110              -150              -120
+Shareholders' equity                            31               -19                44
+
+### K603: Casa Systems Inc (Electronics), fiscal year ending in 2022-12
+                                  two years before       year before       report year
+Revenue                                         81                93                80
+Operating income                               6.8               4.4               -20
+Impairment charges                             n/a               n/a               n/a
+Depreciation and amortization                  4.2               3.3               2.7
+Interest expense                               4.2               4.3               4.2
+Net income                                     5.5              0.72               -18
+Cash flow from operations                       13               7.9              -2.1
+Capital spending                               1.4               1.2               1.1
+Cash                                            37                38                29
+Receivables                                     19                23                18
+Inventory                                       29                23                18
+Current assets                                  90                83                71
+Total assets                                   110               130                77
+Accounts payable                                10               6.7               6.9
+Debt due within a year                         4.6              0.49                56
+Current liabilities                             41                22                87
+Long-term debt                                  74                68               n/a
+Total liabilities                              120               120                79
+Retained earnings                              -33               -19               -51
+Shareholders' equity                            19                16                11
+
+### K673: Childrens Place, Inc. (Retail and restaurants), fiscal year ending in 2020-02
+                                  two years before       year before       report year
+Revenue                                        170               160               170
+Operating income                                13               7.6               8.8
+Impairment charges                            0.47              0.55              0.54
+Depreciation and amortization                  5.9               8.4               5.7
+Interest expense                              0.19              0.34              0.84
+Net income                                     6.6               8.3               5.5
+Cash flow from operations                       20                11                18
+Capital spending                               3.9               6.8               4.7
+Cash                                            19               6.3               6.3
+Receivables                                    1.9               3.6               3.1
+Inventory                                       33                31                20
+Current assets                                  60                35                34
+Total assets                                    80                54               100
+Accounts payable                                19                16                17
+Debt due within a year                         1.5               4.2                13
+Current liabilities                             34                28                52
+Long-term debt                                 n/a               n/a               n/a
+Total liabilities                               36                40                79
+Retained earnings                               24                11                 7
+Shareholders' equity                            47                33                24
+
+### K797: RR Donnelley & Sons Co (Printing and publishing), fiscal year ending in 2018-12
+                                  two years before       year before       report year
+Revenue                                        130               190               190
+Operating income                              -5.9                 5               5.1
+Impairment charges                              13               0.8              0.49
+Depreciation and amortization                  8.2               5.5                 5
+Interest expense                               5.4               5.1               5.3
+Net income                                     -12              -1.1             -0.31
+Cash flow from operations                      3.1               5.3               4.7
+Capital spending                               7.2               3.2               2.2
+Cash                                           8.3               7.3                10
+Receivables                                     50                36                45
+Inventory                                       10                11               8.2
+Current assets                                  69                69                53
+Total assets                                    91               120                96
+Accounts payable                                25                28                28
+Debt due within a year                        0.23              0.36               6.1
+Current liabilities                             34                36                39
+Long-term debt                                  84                75                59
+Total liabilities                              110                99                75
+Retained earnings                              -55               -59               -51
+Shareholders' equity                          -2.7              -5.3              -6.7
+
+### K273: Orbital Infrastructure Group, Inc. (Wholesale), fiscal year ending in 2022-12
+                                  two years before       year before       report year
+Revenue                                        8.4                32               120
+Operating income                              -7.9               -28               -58
+Impairment charges                             n/a               n/a                37
+Depreciation and amortization                  1.8               4.9                12
+Interest expense                              0.48                 3                17
+Net income                                    -9.9               -25              -100
+Cash flow from operations                     -5.9               -18                -8
+Capital spending                               0.6               2.1               1.8
+Cash                                           1.3               7.4                 7
+Receivables                                    2.4                19                19
+Inventory                                        0              0.82              0.69
+Current assets                                 9.9                45                42
+Total assets                                    23               160               110
+Accounts payable                               3.6               3.6                13
+Debt due within a year                         4.2                23                64
+Current liabilities                             16                50                88
+Long-term debt                                 5.6                66                82
+Total liabilities                               22               110               120
+Retained earnings                              -62               -89              -160
+Shareholders' equity                           6.1                40               -58
+
+### K547: HORNBECK OFFSHORE SERVICES INC /LA (Transport), fiscal year ending in 2018-12
+                                  two years before       year before       report year
+Revenue                                          8               6.3               8.4
+Operating income                              -2.4              -4.5              -3.6
+Impairment charges                             n/a               n/a               n/a
+Depreciation and amortization                  3.9               3.9               3.7
+Interest expense                               1.9               2.2                 2
+Net income                                    -2.3              0.85              -4.6
+Cash flow from operations                      2.5             -0.49              -1.8
+Capital spending                              0.81              0.08              0.33
+Cash                                           7.9               7.2               7.3
+Receivables                                    1.2               1.5               2.2
+Inventory                                      n/a               n/a               n/a
+Current assets                                  10               9.1                10
+Total assets                                    98               120                96
+Accounts payable                              0.49              0.59              0.91
+Debt due within a year                         n/a                 0               3.1
+Current liabilities                            1.6               1.5               6.5
+Long-term debt                                  38                29                44
+Total liabilities                               60                63                62
+Retained earnings                               22                22                25
+Shareholders' equity                            40                51                49
+
+### K309: HARVARD BIOSCIENCE INC (Instruments and other manufacturing), fiscal year ending in 2022-12
+                                  two years before       year before       report year
+Revenue                                         84                75                82
+Operating income                              0.18               1.3              -4.8
+Impairment charges                               0                 0                 0
+Depreciation and amortization                  1.5               1.1              0.94
+Interest expense                               n/a               n/a               n/a
+Net income                                    -7.1             -0.22              -6.5
+Cash flow from operations                      7.1              0.78              0.71
+Capital spending                              0.95              0.81              0.94
+Cash                                           5.6               5.4               3.8
+Receivables                                     11                14                11
+Inventory                                       15                14                18
+Current assets                                  30                42                40
+Total assets                                   120                86                87
+Accounts payable                               4.6                 3               3.8
+Debt due within a year                         1.6               2.1               3.2
+Current liabilities                             15                14                13
+Long-term debt                                  26                31                27
+Total liabilities                               65                57                39
+Retained earnings                              -80               -82               -91
+Shareholders' equity                            54                61                60
+
+### K215: Cal Dive International, Inc. (Oil and gas extraction and services), fiscal year ending in 2013-12
+                                  two years before       year before       report year
+Revenue                                         66                71                93
+Operating income                              -9.6               -13              -8.5
+Impairment charges                             6.4               4.4               2.9
+Depreciation and amortization                   12                10               9.6
+Interest expense                               1.2                 2                 4
+Net income                                    -8.8               -13              -6.7
+Cash flow from operations                      4.5              0.47              -4.5
+Capital spending                               5.3               5.6               4.3
+Cash                                           2.5               1.2               1.8
+Receivables                                     11                16               9.3
+Inventory                                      n/a               n/a               n/a
+Current assets                                  26                25                40
+Total assets                                   110                99                96
+Accounts payable                                13               7.9                20
+Debt due within a year                        0.99              0.62               1.7
+Current liabilities                             17                20                29
+Long-term debt                                  21                20                31
+Total liabilities                               57                43                63
+Retained earnings                              -14               -23               -28
+Shareholders' equity                            47                37                38
+
+### K584: Momentive Performance Materials Inc. (Chemicals and pharmaceuticals), fiscal year ending in 2012-12
+                                  two years before       year before       report year
+Revenue                                         86                96                95
+Operating income                               7.5               5.6              -1.2
+Impairment charges                             n/a               n/a               n/a
+Depreciation and amortization                  6.3               8.3               6.3
+Interest expense                                10               8.1               9.2
+Net income                                    -2.1              -3.5               -14
+Cash flow from operations                       10                 4              -3.8
+Capital spending                               2.6               3.9               3.6
+Cash                                             8               7.1               3.3
+Receivables                                     13                12                15
+Inventory                                      n/a                17               9.4
+Current assets                                  28                31                27
+Total assets                                   120               110               130
+Accounts payable                                11                11               9.5
+Debt due within a year                        0.86               1.1              0.91
+Current liabilities                             19                20                18
+Long-term debt                                 120                77                75
+Total liabilities                              140               140               150
+Retained earnings                              -56               -62               -67
+Shareholders' equity                           -24               -33               -43
