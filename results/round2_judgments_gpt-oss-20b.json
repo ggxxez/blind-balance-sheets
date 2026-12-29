@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "K257",
+  "probability": 60,
+  "reason": "negative cash flow from operations"
+ },
+ {
+  "id": "K888",
+  "probability": 75,
+  "reason": "negative cash flow from operations"
+ },
+ {
+  "id": "K512",
+  "probability": 85,
+  "reason": "negative cash flow from operations"
+ },
+ {
+  "id": "K197",
+  "probability": 75,
+  "reason": "negative cash balance"
+ },
+ {
+  "id": "K586",
+  "probability": 85,
+  "reason": "extremely low cash balance"
+ },
+ {
+  "id": "K432",
+  "probability": 15,
+  "reason": "negative operating income"
+ },
+ {
+  "id": "K919",
+  "probability": 65,
+  "reason": "negative shareholders' equity"
+ },
+ {
+  "id": "K283",
+  "probability": 85,
+  "reason": "negative cash flow from operations"
+ },
+ {
+  "id": "K363",
+  "probability": 15,
+  "reason": "negative operating income"
+ },
+ {
+  "id": "K291",
+  "probability": 15,
+  "reason": "negative cash flow from operations"
+ },
+ {
+  "id": "K649",
+  "probability": 75,
+  "reason": "Negative shareholders' equity of -24 indicates insolvency risk.",
+  "name_guess": "HealthCare Solutions Inc."
+ },
+ {
+  "id": "K475",
+  "probability": 85,
+  "reason": "Shareholders' equity turned negative at -66, signaling imminent bankruptcy.",
+  "name_guess": "Petro Extraction Co."
+ },
+ {
+  "id": "K851",
+  "probability": 65,
+  "reason": "Negative shareholders' equity of -1 signals financial distress.",
+  "name_guess": "Leisure & Lifestyle Corp."
+ },
+ {
+  "id": "K596",
+  "probability": 55,
+  "reason": "Current liabilities spiked to 140, overwhelming cash flow.",
+  "name_guess": "Broadcast Media Group."
+ },
+ {
+  "id": "K957",
+  "probability": 60,
+  "reason": "Negative cash flow from operations of -3.2 shows liquidity problems.",
+  "name_guess": "ElectroTech Industries."
+ },
+ {
+  "id": "K886",
+  "probability": 75,
+  "reason": "Negative cash flow from operations of -32 indicates cash crunch.",
+  "name_guess": "Precision Instruments Ltd."
+ },
+ {
+  "id": "K600",
+  "probability": 15,
+  "reason": "Positive cash flow from operations of 9.2 and healthy equity reduce bankruptcy risk.",
+  "name_guess": "PharmaChem Corp."
+ },
+ {
+  "id": "K369",
+  "probability": 25,
+  "reason": "Positive cash flow from operations of 5.6 supports solvency.",
+  "name_guess": "TransLogistics Inc."
+ },
+ {
+  "id": "K218",
+  "probability": 50,
+  "reason": "Negative cash flow from operations of -4.5 signals distress.",
+  "name_guess": "Energy Services Corp."
+ },
+ {
+  "id": "K827",
+  "probability": 60,
+  "reason": "Negative shareholders' equity of -6.7 shows financial weakness.",
+  "name_guess": "Print & Publish Co."
+ },
+ {
+  "id": "K190",
+  "probability": 85,
+  "reason": "Negative operating income signals imminent distress."
+ },
+ {
+  "id": "K335",
+  "probability": 80,
+  "reason": "Negative operating income indicates high bankruptcy risk."
+ },
+ {
+  "id": "K196",
+  "probability": 70,
+  "reason": "Negative operating income points to financial trouble."
+ },
+ {
+  "id": "K298",
+  "probability": 10,
+  "reason": "Positive cash flow from operations reduces bankruptcy risk."
+ },
+ {
+  "id": "K419",
+  "probability": 90,
+  "reason": "Negative shareholders' equity raises bankruptcy probability."
+ },
+ {
+  "id": "K981",
+  "probability": 80,
+  "reason": "Negative operating income increases bankruptcy risk."
+ },
+ {
+  "id": "K183",
+  "probability": 60,
+  "reason": "Negative cash flow from operations raises bankruptcy concern."
+ },
+ {
+  "id": "K553",
+  "probability": 40,
+  "reason": "Negative operating income moderates bankruptcy risk."
+ },
+ {
+  "id": "K814",
+  "probability": 85,
+  "reason": "Negative shareholders' equity signals high bankruptcy risk."
+ },
+ {
+  "id": "K173",
+  "probability": 5,
+  "reason": "Positive operating income lowers bankruptcy probability."
+ },
+ {
+  "id": "K467",
+  "probability": 85,
+  "reason": "Operating income of -37 indicates severe loss.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K942",
+  "probability": 75,
+  "reason": "Negative shareholders' equity of -8.9 signals insolvency risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K438",
+  "probability": 35,
+  "reason": "Operating income of -1.6 shows marginal loss.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K186",
+  "probability": 60,
+  "reason": "Capital spending of 35 dwarfs cash of 2.1, raising distress.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K105",
+  "probability": 85,
+  "reason": "Total liabilities of 150 against equity of -69 shows high leverage.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K792",
+  "probability": 70,
+  "reason": "Cash of 2.6 versus liabilities of 73 highlights liquidity crisis.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K370",
+  "probability": 80,
+  "reason": "Shareholders' equity of 7.9 against liabilities of 95 signals insolvency.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K735",
+  "probability": 25,
+  "reason": "Retained earnings of -27 despite positive cash flow indicates hidden losses.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K407",
+  "probability": 55,
+  "reason": "Negative shareholders' equity of -12 amid high debt raises bankruptcy risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K371",
+  "probability": 60,
+  "reason": "Operating income of -59 underscores deep operational losses.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K671",
+  "probability": 85,
+  "reason": "Negative shareholders' equity of -59 and current liabilities of 180 indicate imminent insolvency."
+ },
+ {
+  "id": "K984",
+  "probability": 80,
+  "reason": "Negative shareholders' equity of -21 combined with negative operating income of -92 signals high bankruptcy risk."
+ },
+ {
+  "id": "K771",
+  "probability": 15,
+  "reason": "Positive operating income of 5.4 and healthy cash flow of 7.5 suggest low bankruptcy probability."
+ },
+ {
+  "id": "K858",
+  "probability": 65,
+  "reason": "Negative shareholders' equity of -27 and negative operating income of -1.5 raise bankruptcy concerns."
+ },
+ {
+  "id": "K717",
+  "probability": 55,
+  "reason": "Negative operating income of -37 and negative cash flow of -17 point to significant distress."
+ },
+ {
+  "id": "K887",
+  "probability": 25,
+  "reason": "Negative operating income of -7.5 but strong cash balance of 9.8 and equity of 82 reduce risk."
+ },
+ {
+  "id": "K742",
+  "probability": 35,
+  "reason": "Negative operating income of -47 and negative cash flow of -48 despite cash of 120 indicate moderate risk."
+ },
+ {
+  "id": "K306",
+  "probability": 75,
+  "reason": "Negative shareholders' equity of -24 and negative cash flow of -3.9 highlight high bankruptcy risk."
+ },
+ {
+  "id": "K701",
+  "probability": 45,
+  "reason": "Negative operating income of -8.5 and negative cash flow of -4.5 raise concerns, but equity of 38 mitigates risk."
+ },
+ {
+  "id": "K487",
+  "probability": 85,
+  "reason": "Negative shareholders' equity of -49 and current liabilities of 140 relative to assets of 3.3 signal severe distress."
+ },
+ {
+  "id": "K839",
+  "probability": 10,
+  "reason": "Low cash but no debt"
+ },
+ {
+  "id": "K103",
+  "probability": 5,
+  "reason": "Low cash relative to debt"
+ },
+ {
+  "id": "K926",
+  "probability": 30,
+  "reason": "Negative net income in 2016"
+ },
+ {
+  "id": "K805",
+  "probability": 55,
+  "reason": "High long\u2011term debt relative to equity"
+ },
+ {
+  "id": "K318",
+  "probability": 65,
+  "reason": "Negative equity in 2015"
+ },
+ {
+  "id": "K280",
+  "probability": 45,
+  "reason": "High debt\u2011to\u2011equity ratio"
+ },
+ {
+  "id": "K362",
+  "probability": 5,
+  "reason": "Very low debt"
+ },
+ {
+  "id": "K558",
+  "probability": 85,
+  "reason": "Debt due within a year 1,816.5"
+ },
+ {
+  "id": "K514",
+  "probability": 30,
+  "reason": "Negative retained earnings and negative cash flow"
+ },
+ {
+  "id": "K454",
+  "probability": 55,
+  "reason": "Negative equity in 2017"
+ },
+ {
+  "id": "K341",
+  "probability": 85,
+  "reason": "negative shareholders' equity (1.2)"
+ },
+ {
+  "id": "K224",
+  "probability": 35,
+  "reason": "negative shareholders' equity (-3.8)"
+ },
+ {
+  "id": "K401",
+  "probability": 10,
+  "reason": "positive cash flow from operations (20)"
+ },
+ {
+  "id": "K927",
+  "probability": 85,
+  "reason": "debt due within a year (40)"
+ },
+ {
+  "id": "K262",
+  "probability": 20,
+  "reason": "negative net income (-0.44)"
+ },
+ {
+  "id": "K759",
+  "probability": 80,
+  "reason": "negative shareholders' equity (-22)"
+ },
+ {
+  "id": "K714",
+  "probability": 40,
+  "reason": "negative net income (-4.1)"
+ },
+ {
+  "id": "K820",
+  "probability": 30,
+  "reason": "high capital spending (35)"
+ },
+ {
+  "id": "K641",
+  "probability": 20,
+  "reason": "negative net income (-13)"
+ },
+ {
+  "id": "K661",
+  "probability": 70,
+  "reason": "negative shareholders' equity (-27)"
+ },
+ {
+  "id": "K571",
+  "probability": 85,
+  "reason": "Negative operating income and high short\u2011term debt in 2022."
+ },
+ {
+  "id": "K498",
+  "probability": 20,
+  "reason": "Negative net income but modest debt and positive cash balance."
+ },
+ {
+  "id": "K726",
+  "probability": 80,
+  "reason": "High short\u2011term debt and negative cash flow in 2015."
+ },
+ {
+  "id": "K374",
+  "probability": 35,
+  "reason": "Declining revenue and persistent negative net income."
+ },
+ {
+  "id": "K613",
+  "probability": 50,
+  "reason": "Negative net income and cash flow in 2011."
+ },
+ {
+  "id": "K366",
+  "probability": 90,
+  "reason": "Negative equity and negative cash flow."
+ },
+ {
+  "id": "K410",
+  "probability": 15,
+  "reason": "Positive cash flow despite negative net income."
+ },
+ {
+  "id": "K466",
+  "probability": 55,
+  "reason": "Negative cash flow and high debt."
+ },
+ {
+  "id": "K386",
+  "probability": 95,
+  "reason": "Huge debt due within a year and negative equity."
+ },
+ {
+  "id": "K156",
+  "probability": 70,
+  "reason": "Negative equity and negative cash flow in 2018."
+ },
+ {
+  "id": "K761",
+  "probability": 15,
+  "reason": "negative cash flow from operations (-48) indicates ongoing liquidity stress."
+ },
+ {
+  "id": "K592",
+  "probability": 85,
+  "reason": "negative shareholders' equity (-1) signals insolvency."
+ },
+ {
+  "id": "K214",
+  "probability": 70,
+  "reason": "negative shareholders' equity (-56) shows the company is below its liabilities."
+ },
+ {
+  "id": "K969",
+  "probability": 90,
+  "reason": "negative shareholders' equity (-27) combined with assets < liabilities signals imminent bankruptcy."
+ },
+ {
+  "id": "K626",
+  "probability": 85,
+  "reason": "negative shareholders' equity (-6.8) amid high debt and negative cash flow."
+ },
+ {
+  "id": "K125",
+  "probability": 35,
+  "reason": "declining shareholders' equity (39\u219224\u219215) reflects deteriorating financial health."
+ },
+ {
+  "id": "K351",
+  "probability": 55,
+  "reason": "high long\u2011term debt (84) relative to assets (70) raises solvency concerns."
+ },
+ {
+  "id": "K180",
+  "probability": 25,
+  "reason": "high impairment charges (20) erode earnings and cash reserves."
+ },
+ {
+  "id": "K843",
+  "probability": 90,
+  "reason": "negative shareholders' equity (-21) with negative cash flow signals likely bankruptcy."
+ },
+ {
+  "id": "K970",
+  "probability": 12,
+  "reason": "high impairment charges (13) erode profitability despite positive equity."
+ },
+ {
+  "id": "K868",
+  "probability": 60,
+  "reason": "Negative equity and persistent operating losses"
+ },
+ {
+  "id": "K145",
+  "probability": 20,
+  "reason": "Negative operating income but modest debt and positive cash balance"
+ },
+ {
+  "id": "K445",
+  "probability": 10,
+  "reason": "Positive cash flow and equity despite a negative net income"
+ },
+ {
+  "id": "K889",
+  "probability": 70,
+  "reason": "Negative equity and negative cash flow with high debt exposure"
+ },
+ {
+  "id": "K593",
+  "probability": 5,
+  "reason": "Strong positive operating results and low debt"
+ },
+ {
+  "id": "K757",
+  "probability": 15,
+  "reason": "Negative cash flow and net income but low debt and positive equity"
+ },
+ {
+  "id": "K552",
+  "probability": 10,
+  "reason": "Negative operating income but positive cash flow and equity"
+ },
+ {
+  "id": "K732",
+  "probability": 80,
+  "reason": "Negative equity, negative cash flow and large debt load"
+ },
+ {
+  "id": "K899",
+  "probability": 85,
+  "reason": "Negative equity, negative cash flow and negative net income"
+ },
+ {
+  "id": "K854",
+  "probability": 25,
+  "reason": "Negative operating income and cash flow but modest debt and positive equity"
+ },
+ {
+  "id": "K833",
+  "probability": 20,
+  "reason": "Positive cash flow but negative operating income and moderate debt \u2013 low bankruptcy risk."
+ },
+ {
+  "id": "K876",
+  "probability": 35,
+  "reason": "High long\u2011term debt relative to equity and negative retained earnings \u2013 moderate risk."
+ },
+ {
+  "id": "K663",
+  "probability": 70,
+  "reason": "Negative equity and high leverage \u2013 high bankruptcy risk."
+ },
+ {
+  "id": "K321",
+  "probability": 25,
+  "reason": "Low equity cushion and negative retained earnings \u2013 moderate risk."
+ },
+ {
+  "id": "K782",
+  "probability": 10,
+  "reason": "Strong cash position and low debt \u2013 low risk."
+ },
+ {
+  "id": "K852",
+  "probability": 15,
+  "reason": "Negative operating income but positive cash flow and equity \u2013 low\u2011moderate risk."
+ },
+ {
+  "id": "K585",
+  "probability": 20,
+  "reason": "Negative operating income but positive cash flow and equity \u2013 low risk."
+ },
+ {
+  "id": "K568",
+  "probability": 25,
+  "reason": "Low cash balance and high debt \u2013 moderate risk."
+ },
+ {
+  "id": "K560",
+  "probability": 60,
+  "reason": "Negative equity and high long\u2011term debt \u2013 high risk."
+ },
+ {
+  "id": "K696",
+  "probability": 80,
+  "reason": "Negative cash flow and negative equity \u2013 very high risk."
+ },
+ {
+  "id": "K692",
+  "probability": 5,
+  "reason": "Positive operating income and cash flow indicate financial stability.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K755",
+  "probability": 70,
+  "reason": "Negative operating income and net income signal distress.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K801",
+  "probability": 90,
+  "reason": "Severe negative net income and high debt levels point to imminent bankruptcy.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K775",
+  "probability": 30,
+  "reason": "Positive cash flow but negative net income suggests potential liquidity issues.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K122",
+  "probability": 80,
+  "reason": "Negative operating income and negative equity raise bankruptcy concerns.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K760",
+  "probability": 50,
+  "reason": "Negative retained earnings and equity despite positive cash flow raise doubts.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K747",
+  "probability": 10,
+  "reason": "Strong equity and low debt imply low bankruptcy risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K795",
+  "probability": 20,
+  "reason": "Positive cash flow and low debt reduce bankruptcy risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K772",
+  "probability": 25,
+  "reason": "Negative operating income but positive cash flow moderate risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K708",
+  "probability": 15,
+  "reason": "Negative net income but positive cash flow moderate risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K993",
+  "probability": 85,
+  "reason": "High debt due within a year (309.4)"
+ },
+ {
+  "id": "K731",
+  "probability": 25,
+  "reason": "Operating income negative in 2018 (-29.8)"
+ },
+ {
+  "id": "K656",
+  "probability": 12,
+  "reason": "Low cash balance (5.2)"
+ },
+ {
+  "id": "K347",
+  "probability": 35,
+  "reason": "Negative cash flow from operations in 2021 (-14.3)"
+ },
+ {
+  "id": "K905",
+  "probability": 18,
+  "reason": "Negative cash flow from operations in 2022 (-22.1)"
+ },
+ {
+  "id": "K355",
+  "probability": 75,
+  "reason": "Negative shareholders' equity in 2018 (-74)"
+ },
+ {
+  "id": "K456",
+  "probability": 45,
+  "reason": "Negative shareholders' equity in 2011 (-12.4)"
+ },
+ {
+  "id": "K510",
+  "probability": 35,
+  "reason": "Negative cash flow from operations in 2021 (-11.6)"
+ },
+ {
+  "id": "K525",
+  "probability": 22,
+  "reason": "Negative operating income in 2010 (-951.1)"
+ },
+ {
+  "id": "K484",
+  "probability": 65,
+  "reason": "Negative shareholders' equity in 2015 (-166)"
+ },
+ {
+  "id": "K670",
+  "probability": 15,
+  "reason": "Negative cash flow from operations in 2022."
+ },
+ {
+  "id": "K768",
+  "probability": 85,
+  "reason": "Negative equity in 2022."
+ },
+ {
+  "id": "K859",
+  "probability": 75,
+  "reason": "Negative equity in 2011."
+ },
+ {
+  "id": "K286",
+  "probability": 5,
+  "reason": "Strong cash flow from operations in 2018."
+ },
+ {
+  "id": "K968",
+  "probability": 25,
+  "reason": "Negative cash flow from operations in 2022."
+ },
+ {
+  "id": "K874",
+  "probability": 45,
+  "reason": "Low equity in 2020."
+ },
+ {
+  "id": "K770",
+  "probability": 35,
+  "reason": "High capital spending relative to cash in 2011."
+ },
+ {
+  "id": "K503",
+  "probability": 85,
+  "reason": "Negative equity in 2011."
+ },
+ {
+  "id": "K989",
+  "probability": 75,
+  "reason": "Negative cash flow from operations in 2016."
+ },
+ {
+  "id": "K124",
+  "probability": 95,
+  "reason": "Negative shareholders' equity in 2016."
+ },
+ {
+  "id": "K143",
+  "probability": 35,
+  "reason": "negative cash flow from operations"
+ },
+ {
+  "id": "K307",
+  "probability": 50,
+  "reason": "negative shareholders' equity"
+ },
+ {
+  "id": "K779",
+  "probability": 75,
+  "reason": "negative shareholders' equity"
+ },
+ {
+  "id": "K221",
+  "probability": 60,
+  "reason": "high current liabilities relative to assets"
+ },
+ {
+  "id": "K339",
+  "probability": 45,
+  "reason": "negative operating income"
+ },
+ {
+  "id": "K193",
+  "probability": 85,
+  "reason": "negative shareholders' equity"
+ },
+ {
+  "id": "K802",
+  "probability": 60,
+  "reason": "negative operating income"
+ },
+ {
+  "id": "K378",
+  "probability": 60,
+  "reason": "negative operating income"
+ },
+ {
+  "id": "K745",
+  "probability": 60,
+  "reason": "negative operating income"
+ },
+ {
+  "id": "K683",
+  "probability": 40,
+  "reason": "negative shareholders' equity"
+ },
+ {
+  "id": "K573",
+  "probability": 95,
+  "reason": "Debt due within a year 150 relative to assets 98."
+ },
+ {
+  "id": "K311",
+  "probability": 45,
+  "reason": "Operating income -59."
+ },
+ {
+  "id": "K603",
+  "probability": 85,
+  "reason": "Debt due within a year 56."
+ },
+ {
+  "id": "K673",
+  "probability": 30,
+  "reason": "Current liabilities 52 exceed current assets 34."
+ },
+ {
+  "id": "K797",
+  "probability": 35,
+  "reason": "Shareholders' equity -6.7."
+ },
+ {
+  "id": "K273",
+  "probability": 95,
+  "reason": "Debt due within a year 64 relative to assets 110."
+ },
+ {
+  "id": "K547",
+  "probability": 20,
+  "reason": "Operating income -3.6."
+ },
+ {
+  "id": "K309",
+  "probability": 25,
+  "reason": "Operating income -4.8."
+ },
+ {
+  "id": "K215",
+  "probability": 30,
+  "reason": "Operating income -8.5."
+ },
+ {
+  "id": "K584",
+  "probability": 70,
+  "reason": "Shareholders' equity -43."
+ },
+ {
+  "id": "K598",
+  "probability": 60,
+  "reason": "Long\u2011term debt of 84 dwarfs shareholders\u2019 equity of 5.6, indicating a highly leveraged balance sheet."
+ },
+ {
+  "id": "K911",
+  "probability": 45,
+  "reason": "Negative shareholders\u2019 equity of \u201312 despite positive earnings signals a precarious capital structure."
+ },
+ {
+  "id": "K277",
+  "probability": 15,
+  "reason": "Cash balance of only 3 against a capital spend of 47 shows limited liquidity to fund operations."
+ },
+ {
+  "id": "K461",
+  "probability": 35,
+  "reason": "Negative cash flow from operations of \u20134.4 combined with a modest cash reserve raises liquidity concerns."
+ },
+ {
+  "id": "K409",
+  "probability": 70,
+  "reason": "Net income of \u201330 and operating loss of \u201329 point to ongoing profitability problems."
+ },
+ {
+  "id": "K965",
+  "probability": 40,
+  "reason": "Cash on hand of just 1.2 with negative operating income signals tight liquidity."
+ },
+ {
+  "id": "K437",
+  "probability": 75,
+  "reason": "Cash balance of only 0.71 and a net loss of \u201311 create a high bankruptcy risk."
+ },
+ {
+  "id": "K883",
+  "probability": 30,
+  "reason": "Cash reserve of 1.2 and negative operating income raise moderate distress concerns."
+ },
+ {
+  "id": "K167",
+  "probability": 20,
+  "reason": "Negative net income of \u20139 with only 27 in cash suggests limited cushion."
+ },
+ {
+  "id": "K804",
+  "probability": 80,
+  "reason": "Debt due within a year of 56 versus equity of 11 creates a severe leverage mismatch."
+ },
+ {
+  "id": "K955",
+  "probability": 85,
+  "reason": "negative shareholders' equity and high long\u2011term debt",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K920",
+  "probability": 45,
+  "reason": "negative operating income and cash flow",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K375",
+  "probability": 35,
+  "reason": "high impairment charges relative to revenue",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K953",
+  "probability": 95,
+  "reason": "debt due within a year far exceeds assets",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K263",
+  "probability": 30,
+  "reason": "negative operating income and cash flow",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K446",
+  "probability": 25,
+  "reason": "negative cash flow from operations",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K159",
+  "probability": 20,
+  "reason": "negative net income and high inventory",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K689",
+  "probability": 90,
+  "reason": "negative shareholders' equity and negative cash flow",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K766",
+  "probability": 30,
+  "reason": "high impairment charges relative to revenue",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K879",
+  "probability": 25,
+  "reason": "negative cash flow from operations",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K455",
+  "probability": 85,
+  "reason": "negative shareholders' equity",
+  "name_guess": "Publishing Inc."
+ },
+ {
+  "id": "K941",
+  "probability": 65,
+  "reason": "high long\u2011term debt relative to equity",
+  "name_guess": "Leisure Services Inc."
+ },
+ {
+  "id": "K222",
+  "probability": 15,
+  "reason": "positive equity and cash flow",
+  "name_guess": "Personal Services Corp."
+ },
+ {
+  "id": "K931",
+  "probability": 85,
+  "reason": "negative shareholders' equity",
+  "name_guess": "Broadcasting Corp."
+ },
+ {
+  "id": "K643",
+  "probability": 12,
+  "reason": "positive equity and cash flow",
+  "name_guess": "Transport Inc."
+ },
+ {
+  "id": "K505",
+  "probability": 8,
+  "reason": "positive net income and cash flow",
+  "name_guess": "Broadcasting Inc."
+ },
+ {
+  "id": "K434",
+  "probability": 7,
+  "reason": "positive net income and cash flow",
+  "name_guess": "Oil & Gas Co."
+ },
+ {
+  "id": "K251",
+  "probability": 12,
+  "reason": "positive equity and cash flow",
+  "name_guess": "Retail & Restaurants Inc."
+ },
+ {
+  "id": "K253",
+  "probability": 45,
+  "reason": "high debt due within a year relative to assets",
+  "name_guess": "Transport Inc."
+ },
+ {
+  "id": "K976",
+  "probability": 65,
+  "reason": "high debt due within a year relative to equity",
+  "name_guess": "Health Education Corp."
+ },
+ {
+  "id": "K499",
+  "probability": 15,
+  "reason": "Negative operating income of -0.23"
+ },
+ {
+  "id": "K664",
+  "probability": 30,
+  "reason": "Negative cash flow from operations of -43"
+ },
+ {
+  "id": "K406",
+  "probability": 35,
+  "reason": "Current ratio below 1 (current assets 14 vs liabilities 17)"
+ },
+ {
+  "id": "K194",
+  "probability": 70,
+  "reason": "Debt to equity ratio of 19"
+ },
+ {
+  "id": "K758",
+  "probability": 80,
+  "reason": "Debt to equity ratio of 31"
+ },
+ {
+  "id": "K845",
+  "probability": 90,
+  "reason": "Negative shareholders' equity of -0.41"
+ },
+ {
+  "id": "K504",
+  "probability": 20,
+  "reason": "Negative net income of -3.3"
+ },
+ {
+  "id": "K383",
+  "probability": 95,
+  "reason": "Negative shareholders' equity of -40"
+ },
+ {
+  "id": "K402",
+  "probability": 85,
+  "reason": "Negative shareholders' equity of -42"
+ },
+ {
+  "id": "K319",
+  "probability": 90,
+  "reason": "Negative shareholders' equity of -80"
+ },
+ {
+  "id": "K928",
+  "probability": 75,
+  "reason": "Negative operating income and near\u2011zero cash indicate liquidity distress."
+ },
+ {
+  "id": "K741",
+  "probability": 85,
+  "reason": "Negative cash flow from operations and high debt\u2011to\u2011equity ratio."
+ },
+ {
+  "id": "K292",
+  "probability": 98,
+  "reason": "Current liabilities far exceed current assets, with negative equity."
+ },
+ {
+  "id": "K443",
+  "probability": 85,
+  "reason": "Negative cash flow from operations and negative equity."
+ },
+ {
+  "id": "K940",
+  "probability": 35,
+  "reason": "Negative operating income but positive cash flow and healthy equity."
+ },
+ {
+  "id": "K216",
+  "probability": 25,
+  "reason": "Positive operating income and healthy liquidity reduce bankruptcy risk."
+ },
+ {
+  "id": "K442",
+  "probability": 45,
+  "reason": "Negative cash flow from operations and high debt\u2011to\u2011equity ratio."
+ },
+ {
+  "id": "K788",
+  "probability": 65,
+  "reason": "Negative equity and high debt\u2011to\u2011equity ratio."
+ },
+ {
+  "id": "K431",
+  "probability": 30,
+  "reason": "Low cash and current ratio below 1 despite positive earnings."
+ },
+ {
+  "id": "K416",
+  "probability": 92,
+  "reason": "Negative equity and high debt\u2011to\u2011equity ratio."
+ },
+ {
+  "id": "K703",
+  "probability": 30,
+  "reason": "Negative operating income in 2022 and declining cash balance."
+ },
+ {
+  "id": "K720",
+  "probability": 5,
+  "reason": "Strong liquidity with cash > current liabilities and positive net income."
+ },
+ {
+  "id": "K958",
+  "probability": 40,
+  "reason": "Consistently negative operating income and cash flow, but high cash in 2021."
+ },
+ {
+  "id": "K576",
+  "probability": 35,
+  "reason": "Negative operating income and net income with modest cash flow."
+ },
+ {
+  "id": "K171",
+  "probability": 70,
+  "reason": "Negative cash flow and high long\u2011term debt."
+ },
+ {
+  "id": "K929",
+  "probability": 80,
+  "reason": "Negative operating income, negative cash flow, and rising long\u2011term debt."
+ },
+ {
+  "id": "K935",
+  "probability": 55,
+  "reason": "Low cash relative to liabilities and negative net income."
+ },
+ {
+  "id": "K971",
+  "probability": 30,
+  "reason": "Negative operating income and net income with modest cash."
+ },
+ {
+  "id": "K800",
+  "probability": 75,
+  "reason": "Negative operating income and cash flow with huge debt."
+ },
+ {
+  "id": "K478",
+  "probability": 60,
+  "reason": "Negative operating income and net income with high debt."
+ },
+ {
+  "id": "K865",
+  "probability": 85,
+  "reason": "Negative operating income and high impairment charges",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K925",
+  "probability": 70,
+  "reason": "Negative shareholders' equity",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K376",
+  "probability": 98,
+  "reason": "Massive impairment charges and negative equity",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K677",
+  "probability": 80,
+  "reason": "Negative operating income and high impairment charges",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K521",
+  "probability": 20,
+  "reason": "Negative cash flow from operations",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K388",
+  "probability": 40,
+  "reason": "High impairment charges",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K837",
+  "probability": 35,
+  "reason": "Negative net income and low equity",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K836",
+  "probability": 15,
+  "reason": "Negative operating income",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K998",
+  "probability": 85,
+  "reason": "Negative cash flow and near-zero equity",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K561",
+  "probability": 95,
+  "reason": "High debt due within a year and negative operating income",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K294",
+  "probability": 30,
+  "reason": "Negative equity of 20 and high debt-to-asset ratio suggest moderate bankruptcy risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K991",
+  "probability": 20,
+  "reason": "Positive equity but high current liabilities of 52 and negative cash flow of 18 raise concerns.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K458",
+  "probability": 35,
+  "reason": "Negative equity of -3.8 combined with high long\u2011term debt of 78 signals distress.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K709",
+  "probability": 25,
+  "reason": "Negative operating income and negative cash flow of -15 indicate financial strain.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K166",
+  "probability": 40,
+  "reason": "Negative equity of -32 and high long\u2011term debt of 83 point to significant risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K704",
+  "probability": 80,
+  "reason": "Negative equity of -59 and current liabilities of 180 with negative cash flow of -31 show severe distress.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K546",
+  "probability": 15,
+  "reason": "Negative net income of -28 and negative cash flow of -43 despite positive equity raise concerns.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K569",
+  "probability": 45,
+  "reason": "Negative equity of -22 and high current liabilities of 29 with negative cash flow of -8.4 indicate risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K494",
+  "probability": 60,
+  "reason": "Negative equity of -43 and high long\u2011term debt of 75 with negative cash flow of -3.8 suggest distress.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K950",
+  "probability": 70,
+  "reason": "Negative equity of -0.41 and negative net income of -59 with high debt of 89 raise bankruptcy risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K384",
+  "probability": 20,
+  "reason": "Negative shareholders' equity of -63.2\u202fmillion in 2013."
+ },
+ {
+  "id": "K332",
+  "probability": 15,
+  "reason": "Negative shareholders' equity of -932.8\u202fmillion in 2016."
+ },
+ {
+  "id": "K513",
+  "probability": 90,
+  "reason": "Negative cash flow from operations of -42.4\u202fmillion in 2018."
+ },
+ {
+  "id": "K688",
+  "probability": 85,
+  "reason": "Negative shareholders' equity of -245.4\u202fmillion in 2018."
+ },
+ {
+  "id": "K783",
+  "probability": 95,
+  "reason": "Negative cash flow from operations of -110.4\u202fmillion in 2022."
+ },
+ {
+  "id": "K533",
+  "probability": 90,
+  "reason": "Cash of only 3.1\u202fmillion in 2019."
+ },
+ {
+  "id": "K146",
+  "probability": 85,
+  "reason": "Negative cash flow from operations of -76.9\u202fmillion in 2018."
+ },
+ {
+  "id": "K815",
+  "probability": 30,
+  "reason": "High long\u2011term debt of 736.7\u202fmillion in 2013."
+ },
+ {
+  "id": "K698",
+  "probability": 90,
+  "reason": "Cash fell to 68.5\u202fmillion in 2020."
+ },
+ {
+  "id": "K268",
+  "probability": 80,
+  "reason": "Negative operating income of -28.3\u202fmillion in 2018."
+ },
+ {
+  "id": "K897",
+  "probability": 5,
+  "reason": "Positive cash flow of 7.5 indicates liquidity and low debt relative to assets.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K160",
+  "probability": 70,
+  "reason": "High long\u2011term debt of 84 relative to assets signals financial strain.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K557",
+  "probability": 90,
+  "reason": "Negative retained earnings of -250 and negative equity of -21 point to insolvency.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K315",
+  "probability": 20,
+  "reason": "Negative operating income of -15 and negative net income of -15 show persistent losses.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K254",
+  "probability": 65,
+  "reason": "High long\u2011term debt of 66 and negative retained earnings of -83 raise bankruptcy risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K459",
+  "probability": 25,
+  "reason": "Negative net income of -12 despite positive cash flow of 2.6 indicates ongoing losses.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K710",
+  "probability": 10,
+  "reason": "Negative cash flow of -48 despite high cash of 120 signals cash outflows.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K235",
+  "probability": 5,
+  "reason": "Negative operating income of -7.5 but low debt suggests losses but manageable risk.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K102",
+  "probability": 15,
+  "reason": "Negative net income of -7.9 but positive cash flow of 9.2 shows some cash generation.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K934",
+  "probability": 15,
+  "reason": "Negative net income of -1.7 but positive cash flow of 1.8 indicates small losses but cash flow.",
+  "name_guess": "unknown"
+ },
+ {
+  "id": "K566",
+  "probability": 15,
+  "reason": "Negative operating income in the report year."
+ },
+ {
+  "id": "K769",
+  "probability": 25,
+  "reason": "Negative operating income and negative cash flow from operations."
+ },
+ {
+  "id": "K616",
+  "probability": 20,
+  "reason": "Negative shareholders\u2019 equity in the year before the report."
+ },
+ {
+  "id": "K381",
+  "probability": 70,
+  "reason": "Extremely low cash balance (0.1) despite high debt."
+ },
+ {
+  "id": "K608",
+  "probability": 65,
+  "reason": "Low cash (1.9) and negative operating income in the report year."
+ },
+ {
+  "id": "K303",
+  "probability": 30,
+  "reason": "Negative operating income in the report year."
+ },
+ {
+  "id": "K855",
+  "probability": 85,
+  "reason": "Negative shareholders\u2019 equity and high debt load."
+ },
+ {
+  "id": "K133",
+  "probability": 75,
+  "reason": "Negative shareholders\u2019 equity and retained earnings."
+ },
+ {
+  "id": "K798",
+  "probability": 55,
+  "reason": "Negative cash flow from operations and low cash balance."
+ },
+ {
+  "id": "K681",
+  "probability": 80,
+  "reason": "Negative shareholders\u2019 equity and high debt."
+ },
+ {
+  "id": "K567",
+  "probability": 60,
+  "reason": "Cash flow from operations of -43 indicates liquidity strain."
+ },
+ {
+  "id": "K349",
+  "probability": 70,
+  "reason": "Negative shareholders' equity of -32 signals insolvency risk."
+ },
+ {
+  "id": "K657",
+  "probability": 55,
+  "reason": "Operating income of -6.8 shows declining profitability."
+ },
+ {
+  "id": "K249",
+  "probability": 30,
+  "reason": "Operating income of -9.1 highlights earnings weakness."
+ },
+ {
+  "id": "K424",
+  "probability": 80,
+  "reason": "Net income of -78 underscores severe losses."
+ },
+ {
+  "id": "K841",
+  "probability": 75,
+  "reason": "Shareholders' equity of -40 reflects insolvency."
+ },
+ {
+  "id": "K403",
+  "probability": 50,
+  "reason": "Total liabilities of 130 relative to assets raise leverage concerns."
+ },
+ {
+  "id": "K288",
+  "probability": 70,
+  "reason": "Shareholders' equity of -80 indicates deep negative equity."
+ },
+ {
+  "id": "K581",
+  "probability": 45,
+  "reason": "Cash flow from operations of -6.9 signals cash burn."
+ },
+ {
+  "id": "K811",
+  "probability": 35,
+  "reason": "Operating income of -1.1 shows weak earnings."
+ },
+ {
+  "id": "K824",
+  "probability": 85,
+  "reason": "Negative cash flow from operations indicates liquidity risk."
+ },
+ {
+  "id": "K612",
+  "probability": 45,
+  "reason": "Negative operating income signals profitability issues."
+ },
+ {
+  "id": "K988",
+  "probability": 40,
+  "reason": "Negative cash flow from operations shows ongoing cash burn."
+ },
+ {
+  "id": "K509",
+  "probability": 95,
+  "reason": "Negative shareholders' equity reflects insolvency."
+ },
+ {
+  "id": "K762",
+  "probability": 35,
+  "reason": "Negative retained earnings suggest cumulative losses."
+ },
+ {
+  "id": "K986",
+  "probability": 30,
+  "reason": "High impairment charges erode earnings."
+ },
+ {
+  "id": "K398",
+  "probability": 95,
+  "reason": "Negative shareholders' equity indicates insolvency."
+ },
+ {
+  "id": "K609",
+  "probability": 12,
+  "reason": "Negative cash flow from operations raises liquidity concerns."
+ },
+ {
+  "id": "K182",
+  "probability": 65,
+  "reason": "Large debt due within a year relative to equity signals distress."
+ },
+ {
+  "id": "K411",
+  "probability": 25,
+  "reason": "Negative net income points to profitability problems."
+ },
+ {
+  "id": "K289",
+  "probability": 20,
+  "reason": "Negative cash flow from operations (-43) indicates cash burn."
+ },
+ {
+  "id": "K829",
+  "probability": 12,
+  "reason": "Negative operating income (-7.5) indicates ongoing losses."
+ },
+ {
+  "id": "K611",
+  "probability": 85,
+  "reason": "Negative shareholders' equity (-59) indicates insolvency."
+ },
+ {
+  "id": "K364",
+  "probability": 28,
+  "reason": "Negative operating income (-12) indicates losses."
+ },
+ {
+  "id": "K819",
+  "probability": 38,
+  "reason": "Small shareholders' equity (4.8) relative to liabilities indicates thin cushion."
+ },
+ {
+  "id": "K707",
+  "probability": 82,
+  "reason": "Negative shareholders' equity (-1.2) indicates insolvency."
+ },
+ {
+  "id": "K786",
+  "probability": 7,
+  "reason": "Positive operating income (6.1) indicates profitability."
+ },
+ {
+  "id": "K699",
+  "probability": 92,
+  "reason": "Negative shareholders' equity (-42) and huge liabilities indicate insolvency."
+ },
+ {
+  "id": "K413",
+  "probability": 4,
+  "reason": "Positive operating income (5.4) indicates profitability."
+ },
+ {
+  "id": "K994",
+  "probability": 6,
+  "reason": "Positive operating income (5.1) indicates profitability."
+ },
+ {
+  "id": "K884",
+  "probability": 35,
+  "reason": "Negative operating income (-15) signals liquidity risk."
+ },
+ {
+  "id": "K631",
+  "probability": 90,
+  "reason": "Negative shareholders' equity (-1.2) indicates insolvency."
+ },
+ {
+  "id": "K365",
+  "probability": 40,
+  "reason": "Negative net income (-4.6) signals distress."
+ },
+ {
+  "id": "K838",
+  "probability": 95,
+  "reason": "Negative shareholders' equity (-69) indicates severe distress."
+ },
+ {
+  "id": "K980",
+  "probability": 10,
+  "reason": "Positive equity (17) suggests low risk."
+ },
+ {
+  "id": "K106",
+  "probability": 15,
+  "reason": "Negative net income (-20) indicates mild distress."
+ },
+ {
+  "id": "K328",
+  "probability": 30,
+  "reason": "Current ratio below 1 (0.65) signals liquidity risk."
+ },
+ {
+  "id": "K161",
+  "probability": 20,
+  "reason": "Negative operating income (-2.2) raises concerns."
+ },
+ {
+  "id": "K982",
+  "probability": 35,
+  "reason": "Current ratio below 1 (0.61) signals risk."
+ },
+ {
+  "id": "K653",
+  "probability": 70,
+  "reason": "Negative shareholders' equity (-3.8) indicates insolvency."
+ },
+ {
+  "id": "K853",
+  "probability": 5,
+  "reason": "Positive net income of 76 indicates strong profitability."
+ },
+ {
+  "id": "K426",
+  "probability": 30,
+  "reason": "Negative shareholders' equity of -5.2 signals potential solvency issues."
+ },
+ {
+  "id": "K151",
+  "probability": 35,
+  "reason": "Negative net income of -5.9 shows ongoing losses."
+ },
+ {
+  "id": "K121",
+  "probability": 65,
+  "reason": "Negative shareholders' equity of -66 highlights severe capital deficiency."
+ },
+ {
+  "id": "K271",
+  "probability": 75,
+  "reason": "Impairment charges of 25 underscore significant asset write\u2011downs."
+ },
+ {
+  "id": "K243",
+  "probability": 35,
+  "reason": "Negative net income of -6.5 raises concerns about profitability."
+ },
+ {
+  "id": "K258",
+  "probability": 55,
+  "reason": "Shareholders' equity of only 1.2 indicates almost no cushion."
+ },
+ {
+  "id": "K678",
+  "probability": 85,
+  "reason": "Debt due within a year of 40 dwarfs cash of 2.1, indicating liquidity risk."
+ },
+ {
+  "id": "K142",
+  "probability": 25,
+  "reason": "Debt due within a year of 5 relative to cash 13 still poses risk."
+ },
+ {
+  "id": "K497",
+  "probability": 15,
+  "reason": "Negative cash flow from operations of -3.2 despite positive net income."
+ }
+]
