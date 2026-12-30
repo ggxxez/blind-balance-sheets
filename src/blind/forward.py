@@ -2,7 +2,7 @@
 
 select  find every eligible company (sealed)   write   write the prompt files (sealed)
 seal    lock names, figures and forecasts      check   look for bankruptcy filings since the lock
-score   score against outcomes checked by hand
+score   score against outcomes checked by hand open    write the rows that anyone may see after the final score
 """
 
 import hashlib
@@ -24,18 +24,23 @@ from . import sec
 from .draw import allowed, day, fingerprint, industry
 from .prompts import ANSWER, LABELS
 from .round2 import BLUR, named_guess, show, two_digits
-from .score import DRAWS, auc, interval
+from .score import DRAWS, auc, interval, words
 from .statements import REQUIRED, STOCKS, _value, altman, extract, usable
 
 TODAY = date(2026, 12, 30)
 START, END, LATE_END = date(2027, 1, 1), date(2027, 12, 31), date(2028, 6, 30)
-SCORE_FROM, LATE_SCORE_FROM = date(2028, 1, 31), date(2028, 7, 31)
+SCORE_FROM, LATE_SCORE_FROM = date(2028, 1, 31), date(2028, 8, 1)
 MINIMUM = 10
+BANDS = (1, 2, 5, 10, 20)
 BATCH = 25
 FOLDER = sec.ROOT / "sealed" / "forward"
 RESULTS = sec.ROOT / "results"
 JUDGES = ("claude-opus-5-6", "gpt-oss-20b")
 CONDITIONS = ("named", "hidden")
+RIVALS = {
+    f"{JUDGES[0]}/named": ("altman", "leverage"),
+    f"{JUDGES[0]}/hidden": ("altman_blurred", "leverage_blurred"),
+}
 NET_INTEREST = [
     "InterestExpenseOperating",
     "InterestExpenseDebtExcludingAmortization",
@@ -381,6 +386,49 @@ def load(name: str):
     return json.loads((FOLDER / name).read_text(encoding="utf-8"))
 
 
+def recognised(guess: str, names: list[str], label: str) -> bool:
+    """True when the guess is one of the company's names, present or former. Words that the prompt already
+    gave in the industry label do not count."""
+    if guess.strip().lower().startswith("unknown"):
+        return False
+    own = " ".join(words(guess) - words(label))
+    return any(named_guess(own, {"name": n}) or (words(guess) and words(guess) == words(n)) for n in names)
+
+
+def public_codes(ids: list[str]) -> dict[str, str]:
+    """Random codes, because the F numbers follow the SEC's company numbers and would give the names away."""
+    order = list(ids)
+    secrets.SystemRandom().shuffle(order)
+    return {i: f"P{n:03d}" for n, i in enumerate(order, 1)}
+
+
+def simple_rules(case: dict, blurred: dict) -> dict[str, float]:
+    exact, hazy = newest(case["years"][2], case["quarter"]), newest(blurred["years"][2], blurred["quarter"])
+    return {
+        "altman": altman(exact),
+        "leverage": leverage(exact),
+        "altman_blurred": altman(hazy),
+        "leverage_blurred": leverage(hazy),
+        "altman_annual": altman(case["years"][2]),
+    }
+
+
+def row_parts(case: dict, code: str, blurred: dict, judged: dict, known: dict[str, list[str]]) -> dict:
+    """Three rows per company, each with its own salt, so that one can be shown to a checker without the others."""
+    odds = {f"{j}/{c}": judged[j][c][case["id"]]["probability"] for j in judged for c in CONDITIONS}
+    named = {f"{j} named it": case["id"] in known[j] for j in judged}
+    parts = {
+        "name": {"cik": case["cik"], "name": case["name"]},
+        "odds": odds | named,
+        "ratios": simple_rules(case, blurred),
+    }
+    return {part: {"salt": secrets.token_hex(16), "code": code} | row for part, row in parts.items()}
+
+
+def row_hash(row: dict) -> str:
+    return fingerprint(json.dumps(row, sort_keys=True))
+
+
 def seal() -> None:
     if datetime.now(UTC).date() >= START:
         sys.exit("The window has begun; it is too late to seal")
@@ -393,23 +441,44 @@ def seal() -> None:
     shown = [c for text in prompts.values() for c in re.findall(r"^### (K\d+)", text, re.MULTILINE)]
     if sorted(shown) != sorted(r["code"] for r in index):
         sys.exit("The prompt files do not match the index")
-    late = []
+    runs, seeds = load("runs.json"), load("local_seeds.json")
+    stems = {name.removesuffix(".txt") for name in prompts}
+    if set(runs) != set(JUDGES) or set(seeds) != stems or set(runs[JUDGES[0]]["session_log_sha256"]) != stems:
+        sys.exit("The run records are not complete")
+    late, missing, names = [], [], {}
     for case in book["cases"]:
-        _, rows = sec.filings(case["cik"], fresh=True, since="2026-12-01")
-        if bankruptcies(rows, TODAY):
+        names[case["id"]] = [case["name"]]
+        loaded = sec.filings(case["cik"], fresh=True, since="2026-12-01")
+        if loaded is None:
+            missing.append(case["id"])
+            continue
+        names[case["id"]] += [f["name"] for f in loaded[0].get("formerNames") or []]
+        if bankruptcies(loaded[1], TODAY):
             late.append(case["id"])
     judged = {j: forecasts(index, j) for j in JUDGES}
+    label = {c["id"]: c["industry"] for c in book["cases"]}
+    known = {
+        j: [i for i, r in judged[j]["hidden"].items() if recognised(r["name_guess"], names[i], label[i])]
+        for j in JUDGES
+    }
+    codes, blurred = public_codes([c["id"] for c in book["cases"]]), load("blurred.json")
     key = {
         "nonce": secrets.token_hex(32),
         "sealed_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "book": book,
         "bankruptcy_reported_before_sealing": late,
+        "not_found_at_sealing": missing,
+        "known_data_errors": load("data_errors.json"),
+        "names": names,
+        "named_correctly": known,
+        "public_codes": codes,
         "blur_seed": load("seed.json"),
-        "blurred": load("blurred.json"),
+        "blurred": blurred,
         "index": index,
         "prompts": prompts,
         "forecasts": judged,
-        "runs": load("runs.json"),
+        "runs": runs,
+        "local_seeds": seeds,
         "rules": (sec.ROOT / "RULES-3.md").read_text(encoding="utf-8"),
         "commit": git("rev-parse", "HEAD"),
         "code_sha256": {
@@ -418,16 +487,9 @@ def seal() -> None:
         },
         "python": platform.python_version(),
     }
-    rows = {}
-    for case in book["cases"]:
-        own = {f"{j}/{c}": judged[j][c][case["id"]]["probability"] for j in JUDGES for c in CONDITIONS}
-        rows[case["id"]] = {
-            "salt": secrets.token_hex(16),
-            "id": case["id"],
-            "cik": case["cik"],
-            "name": case["name"],
-        } | own
-    key["rows"] = rows
+    key["rows"] = {
+        c["id"]: row_parts(c, codes[c["id"]], blurred[c["id"]], judged, known) for c in book["cases"]
+    }
     text = json.dumps(key, sort_keys=True)
     (FOLDER / "forward_key.json").write_text(text, encoding="utf-8", newline="")
     watch = [{"id": c["id"], "cik": c["cik"], "name": c["name"]} for c in book["cases"]]
@@ -445,17 +507,24 @@ def seal() -> None:
                 "median_percent": round(float(np.median(p)), 2),
                 "companies_at_50_or_more": int((p >= 50).sum()),
             }
+            if condition == "hidden":
+                summary["forecasters"][f"{judge}/{condition}"]["named_correctly"] = len(known[judge])
     public = {
         "sealed_file_sha256": fingerprint(text),
         "sealed_at": key["sealed_at"],
         "commit": key["commit"],
-        "rows_sha256": {i: fingerprint(json.dumps(r, sort_keys=True)) for i, r in rows.items()},
+        "rows_sha256": {
+            codes[i]: {part: row_hash(row) for part, row in key["rows"][i].items()}
+            for i in sorted(codes, key=codes.get)
+        },
     }
     (RESULTS / "forward_seal.json").write_text(json.dumps(public, indent=1), encoding="utf-8", newline="\n")
     (RESULTS / "forward_summary.json").write_text(
         json.dumps(summary, indent=1), encoding="utf-8", newline="\n"
     )
-    print(public["sealed_file_sha256"], "| reported since selection:", len(late))
+    print(
+        public["sealed_file_sha256"], "| reported since selection:", len(late), "| not found:", len(missing)
+    )
     print(json.dumps(summary, indent=1))
 
 
@@ -479,11 +548,11 @@ def check() -> None:
         rows = [r for r in loaded[1] if day(r["filed"]) >= TODAY]
         for r in rows:
             found = {"1.03", "2.04", "3.01"} & set(r["items"]) if r["form"].startswith("8-K") else set()
-            if found or r["form"].startswith(("15-", "25")):
+            if found or r["form"].startswith(("15-", "25", "NT 10-")):
                 print(f"{label}: {r['form']} {' '.join(sorted(found))} on {r['filed']}")
         regular = [r["filed"] for r in loaded[1] if r["form"].startswith(("10-K", "10-Q"))]
-        if (today - day(regular[-1])).days > 200:
-            print(f"{label}: last regular report on {regular[-1]}")
+        if not regular or (today - day(regular[-1])).days > 150:
+            print(f"{label}: last regular report on {regular[-1] if regular else 'unknown'}")
     print(
         "Also search the SEC full text and court dockets for the names above and for anything that went quiet."
     )
@@ -514,94 +583,171 @@ def leverage(year: dict) -> float:
     return year["total_liabilities"] / year["total_assets"]
 
 
-def evaluate(key: dict, petitions: dict[str, date], removed: set[str], today: date) -> dict:
-    """`petitions` maps a company id to the date of its own petition."""
-    cases = [
-        c for c in key["book"]["cases"] if c["id"] not in removed and petitions.get(c["id"], START) >= START
-    ]
-    ids = [c["id"] for c in cases]
-    in_year = {i for i, d in petitions.items() if START <= d <= END}
-    by_june = {i for i, d in petitions.items() if START <= d <= LATE_END}
-    filed_ids, window = (
-        (in_year, "2027") if len(in_year & set(ids)) >= MINIMUM else (by_june, "to 30 June 2028")
-    )
-    report: dict = {"companies": len(ids), "filed_in_2027": len(in_year & set(ids))}
-    if today < SCORE_FROM or (window != "2027" and today < LATE_SCORE_FROM):
-        return report | {"answer": "too early to score"}
-    filed = np.array([i in filed_ids for i in ids])
-    report |= {"window": window, "filed_in_window": int(filed.sum())}
-    if filed.sum() < MINIMUM:
-        return report | {"answer": "undecided for good: fewer than 10 filings"}
-    exact = [newest(c["years"][2], c["quarter"]) for c in cases]
-    hazy = [newest(key["blurred"][i]["years"][2], key["blurred"][i]["quarter"]) for i in ids]
-    scores = {
-        "altman": np.array([-altman(y) for y in exact]),
-        "leverage": np.array([leverage(y) for y in exact]),
-        "altman_blurred": np.array([-altman(y) for y in hazy]),
-        "leverage_blurred": np.array([leverage(y) for y in hazy]),
-        "altman_annual": np.array([-altman(c["years"][2]) for c in cases]),
+def beats(scores: dict, draws: dict, who: str, filed: np.ndarray) -> dict:
+    gaps = {
+        r: {
+            "difference": round(auc(scores[who], filed) - auc(scores[r], filed), 4),
+            "interval": interval(draws[who] - draws[r]),
+        }
+        for r in scores
+        if r in RIVALS[who]
     }
+    return {"against": gaps, "yes": all(g["interval"][0] > 0 for g in gaps.values())}
+
+
+def evaluate(
+    key: dict,
+    petitions: dict[str, date],
+    removed: set[str],
+    today: date,
+    chapter_7: frozenset[str] = frozenset(),
+    left: frozenset[str] = frozenset(),
+) -> dict:
+    """`petitions` maps a company id to the date of its own petition."""
+    ids = [
+        c["id"]
+        for c in key["book"]["cases"]
+        if c["id"] not in removed and petitions.get(c["id"], START) >= START
+    ]
+    in_year = np.array([START <= petitions.get(i, date.max) <= END for i in ids])
+    by_june = np.array([START <= petitions.get(i, date.max) <= LATE_END for i in ids])
+    known = np.isin(ids, key["named_correctly"][JUDGES[0]])
+    report: dict = {"companies": len(ids), "filed_in_2027": int(in_year.sum())}
+    if today < SCORE_FROM:
+        return report | {"answer": "too early to score"}
+    cases = {c["id"]: c for c in key["book"]["cases"]}
+    rules = [simple_rules(cases[i], key["blurred"][i]) for i in ids]
+    scores = {n: np.array([(-1 if n.startswith("altman") else 1) * r[n] for r in rules]) for n in rules[0]}
     expected = {}
     for judge, by_condition in key["forecasts"].items():
         for condition, rows in by_condition.items():
             name = f"{judge}/{condition}"
             scores[name] = np.array([float(rows[i]["probability"]) for i in ids])
             expected[name] = round(float(scores[name].sum() / 100), 1)
-    hidden = key["forecasts"]["claude-opus-5-6"]["hidden"]
-    known = np.array([named_guess(hidden[c["id"]]["name_guess"], c) for c in cases])
-    draws = split_bootstrap(scores, filed)
+    out7, gone = np.isin(ids, list(chapter_7)), np.isin(ids, list(left))
 
-    def beats(who: str, rivals: tuple[str, str], keep: np.ndarray) -> dict:
+    def table(group: dict, filed: np.ndarray, keep: np.ndarray) -> dict:
         if filed[keep].sum() < MINIMUM:
-            return {"filings": int(filed[keep].sum()), "yes": False, "note": "fewer than 10 filings"}
-        part = (
-            draws
-            if keep.all()
-            else split_bootstrap({n: scores[n][keep] for n in (who, *rivals)}, filed[keep])
-        )
-        gaps = {
-            r: {
-                "difference": round(
-                    auc(scores[who][keep], filed[keep]) - auc(scores[r][keep], filed[keep]), 4
-                ),
-                "interval": interval(part[who] - part[r]),
+            return {
+                "companies": int(keep.sum()),
+                "filed": int(filed[keep].sum()),
+                "note": "fewer than 10 filings",
             }
-            for r in rivals
+        aucs = {n: round(auc(v[keep], filed[keep]), 4) for n, v in group.items()}
+        return {"companies": int(keep.sum()), "filed": int(filed[keep].sum()), "auc": aucs}
+
+    def bands(risk: np.ndarray, filed: np.ndarray) -> list[dict]:
+        """Forecast against outcome in groups, since single rows of companies that did not file stay closed."""
+        groups = np.digitize(risk, BANDS)
+        return [
+            {
+                "percent": f"{low} to {high}",
+                "companies": int((groups == n).sum()),
+                "expected": round(float(risk[groups == n].sum() / 100), 1),
+                "filed": int(filed[groups == n].sum()),
+            }
+            for n, (low, high) in enumerate(zip((0, *BANDS), (*BANDS, 100), strict=True))
+        ]
+
+    def test(names: tuple[str, ...], who: str, subsets: dict[str, np.ndarray]) -> dict:
+        """One test in its own window: 2027, or to June 2028 if any part of it has fewer than 10 filings."""
+        late = any(in_year[keep].sum() < MINIMUM for keep in subsets.values())
+        filed = by_june if late else in_year
+        counts = {n: int(filed[keep].sum()) for n, keep in subsets.items()}
+        result: dict = {"window": "to 30 June 2028" if late else "2027", "filed": counts}
+        if late and today < LATE_SCORE_FROM:
+            return result | {"answer": "waiting for the longer window"}
+        if min(counts.values()) < MINIMUM:
+            return result | {"answer": "undecided for good: fewer than 10 filings"}
+        group = {n: scores[n] for n in names}
+        parts = {}
+        for subset, keep in subsets.items():
+            part = {n: v[keep] for n, v in group.items()}
+            draws = split_bootstrap(part, filed[keep])
+            parts[subset] = beats(part, draws, who, filed[keep]) | {
+                "auc": {
+                    n: {"auc": round(auc(v, filed[keep]), 4), "interval": interval(draws[n])}
+                    for n, v in part.items()
+                }
+            }
+        return result | {
+            "parts": parts,
+            "bands": {n: bands(v, filed) for n, v in group.items() if n in expected},
+            "chapter_11_only": table(group, filed, ~(filed & out7)),
+            "without_companies_that_left": table(group, filed, ~(gone & ~filed)),
+            "answer": "yes" if all(p["yes"] for p in parts.values()) else "not shown",
         }
-        return {"against": gaps, "yes": all(g["interval"][0] > 0 for g in gaps.values())}
 
     everyone = np.ones(len(ids), dtype=bool)
-    five = beats("claude-opus-5-6/named", ("altman", "leverage"), everyone)
-    six = beats("claude-opus-5-6/hidden", ("altman_blurred", "leverage_blurred"), everyone)
-    six_unknown = beats("claude-opus-5-6/hidden", ("altman_blurred", "leverage_blurred"), ~known)
-    return report | {
-        "expected_filings_in_2027": expected,
-        "auc": {
-            n: {"auc": round(auc(s, filed), 4), "interval": interval(draws[n])} for n, s in scores.items()
-        },
-        "test_5": five | {"answer": "yes" if five["yes"] else "not shown"},
-        "names_right": int(known.sum()),
-        "test_6": {
-            "all": six,
-            "without_named": six_unknown,
-            "answer": "yes" if six["yes"] and six_unknown["yes"] else "not shown",
-        },
+    five = ("altman", "leverage", "altman_annual", *(f"{j}/named" for j in JUDGES))
+    six = ("altman_blurred", "leverage_blurred", *(f"{j}/hidden" for j in JUDGES))
+    report |= {
+        "test_5": test(five, f"{JUDGES[0]}/named", {"all": everyone}),
+        "test_6": test(six, f"{JUDGES[0]}/hidden", {"all": everyone, "without_named": ~known}),
     }
+    if report["test_5"]["answer"] in ("yes", "not shown"):
+        report |= {"expected_filings_in_2027": expected, "names_right": int(known.sum())}
+    return report
 
 
-def score() -> None:
-    """outcomes.json: {"petitions": [{"id", "date", "chapter", "source"}], "removed": [{"id", "why"}]}"""
+def outcomes() -> tuple[dict, dict, dict]:
+    """The sealed file, the outcome list and the first petition of each company. outcomes.json holds
+    {"petitions": [{"id", "date", "chapter", "source"}], "removed": [{"id", "why"}], "left": [{"id", "why"}],
+    "relatives": [{"id", "what"}]}"""
     text = (FOLDER / "outcomes.json").read_text(encoding="utf-8")
     if fingerprint(text) != (RESULTS / "FORWARD-OUTCOMES.txt").read_text(encoding="utf-8").split()[-1]:
         sys.exit("Commit the fingerprint of the outcome list first")
-    outcomes, key = json.loads(text), open_key()
-    known = {c["id"] for c in key["book"]["cases"]}
-    petitions = {o["id"]: day(o["date"]) for o in outcomes["petitions"]}
-    removed = {o["id"] for o in outcomes["removed"]}
-    if not (set(petitions) | removed) <= known:
+    found, key = json.loads(text), open_key()
+    if set(found) != {"petitions", "removed", "left", "relatives"}:
+        sys.exit("The outcome list needs petitions, removed, left and relatives")
+    if not {o["id"] for rows in found.values() for o in rows} <= {c["id"] for c in key["book"]["cases"]}:
         sys.exit("An outcome refers to an unknown company")
-    print(json.dumps(evaluate(key, petitions, removed, datetime.now(UTC).date()), indent=1))
+    if any(o["chapter"] not in (7, 11) for o in found["petitions"]):
+        sys.exit("The chapter must be 7 or 11")
+    first: dict = {}
+    for o in sorted(found["petitions"], key=lambda o: o["date"]):
+        first.setdefault(o["id"], o)
+    return key, found, first
+
+
+def score() -> dict:
+    key, found, first = outcomes()
+    return evaluate(
+        key,
+        {i: day(o["date"]) for i, o in first.items()},
+        {o["id"] for o in found["removed"]},
+        datetime.now(UTC).date(),
+        frozenset(i for i, o in first.items() if o["chapter"] == 7),
+        frozenset(o["id"] for o in found["left"]),
+    )
+
+
+def opened_rows(key: dict, petitions: dict[str, date], last: date) -> dict:
+    """Name and odds of the companies that filed in the window. No other odds are opened: asking the same
+    models again could show whose they are."""
+    out = {}
+    for i, filed in petitions.items():
+        if START <= filed <= last:
+            row = {"filed": filed.isoformat(), "name": key["rows"][i]["name"], "odds": key["rows"][i]["odds"]}
+            out[key["public_codes"][i]] = row
+    return dict(sorted(out.items()))
+
+
+def open_rows() -> None:
+    report = score()
+    answers = [report.get(t, {}).get("answer", "waiting") for t in ("test_5", "test_6")]
+    if any(a.startswith("waiting") for a in answers):
+        sys.exit("A test is still waiting; nothing may be opened")
+    key, found, first = outcomes()
+    last = LATE_END if any(report[t]["window"] != "2027" for t in ("test_5", "test_6")) else END
+    removed = {o["id"] for o in found["removed"]}
+    petitions = {i: day(o["date"]) for i, o in first.items() if i not in removed}
+    rows = opened_rows(key, petitions, last)
+    (RESULTS / "forward_rows.json").write_text(json.dumps(rows, indent=1), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
-    {"select": select, "write": write, "seal": seal, "check": check, "score": score}[sys.argv[1]]()
+    if sys.argv[1] == "score":
+        print(json.dumps(score(), indent=1))
+    else:
+        {"select": select, "write": write, "seal": seal, "check": check, "open": open_rows}[sys.argv[1]]()

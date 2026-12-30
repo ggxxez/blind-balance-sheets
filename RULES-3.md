@@ -90,3 +90,24 @@ over the simple rules in both years. Until that is done, no conclusion about mem
   help. A file that stays incomplete under every seed is now asked again in two halves with the same instructions, split further
   if needed. The incomplete answers are not used, and the sealed file records which files were split. No outcome was known. The Claude
   forecasts were already complete and are not affected.
+- 30 December 2026, before sealing: AI reviewers rehearsed the sealing and scoring on a copy. No outcome was known, the Claude
+  forecasts were complete, and no figure or forecast was changed.
+  - **Codes.** The internal numbers follow the SEC's company numbers, so odds published under them would have given the names away.
+    Each company now gets a random public code. Its name, its odds and its ratios have separate salted fingerprints.
+  - **Rows of companies that did not file will not be published**, not even by code. Someone who asks the same models again could
+    guess whose odds they are, above all for the highest ones. Their results are published only in groups: how many companies got
+    0-1%, 1-2%, 2-5%, 5-10%, 10-20% or more than 20%, and how many of them filed. Name and odds are opened for the companies that
+    filed. Repeating the tests in full therefore needs the sealed file, which can be shown privately to a checker.
+  - **Test 6** needs at least 10 filings among the companies Claude did not name correctly, as well as among all. If 2027 brings
+    fewer, Test 6 alone uses the window to 30 June 2028, and until then only the number of filings is published for it. If there are
+    still fewer than 10, it stays undecided. Test 5 does not wait for it. Rows are opened only when neither test is waiting.
+  - **Named correctly** also includes a company's former names and names whose only distinctive word is very short. This adds a few
+    companies that the old check missed. Words already given in the industry label do not count. The list is in the sealed file.
+  - **Chapter 11 alone** leaves Chapter 7 filers out of the scoring. The extra scoring without companies that were bought or stopped
+    reporting leaves out only those that did not file.
+  - **Known data errors, left as they are** because the forecasts were made on them. For four companies the SEC data hold another
+    item under the equity tag, so equity and liabilities are wrong in at least one column. One more mixes restated and original
+    figures in its oldest column. For two, the quarter shown is not the newest. All found so far are listed in the sealed file.
+  - **An incomplete quarter counts as none** for both simple rules. This concerns two companies.
+  - **Correction to the last known limit.** Until rows are opened, others can check only the date of the fingerprint and that it
+    has not changed.

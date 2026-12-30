@@ -1,9 +1,12 @@
+import json
 import random
-from datetime import date
+import re
+from datetime import UTC, date, datetime
 
 import numpy as np
 import pytest
 
+from blind import forward
 from blind.forward import (
     add_net_interest,
     blur_case,
@@ -12,6 +15,11 @@ from blind.forward import (
     latest_quarter,
     newest,
     one_per_group,
+    opened_rows,
+    public_codes,
+    recognised,
+    row_hash,
+    row_parts,
     signs,
     split_bootstrap,
     still_reporting,
@@ -143,6 +151,7 @@ def make_key(size=60, good=12):
             "claude-opus-5-6": {"named": right, "hidden": flat},
             "gpt-oss-20b": {"named": flat, "hidden": flat},
         },
+        "named_correctly": {"claude-opus-5-6": [], "gpt-oss-20b": []},
     }
 
 
@@ -152,12 +161,13 @@ def on(day, count, first=0):
 
 def test_a_perfect_and_a_useless_forecaster():
     report = evaluate(make_key(), on(date(2027, 6, 1), 12), set(), AFTER)
-    assert (
-        report["auc"]["claude-opus-5-6/named"]["auc"] == 1
-        and report["auc"]["claude-opus-5-6/hidden"]["auc"] == 0.5
-    )
-    assert report["test_5"]["answer"] == "yes" and report["test_6"]["answer"] == "not shown"
+    five, six = report["test_5"], report["test_6"]
+    assert five["parts"]["all"]["auc"]["claude-opus-5-6/named"]["auc"] == 1
+    assert six["parts"]["all"]["auc"]["claude-opus-5-6/hidden"]["auc"] == 0.5
+    assert (five["answer"], six["answer"]) == ("yes", "not shown")
     assert report["expected_filings_in_2027"]["gpt-oss-20b/named"] == 6
+    bands = five["bands"]["claude-opus-5-6/named"]
+    assert sum(b["companies"] for b in bands) == 60 and bands[-1]["filed"] == 12
 
 
 def test_nothing_is_shown_before_the_scoring_date():
@@ -167,15 +177,135 @@ def test_nothing_is_shown_before_the_scoring_date():
 
 def test_nine_filings_wait_for_june_2028_and_are_never_decided_alone():
     key, nine = make_key(), on(date(2027, 6, 1), 9)
-    assert evaluate(key, nine, set(), AFTER)["answer"] == "too early to score"
-    assert evaluate(key, nine, set(), LATE)["answer"].startswith("undecided for good")
+    for day in (AFTER, date(2028, 7, 31)):
+        report = evaluate(key, nine, set(), day)
+        assert set(report) == {"companies", "filed_in_2027", "test_5", "test_6"}
+        early = report["test_5"]
+        assert early["answer"].startswith("waiting") and "parts" not in early
+    assert evaluate(key, nine, set(), LATE)["test_5"]["answer"].startswith("undecided for good")
     more = nine | on(date(2028, 2, 1), 3, first=9)
-    report = evaluate(key, more, set(), LATE)
-    assert (report["window"], report["filed_in_window"], report["test_5"]["answer"]) == (
-        "to 30 June 2028",
-        12,
-        "yes",
-    )
+    five = evaluate(key, more, set(), LATE)["test_5"]
+    assert (five["window"], five["filed"], five["answer"]) == ("to 30 June 2028", {"all": 12}, "yes")
+
+
+def test_test_6_waits_alone_when_too_few_unrecognised_companies_filed():
+    key = make_key()
+    key["named_correctly"]["claude-opus-5-6"] = [f"F{n}" for n in range(5)]
+    petitions = on(date(2027, 6, 1), 12)
+    report = evaluate(key, petitions, set(), AFTER)
+    assert report["test_5"]["answer"] == "yes"
+    assert report["test_6"] == {
+        "window": "to 30 June 2028",
+        "filed": {"all": 12, "without_named": 7},
+        "answer": "waiting for the longer window",
+    }
+    assert evaluate(key, petitions, set(), LATE)["test_6"]["answer"].startswith("undecided for good")
+    more = petitions | on(date(2028, 2, 1), 3, first=12)
+    six = evaluate(key, more, set(), LATE)["test_6"]
+    assert six["filed"] == {"all": 15, "without_named": 10} and six["answer"] == "not shown"
+
+
+def test_extra_scorings_leave_out_chapter_7_and_companies_that_left():
+    petitions = on(date(2027, 6, 1), 12)
+    five = evaluate(
+        make_key(), petitions, set(), AFTER, frozenset({"F0", "F1"}), frozenset({"F2", "F58", "F59"})
+    )["test_5"]
+    assert (five["chapter_11_only"]["companies"], five["chapter_11_only"]["filed"]) == (58, 10)
+    assert five["without_companies_that_left"]["companies"] == 58
+    assert five["without_companies_that_left"]["filed"] == 12
+
+
+def test_names_count_as_recognised_when_short_or_former():
+    assert recognised("QX Energy Inc.", ["QX ENERGY, INC."], "Transport")
+    assert recognised("Oldname Corp", ["Newbrand Inc", "OLDNAME CORP"], "Transport")
+    assert not recognised("unknown", ["Unknown Worlds Inc"], "Transport")
+    assert not recognised("ZZ Energy", ["QX ENERGY, INC."], "Transport")
+    assert not recognised("A trucking company", ["Newbrand Inc", "Acme Trucking Inc"], "Trucking")
+
+
+def test_public_codes_do_not_follow_the_order_of_the_companies():
+    ids = [f"F{n:03d}" for n in range(1, 401)]
+    codes = public_codes(ids)
+    assert len(set(codes.values())) == 400
+    order = [int(codes[i][1:]) for i in ids]
+    assert abs(np.corrcoef(order, range(400))[0, 1]) < 0.3
+
+
+def test_only_rows_of_companies_that_filed_are_opened_and_match_their_hashes():
+    key = make_key()
+    codes = public_codes(list(key["blurred"]))
+    rows = {
+        c["id"]: row_parts(
+            c | {"cik": 1}, codes[c["id"]], key["blurred"][c["id"]], key["forecasts"], key["named_correctly"]
+        )
+        for c in key["book"]["cases"]
+    }
+    hashes = {codes[i]: {part: row_hash(r) for part, r in parts.items()} for i, parts in rows.items()}
+    petitions = {"F1": date(2027, 5, 1), "F2": date(2028, 3, 1), "F3": date(2026, 12, 31)}
+    opened = opened_rows(key | {"public_codes": codes, "rows": rows}, petitions, date(2027, 12, 31))
+    assert list(opened) == [codes["F1"]]
+    row = json.loads(json.dumps(opened[codes["F1"]]))
+    assert row_hash(row["odds"]) == hashes[codes["F1"]]["odds"]
+    assert row_hash(row["name"]) == hashes[codes["F1"]]["name"]
+
+
+class Clock(datetime):
+    @classmethod
+    def now(cls, tz=None):
+        return cls(2026, 12, 30, 12, tzinfo=UTC)
+
+
+def test_sealing_from_start_to_finish(monkeypatch, tmp_path, capsys):
+    folder, results = tmp_path / "forward", tmp_path / "results"
+    (folder / "prompts").mkdir(parents=True)
+    results.mkdir()
+    monkeypatch.setattr(forward, "FOLDER", folder)
+    monkeypatch.setattr(forward, "RESULTS", results)
+    monkeypatch.setattr(forward, "datetime", Clock)
+    monkeypatch.setattr(forward, "git", lambda *words: "")
+    key = make_key()
+    for n, case in enumerate(key["book"]["cases"]):
+        case["cik"] = n
+    index = [
+        {"code": f"K{1000 + 2 * n + k}", "id": c["id"], "condition": condition}
+        for n, c in enumerate(key["book"]["cases"])
+        for k, condition in enumerate(("named", "hidden"))
+    ]
+    answers = [{"id": r["code"], "probability": 1.5, "reason": "", "name_guess": "Firm7"} for r in index]
+    files = {
+        "companies": key["book"],
+        "blurred": key["blurred"],
+        "index": index,
+        "seed": 1,
+        "data_errors": {},
+        "answers_claude-opus-5-6": answers,
+        "answers_gpt-oss-20b": answers,
+        "local_seeds": {"set_01": 617},
+        "runs": {"claude-opus-5-6": {"session_log_sha256": {"set_01": "x"}}},
+    }
+    for name, content in files.items():
+        (folder / f"{name}.json").write_text(json.dumps(content), encoding="utf-8")
+    text = "".join(f"### {r['code']}\n" for r in index)
+    (folder / "prompts" / "set_01.txt").write_text(text, encoding="utf-8")
+    header = {"formerNames": [{"name": "Oldfirm"}]}
+    monkeypatch.setattr(forward.sec, "filings", lambda cik, **_: None if cik == 5 else (header, []))
+
+    with pytest.raises(SystemExit, match="run records"):
+        forward.seal()
+    files["runs"]["gpt-oss-20b"] = {}
+    (folder / "runs.json").write_text(json.dumps(files["runs"]), encoding="utf-8")
+    forward.seal()
+    sealed = forward.open_key()
+    assert sealed["not_found_at_sealing"] == ["F5"] and sealed["local_seeds"] == {"set_01": 617}
+    assert sealed["named_correctly"]["claude-opus-5-6"] == ["F7"]
+    public = (results / "forward_seal.json").read_text() + (results / "forward_summary.json").read_text()
+    assert "Firm" not in public and not re.search(r'"F\d', public)
+    capsys.readouterr()
+
+    path = folder / "forward_key.json"
+    path.write_text(path.read_text(encoding="utf-8").replace("1.5", "2.5", 1), encoding="utf-8")
+    with pytest.raises(SystemExit, match="does not match"):
+        forward.open_key()
 
 
 def test_petitions_before_the_window_leave_the_scoring():
