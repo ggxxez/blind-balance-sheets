@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-30T07:56:48+00:00",
+ "finished": "2026-12-30T08:14:28+00:00",
+ "companies_of_the_right_size": 4810,
+ "reasons": {
+  "key figures missing": 499,
+  "fewer than two signs of stress": 1069,
+  "finance or unknown industry": 1666,
+  "eligible": 578,
+  "stopped reporting": 146,
+  "too small or no debt figure": 448,
+  "no recent annual report": 387,
+  "bankruptcy reported": 17
+ },
+ "relatives_removed": 3,
+ "selected": 575
+}
