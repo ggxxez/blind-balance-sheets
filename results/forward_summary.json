@@ -1,0 +1,31 @@
+{
+ "companies": 575,
+ "window": [
+  "2027-01-01",
+  "2027-12-31"
+ ],
+ "forecasters": {
+  "claude-opus-5-6/named": {
+   "expected_filings": 12.2,
+   "median_percent": 0.6,
+   "companies_at_50_or_more": 0
+  },
+  "claude-opus-5-6/hidden": {
+   "expected_filings": 15.5,
+   "median_percent": 1.5,
+   "companies_at_50_or_more": 0,
+   "named_correctly": 151
+  },
+  "gpt-oss-20b/named": {
+   "expected_filings": 192.2,
+   "median_percent": 25.0,
+   "companies_at_50_or_more": 155
+  },
+  "gpt-oss-20b/hidden": {
+   "expected_filings": 228.5,
+   "median_percent": 35.0,
+   "companies_at_50_or_more": 183,
+   "named_correctly": 0
+  }
+ }
+}
