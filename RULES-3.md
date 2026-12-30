@@ -84,3 +84,9 @@ over the simple rules in both years. Until that is done, no conclusion about mem
 - A net loss and operating income below interest are nearly the same sign, and most of the companies qualify through those two.
 - The named model may know of trouble reported up to its training cut-off. That is fair knowledge, not hindsight.
 - Until the file is opened, others can check that it was not changed, but not that the companies were chosen by these rules.
+
+## Amendments
+- 30 December 2026, before sealing: after 35 of 46 files, gpt-oss left 2 of 25 companies out of one file, and seeds 618 and 619 did not
+  help. A file that stays incomplete under every seed is now asked again in two halves with the same instructions, split further
+  if needed. The incomplete answers are not used, and the sealed file records which files were split. No outcome was known. The Claude
+  forecasts were already complete and are not affected.

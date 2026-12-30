@@ -53,6 +53,24 @@ def round_two() -> None:
     target.write_text(json.dumps(answers, indent=1), encoding="utf-8")
 
 
+def complete(prompt: str) -> dict:
+    """A full answer to a prompt. One that stays incomplete under every seed is asked again in two halves."""
+    codes = sorted(re.findall(r"^### (K\d+)", prompt, re.MULTILINE))
+    for seed in (617, 617, 618, 619):
+        try:
+            batch = ask(prompt, "name_guess" in prompt, seed)
+        except (urllib.error.URLError, json.JSONDecodeError, TimeoutError):
+            batch = []
+        if sorted(r["id"] for r in batch) == codes and all(0 <= r["probability"] <= 100 for r in batch):
+            return {"seed": seed, "answers": batch}
+    if len(codes) < 2:
+        sys.exit(f"{codes}: no complete answer")
+    head, *entries = re.split(r"(?=^### K\d+)", prompt, flags=re.MULTILINE)
+    middle = (len(entries) + 1) // 2
+    halves = [complete(head + "".join(half)) for half in (entries[:middle], entries[middle:])]
+    return {"seed": [h["seed"] for h in halves], "answers": [r for h in halves for r in h["answers"]]}
+
+
 def forward() -> None:
     folder = sec.ROOT / "sealed" / "forward"
     parts = folder / "local_parts"
@@ -62,21 +80,9 @@ def forward() -> None:
     for path in sorted((folder / "prompts").glob("set_*.txt")):
         part = parts / f"{path.stem}.json"
         if not part.exists():
-            prompt = path.read_text(encoding="utf-8")
-            codes = sorted(re.findall(r"^### (K\d+)", prompt, re.MULTILINE))
-            for seed in (617, 617, 618, 619):
-                try:
-                    batch = ask(prompt, "name_guess" in prompt, seed)
-                except (urllib.error.URLError, json.JSONDecodeError, TimeoutError):
-                    batch = []
-                if sorted(r["id"] for r in batch) == codes and all(
-                    0 <= r["probability"] <= 100 for r in batch
-                ):
-                    break
-            else:
-                sys.exit(f"{path.stem}: no complete answer")
-            part.write_text(json.dumps({"seed": seed, "answers": batch}), encoding="utf-8")
-            print(path.stem, len(batch), seed, flush=True)
+            done = complete(path.read_text(encoding="utf-8"))
+            part.write_text(json.dumps(done), encoding="utf-8")
+            print(path.stem, len(done["answers"]), done["seed"], flush=True)
         done = json.loads(part.read_text(encoding="utf-8"))
         seeds[path.stem] = done["seed"]
         answers += done["answers"]
