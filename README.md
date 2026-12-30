@@ -39,6 +39,26 @@ Two details point in opposite directions. In 13 of its hidden-name answers Claud
 among the 24 companies it did not name it still scored 0.96. Only 6 of those had filed, and the formula also does better on them
 (0.86), so that is a hint of skill and no more.
 
+## Now running: a forecast that cannot be remembered
+
+Everything above happened before the model was trained. So on 30 December 2026 I locked forecasts for 2027, which no model can have seen.
+
+- **575 living US companies**, every one that met [fixed rules](RULES-3.md) for size and financial stress.
+- **The question:** how likely is each to file for Chapter 7 or 11 during 2027? Claude Opus 5.6 and gpt-oss:20b answered twice, once with
+  the name and exact figures, once with blurred figures and no name.
+- **The opponents:** Altman Z'' and liabilities over assets.
+
+| Expected filings in 2027 | With name | Without name |
+|---|---|---|
+| Claude Opus 5.6 | 12.2 | 15.5 |
+| gpt-oss:20b | 192.2 | 228.5 |
+
+Claude named 151 of the 575 companies from the blurred figures, so the second test is also scored without them.
+
+The names and single forecasts are sealed, because these companies are alive. Published now are the [fingerprint](results/forward_seal.json)
+of the sealed file and its [OpenTimestamps proof](results/forward_seal.json.ots). Scoring starts on 31 January 2028 at the earliest, needs
+at least 10 filings, and will be published whatever it shows. Until then there is no result.
+
 ## What was already known
 
 The main effect is not new. Three papers matter most:
@@ -81,8 +101,7 @@ instruction changes the probabilities while leaving the ranking in place.
 
 ## Limits
 
-- Every outcome here happened before the model was trained. Companies whose outcome came later would be the cleanest test of memory
-  against skill.
+- Every outcome in rounds 1 and 2 happened before the model was trained. Round 3 is there to fix this.
 - Part of the name effect is fair: an analyst on the day would also know the company.
 - Recognising a company does not prove that memory drove the answer.
 - Claude alone decides the tests, with one run per prompt and ten companies per session. The two models differ in much more than
@@ -102,5 +121,5 @@ PYTHONPATH=src uv run python -m blind.round2 score   # round 2
 PYTHONPATH=src uv run python -m blind.page           # rebuilds docs/index.html
 ```
 
-The answers are in `results/`, so scoring needs no model. Company data comes from SEC EDGAR. This is a study of an AI model, not
+The answers of rounds 1 and 2 are in `results/`, so scoring them needs no model. Round 3 needs the sealed file. Company data comes from SEC EDGAR. This is a study of an AI model, not
 advice about any company. Code is under the MIT licence.
